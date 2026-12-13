@@ -1,0 +1,10 @@
+name = "morning-words-push"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# 00:00 UTC = 08:00 Asia/Shanghai
+[triggers]
+crons = ["0 0 * * *"]
+
+[vars]
+SITE_URL = "https://morning-words.pages.dev/"

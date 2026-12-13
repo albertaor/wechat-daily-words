@@ -1,0 +1,923 @@
+[
+  {
+    "word": "migrate",
+    "ipa": "/ˈmaɪɡreɪt/",
+    "pos": "v.",
+    "meaning": "迁移；移居",
+    "root": "migr = 移动",
+    "root_parts": [
+      {"part": "-migr-", "meaning": "移动"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "migr（移动）+ ate（动词）→ 从一个地方移到另一个地方 → 迁移。",
+    "phrase": "Many birds migrate south in winter.",
+    "phrase_ipa": "/ˈmɛni bɝdz ˈmaɪɡreɪt saʊθ ɪn ˈwɪntɚ/",
+    "phrase_cn": "许多鸟在冬天向南迁徙。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "migr"
+  },
+  {
+    "word": "immigrant",
+    "ipa": "/ˈɪməɡrənt/",
+    "pos": "n.",
+    "meaning": "移民；外来移民",
+    "root": "migr = 移动",
+    "root_parts": [
+      {"part": "im-", "meaning": "向内"},
+      {"part": "-migr-", "meaning": "移动"},
+      {"part": "-ant", "meaning": "……的人"}
+    ],
+    "root_note": "im（向内）+ migr（移动）+ ant（人）→ 移入他国的人 → 移民。",
+    "phrase": "The immigrant learned English within two years.",
+    "phrase_ipa": "/ði ˈɪməɡrənt lɝnd ˈɪŋɡlɪʃ wɪˈðɪn tu jɪrz/",
+    "phrase_cn": "这位移民两年内学会了英语。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "migr"
+  },
+  {
+    "word": "emigrate",
+    "ipa": "/ˈɛməɡreɪt/",
+    "pos": "v.",
+    "meaning": "移居国外；迁出",
+    "root": "migr = 移动",
+    "root_parts": [
+      {"part": "e-", "meaning": "向外"},
+      {"part": "-migr-", "meaning": "移动"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "e（向外）+ migr（移动）+ ate（动词）→ 移出本国 → 移居国外。",
+    "phrase": "They emigrated from Ireland in 1990.",
+    "phrase_ipa": "/ðeɪ ˈɛməɡreɪtɪd frəm ˈaɪrlənd ɪn ˌnaɪnˈtin ˈnaɪnti/",
+    "phrase_cn": "他们于1990年从爱尔兰移居国外。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "migr"
+  },
+  {
+    "word": "migration",
+    "ipa": "/maɪˈɡreɪʃən/",
+    "pos": "n.",
+    "meaning": "迁移；迁徙",
+    "root": "migr = 移动",
+    "root_parts": [
+      {"part": "-migr-", "meaning": "移动"},
+      {"part": "-ation", "meaning": "名词后缀，行为"}
+    ],
+    "root_note": "migr（移动）+ ation（行为）→ 移动的过程 → 迁移、迁徙。",
+    "phrase": "The migration of birds lasts three months.",
+    "phrase_ipa": "/ðə maɪˈɡreɪʃən əv bɝdz læsts θri mʌnθs/",
+    "phrase_cn": "鸟类的迁徙持续三个月。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "migr"
+  },
+  {
+    "word": "migratory",
+    "ipa": "/ˈmaɪɡrəˌtɔri/",
+    "pos": "adj.",
+    "meaning": "迁徙的；移居的",
+    "root": "migr = 移动",
+    "root_parts": [
+      {"part": "-migr-", "meaning": "移动"},
+      {"part": "-atory", "meaning": "形容词后缀，有……习性的"}
+    ],
+    "root_note": "migr（移动）+ atory（有……习性的）→ 有移动习性的 → 迁徙的。",
+    "phrase": "These migratory birds fly thousands of miles.",
+    "phrase_ipa": "/ðiz ˈmaɪɡrəˌtɔri bɝdz flaɪ ˈθaʊzəndz əv maɪlz/",
+    "phrase_cn": "这些候鸟飞行数千英里。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "migr"
+  },
+  {
+    "word": "complicate",
+    "ipa": "/ˈkɑmpləˌkeɪt/",
+    "pos": "v.",
+    "meaning": "使复杂；使恶化",
+    "root": "plic = 折叠/重叠",
+    "root_parts": [
+      {"part": "com-", "meaning": "一起"},
+      {"part": "-plic-", "meaning": "折叠"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "com（一起）+ plic（折叠）+ ate（动词）→ 层层叠在一起 → 使复杂。",
+    "phrase": "Don't complicate a simple question like that.",
+    "phrase_ipa": "/doʊnt ˈkɑmpləˌkeɪt ə ˈsɪmpəl ˈkwɛstʃən laɪk ðæt/",
+    "phrase_cn": "别把这么简单的问题搞复杂。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "plic"
+  },
+  {
+    "word": "explicit",
+    "ipa": "/ɪkˈsplɪsɪt/",
+    "pos": "adj.",
+    "meaning": "明确的；清楚的",
+    "root": "plic = 折叠",
+    "root_parts": [
+      {"part": "ex-", "meaning": "向外"},
+      {"part": "-plic-", "meaning": "折叠"},
+      {"part": "-it", "meaning": "形容词后缀"}
+    ],
+    "root_note": "ex（向外）+ plic（折叠）+ it → 完全展开、毫无遮挡 → 明确的。",
+    "phrase": "She gave explicit instructions before leaving.",
+    "phrase_ipa": "/ʃi ɡeɪv ɪkˈsplɪsɪt ɪnˈstrʌkʃənz bɪˈfɔr ˈlivɪŋ/",
+    "phrase_cn": "她离开前给出了明确的指示。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "plic"
+  },
+  {
+    "word": "implicit",
+    "ipa": "/ɪmˈplɪsɪt/",
+    "pos": "adj.",
+    "meaning": "含蓄的；隐含的",
+    "root": "plic = 折叠",
+    "root_parts": [
+      {"part": "im-", "meaning": "向内"},
+      {"part": "-plic-", "meaning": "折叠"},
+      {"part": "-it", "meaning": "形容词后缀"}
+    ],
+    "root_note": "im（向内）+ plic（折叠）+ it → 折在里面没有明说 → 含蓄的。",
+    "phrase": "There was an implicit threat in his voice.",
+    "phrase_ipa": "/ðɛr wʌz ən ɪmˈplɪsɪt θrɛt ɪn hɪz vɔɪs/",
+    "phrase_cn": "他的语气里带着隐含的威胁。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "plic"
+  },
+  {
+    "word": "replicate",
+    "ipa": "/ˈrɛpləˌkeɪt/",
+    "pos": "v.",
+    "meaning": "复制；重现",
+    "root": "plic = 折叠",
+    "root_parts": [
+      {"part": "re-", "meaning": "再、又"},
+      {"part": "-plic-", "meaning": "折叠"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "re（再）+ plic（折叠）+ ate（动词）→ 照原样再折一层 → 复制、重现。",
+    "phrase": "Other labs failed to replicate these results.",
+    "phrase_ipa": "/ˈʌðɚ læbz feɪld tə ˈrɛpləˌkeɪt ðiz rɪˈzʌlts/",
+    "phrase_cn": "其他实验室未能重现这些结果。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "plic"
+  },
+  {
+    "word": "duplicate",
+    "ipa": "/ˈdupləˌkeɪt/",
+    "pos": "v.",
+    "meaning": "复制；重复",
+    "root": "plic = 折叠",
+    "root_parts": [
+      {"part": "du-", "meaning": "二、两"},
+      {"part": "-plic-", "meaning": "折叠"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "du（二）+ plic（折叠）+ ate（动词）→ 折成一模一样的两份 → 复制。",
+    "phrase": "Do not duplicate this key without permission.",
+    "phrase_ipa": "/du nɑt ˈdupləˌkeɪt ðɪs ki wɪˈθaʊt pɚˈmɪʃən/",
+    "phrase_cn": "未经允许不要复制这把钥匙。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "plic"
+  },
+  {
+    "word": "apply",
+    "ipa": "/əˈplaɪ/",
+    "pos": "v.",
+    "meaning": "申请；应用",
+    "root": "ply = 折叠/应用",
+    "root_parts": [
+      {"part": "ap-", "meaning": "=ad-，朝向"},
+      {"part": "-ply-", "meaning": "折叠"}
+    ],
+    "root_note": "ap（朝向）+ ply（折叠）→ 把东西贴到对象上 → 应用、申请。",
+    "phrase": "You should apply for the job today.",
+    "phrase_ipa": "/ju ʃʊd əˈplaɪ fɚ ðə dʒɑb təˈdeɪ/",
+    "phrase_cn": "你今天应该去申请这份工作。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "ply"
+  },
+  {
+    "word": "imply",
+    "ipa": "/ɪmˈplaɪ/",
+    "pos": "v.",
+    "meaning": "暗示；意味着",
+    "root": "ply = 折叠",
+    "root_parts": [
+      {"part": "im-", "meaning": "向内"},
+      {"part": "-ply-", "meaning": "折叠"}
+    ],
+    "root_note": "im（向内）+ ply（折叠）→ 话里有话折在里面 → 暗示。",
+    "phrase": "Her silence seemed to imply consent.",
+    "phrase_ipa": "/hɚ ˈsaɪləns simd tə ɪmˈplaɪ kənˈsɛnt/",
+    "phrase_cn": "她的沉默似乎暗示同意。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "ply"
+  },
+  {
+    "word": "reply",
+    "ipa": "/rɪˈplaɪ/",
+    "pos": "v./n.",
+    "meaning": "回答；回复",
+    "root": "ply = 折叠",
+    "root_parts": [
+      {"part": "re-", "meaning": "回"},
+      {"part": "-ply-", "meaning": "折叠"}
+    ],
+    "root_note": "re（回）+ ply（折叠）→ 把话折回去还给对方 → 回答。",
+    "phrase": "Please reply to my email by noon.",
+    "phrase_ipa": "/pliz rɪˈplaɪ tə maɪ ˈimeɪl baɪ nun/",
+    "phrase_cn": "请在中午前回复我的邮件。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "ply"
+  },
+  {
+    "word": "supply",
+    "ipa": "/səˈplaɪ/",
+    "pos": "v./n.",
+    "meaning": "供应；供给",
+    "root": "ply = 折叠",
+    "root_parts": [
+      {"part": "sup-", "meaning": "=sub-，从下往上"},
+      {"part": "-ply-", "meaning": "折叠"}
+    ],
+    "root_note": "sup（从下往上）+ ply（折）→ 不断往上补充 → 供应。",
+    "phrase": "The farm supplies fresh milk every morning.",
+    "phrase_ipa": "/ðə fɑrm səˈplaɪz frɛʃ mɪlk ˈɛvɚi ˈmɔrnɪŋ/",
+    "phrase_cn": "这家农场每天早上供应新鲜牛奶。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "ply"
+  },
+  {
+    "word": "multiply",
+    "ipa": "/ˈmʌltəˌplaɪ/",
+    "pos": "v.",
+    "meaning": "乘；繁殖；成倍增加",
+    "root": "ply = 折叠",
+    "root_parts": [
+      {"part": "multi-", "meaning": "多"},
+      {"part": "-ply-", "meaning": "折叠"}
+    ],
+    "root_note": "multi（多）+ ply（折叠）→ 折成许多层 → 成倍增加、繁殖。",
+    "phrase": "Bacteria multiply quickly in warm water.",
+    "phrase_ipa": "/bækˈtɪriə ˈmʌltəˌplaɪ ˈkwɪkli ɪn wɔrm ˈwɔtɚ/",
+    "phrase_cn": "细菌在温水中迅速繁殖。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "ply"
+  },
+  {
+    "word": "contribute",
+    "ipa": "/kənˈtrɪbjut/",
+    "pos": "v.",
+    "meaning": "贡献；捐献；促成",
+    "root": "trib = 给予/分配",
+    "root_parts": [
+      {"part": "con-", "meaning": "一起"},
+      {"part": "-trib-", "meaning": "给予"},
+      {"part": "-ute", "meaning": "动词后缀"}
+    ],
+    "root_note": "con（一起）+ trib（给予）+ ute → 一起拿出东西给公家 → 贡献。",
+    "phrase": "Everyone should contribute to the community fund.",
+    "phrase_ipa": "/ˈɛvriˌwʌn ʃʊd kənˈtrɪbjut tə ðə kəˈmjunəti fʌnd/",
+    "phrase_cn": "每个人都应该向社区基金捐款。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "trib"
+  },
+  {
+    "word": "distribute",
+    "ipa": "/dɪˈstrɪbjut/",
+    "pos": "v.",
+    "meaning": "分发；分配；分布",
+    "root": "trib = 给予/分配",
+    "root_parts": [
+      {"part": "dis-", "meaning": "分开"},
+      {"part": "-trib-", "meaning": "分配"},
+      {"part": "-ute", "meaning": "动词后缀"}
+    ],
+    "root_note": "dis（分开）+ trib（分配）+ ute → 分开给出去 → 分发。",
+    "phrase": "Volunteers distributed food to the flood victims.",
+    "phrase_ipa": "/ˌvɑlənˈtɪrz dɪˈstrɪbjutɪd fud tə ðə flʌd ˈvɪktɪmz/",
+    "phrase_cn": "志愿者向洪灾灾民分发食物。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "trib"
+  },
+  {
+    "word": "attribute",
+    "ipa": "/əˈtrɪbjut/",
+    "pos": "v./n.",
+    "meaning": "把……归因于；属性",
+    "root": "trib = 给予",
+    "root_parts": [
+      {"part": "at-", "meaning": "=ad-，朝向"},
+      {"part": "-trib-", "meaning": "给予"},
+      {"part": "-ute", "meaning": "动词后缀"}
+    ],
+    "root_note": "at（朝向）+ trib（给予）+ ute → 把原因给到某处 → 归因于。",
+    "phrase": "He attributed his success to hard work.",
+    "phrase_ipa": "/hi əˈtrɪbjutɪd hɪz səkˈsɛs tə hɑrd wɝk/",
+    "phrase_cn": "他把自己的成功归因于努力。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "trib"
+  },
+  {
+    "word": "tribute",
+    "ipa": "/ˈtrɪbjut/",
+    "pos": "n.",
+    "meaning": "致敬；贡品",
+    "root": "trib = 给予",
+    "root_parts": [
+      {"part": "-trib-", "meaning": "给予"},
+      {"part": "-ute", "meaning": "名词后缀"}
+    ],
+    "root_note": "trib（给予）+ ute（名词）→ 献上去的东西 → 贡品、致敬。",
+    "phrase": "The film is a tribute to her teacher.",
+    "phrase_ipa": "/ðə fɪlm ɪz ə ˈtrɪbjut tə hɚ ˈtitʃɚ/",
+    "phrase_cn": "这部电影是对她老师的致敬。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "trib"
+  },
+  {
+    "word": "retribution",
+    "ipa": "/ˌrɛtrəˈbjuʃən/",
+    "pos": "n.",
+    "meaning": "报应；惩罚",
+    "root": "trib = 给予",
+    "root_parts": [
+      {"part": "re-", "meaning": "回"},
+      {"part": "-trib-", "meaning": "给予"},
+      {"part": "-ution", "meaning": "名词后缀"}
+    ],
+    "root_note": "re（回）+ trib（给予）+ ution → 还回去的东西 → 报应、惩罚。",
+    "phrase": "They feared retribution for their cruel acts.",
+    "phrase_ipa": "/ðeɪ fɪrd ˌrɛtrəˈbjuʃən fɚ ðɛr ˈkruəl ækts/",
+    "phrase_cn": "他们害怕因残忍行径遭到报应。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "trib"
+  },
+  {
+    "word": "reserve",
+    "ipa": "/rɪˈzɝv/",
+    "pos": "v./n.",
+    "meaning": "预订；保留；储备",
+    "root": "serv = 服务/保存",
+    "root_parts": [
+      {"part": "re-", "meaning": "回、留住"},
+      {"part": "-serv-", "meaning": "保存"},
+      {"part": "-e", "meaning": "词尾"}
+    ],
+    "root_note": "re（留住）+ serv（保存）→ 留着不动、存起来 → 保留、预订。",
+    "phrase": "I reserved a table for four people.",
+    "phrase_ipa": "/aɪ rɪˈzɝvd ə ˈteɪbəl fɚ fɔr ˈpipəl/",
+    "phrase_cn": "我订了一张四人桌。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "serv"
+  },
+  {
+    "word": "observe",
+    "ipa": "/əbˈzɝv/",
+    "pos": "v.",
+    "meaning": "观察；遵守",
+    "root": "serv = 保存",
+    "root_parts": [
+      {"part": "ob-", "meaning": "朝向"},
+      {"part": "-serv-", "meaning": "保存、看守"},
+      {"part": "-e", "meaning": "词尾"}
+    ],
+    "root_note": "ob（朝向）+ serv（看守）→ 朝着目标一直盯着 → 观察。",
+    "phrase": "Scientists observe the stars every clear night.",
+    "phrase_ipa": "/ˈsaɪəntɪsts əbˈzɝv ðə stɑrz ˈɛvɚi klɪr naɪt/",
+    "phrase_cn": "科学家在每个晴朗的夜晚观察星星。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "serv"
+  },
+  {
+    "word": "deserve",
+    "ipa": "/dɪˈzɝv/",
+    "pos": "v.",
+    "meaning": "应得；值得",
+    "root": "serv = 服务",
+    "root_parts": [
+      {"part": "de-", "meaning": "加强"},
+      {"part": "-serv-", "meaning": "服务"},
+      {"part": "-e", "meaning": "词尾"}
+    ],
+    "root_note": "de（加强）+ serv（服务）→ 尽心服务就该有回报 → 应得。",
+    "phrase": "You deserve a long rest after this.",
+    "phrase_ipa": "/ju dɪˈzɝv ə lɔŋ rɛst ˈæftɚ ðɪs/",
+    "phrase_cn": "这件事之后你应该好好休息一下。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "serv"
+  },
+  {
+    "word": "servant",
+    "ipa": "/ˈsɝvənt/",
+    "pos": "n.",
+    "meaning": "仆人；公务员",
+    "root": "serv = 服务",
+    "root_parts": [
+      {"part": "-serv-", "meaning": "服务"},
+      {"part": "-ant", "meaning": "……的人"}
+    ],
+    "root_note": "serv（服务）+ ant（人）→ 提供服务的人 → 仆人。",
+    "phrase": "The old servant opened the heavy door.",
+    "phrase_ipa": "/ði oʊld ˈsɝvənt ˈoʊpənd ðə ˈhɛvi dɔr/",
+    "phrase_cn": "老仆人打开了那扇沉重的门。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "serv"
+  },
+  {
+    "word": "conservative",
+    "ipa": "/kənˈsɝvətɪv/",
+    "pos": "adj.",
+    "meaning": "保守的；保守派的",
+    "root": "serv = 保存",
+    "root_parts": [
+      {"part": "con-", "meaning": "加强"},
+      {"part": "-serv-", "meaning": "保存"},
+      {"part": "-ative", "meaning": "形容词后缀"}
+    ],
+    "root_note": "con（加强）+ serv（保存）+ ative → 一心保存旧样子 → 保守的。",
+    "phrase": "His conservative views upset the young staff.",
+    "phrase_ipa": "/hɪz kənˈsɝvətɪv vjuz əpˈsɛt ðə jʌŋ stæf/",
+    "phrase_cn": "他保守的观点让年轻员工不满。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "serv"
+  },
+  {
+    "word": "signal",
+    "ipa": "/ˈsɪɡnəl/",
+    "pos": "n./v.",
+    "meaning": "信号；示意",
+    "root": "sign = 标记",
+    "root_parts": [
+      {"part": "-sign-", "meaning": "标记"},
+      {"part": "-al", "meaning": "名词后缀"}
+    ],
+    "root_note": "sign（标记）+ al（名词）→ 用来做标记的东西 → 信号。",
+    "phrase": "The phone lost its signal underground.",
+    "phrase_ipa": "/ðə foʊn lɔst ɪts ˈsɪɡnəl ˈʌndɚˌɡraʊnd/",
+    "phrase_cn": "手机在地下失去了信号。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "sign"
+  },
+  {
+    "word": "design",
+    "ipa": "/dɪˈzaɪn/",
+    "pos": "n./v.",
+    "meaning": "设计；构思",
+    "root": "sign = 标记",
+    "root_parts": [
+      {"part": "de-", "meaning": "出、下"},
+      {"part": "-sign-", "meaning": "标记"}
+    ],
+    "root_note": "de（出）+ sign（标记）→ 把标记一笔笔标出来 → 设计。",
+    "phrase": "They design furniture from recycled wood.",
+    "phrase_ipa": "/ðeɪ dɪˈzaɪn ˈfɝnɪtʃɚ frəm riˈsaɪkəld wʊd/",
+    "phrase_cn": "他们用回收木材设计家具。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "sign"
+  },
+  {
+    "word": "significant",
+    "ipa": "/sɪɡˈnɪfɪkənt/",
+    "pos": "adj.",
+    "meaning": "重要的；显著的",
+    "root": "sign = 标记",
+    "root_parts": [
+      {"part": "-sign-", "meaning": "标记"},
+      {"part": "-ific", "meaning": "使……的"},
+      {"part": "-ant", "meaning": "形容词后缀"}
+    ],
+    "root_note": "sign（标记）+ ific（使）+ ant → 值得做标记的 → 重要的。",
+    "phrase": "This study shows a significant drop in sales.",
+    "phrase_ipa": "/ðɪs ˈstʌdi ʃoʊz ə sɪɡˈnɪfɪkənt drɑp ɪn seɪlz/",
+    "phrase_cn": "这项研究显示销售额显著下降。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "sign"
+  },
+  {
+    "word": "assign",
+    "ipa": "/əˈsaɪn/",
+    "pos": "v.",
+    "meaning": "分配；指派",
+    "root": "sign = 标记",
+    "root_parts": [
+      {"part": "as-", "meaning": "=ad-，朝向"},
+      {"part": "-sign-", "meaning": "标记"}
+    ],
+    "root_note": "as（朝向）+ sign（标记）→ 标上名字分给人 → 指派。",
+    "phrase": "The teacher assigned each student a topic.",
+    "phrase_ipa": "/ðə ˈtitʃɚ əˈsaɪnd itʃ ˈstudənt ə ˈtɑpɪk/",
+    "phrase_cn": "老师给每个学生分配了一个题目。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "sign"
+  },
+  {
+    "word": "designate",
+    "ipa": "/ˈdɛzɪɡˌneɪt/",
+    "pos": "v.",
+    "meaning": "指定；命名",
+    "root": "sign = 标记",
+    "root_parts": [
+      {"part": "de-", "meaning": "出"},
+      {"part": "-sign-", "meaning": "标记"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "de（出）+ sign（标记）+ ate → 标出来指明是哪一个 → 指定。",
+    "phrase": "They designated this area as a national park.",
+    "phrase_ipa": "/ðeɪ ˈdɛzɪɡˌneɪtɪd ðɪs ˈɛriə æz ə ˈnæʃənəl pɑrk/",
+    "phrase_cn": "他们把这片区域指定为国家公园。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "sign"
+  },
+  {
+    "word": "distort",
+    "ipa": "/dɪˈstɔrt/",
+    "pos": "v.",
+    "meaning": "扭曲；歪曲",
+    "root": "tort = 扭曲",
+    "root_parts": [
+      {"part": "dis-", "meaning": "坏、偏离"},
+      {"part": "-tort-", "meaning": "扭曲"}
+    ],
+    "root_note": "dis（偏离）+ tort（扭曲）→ 扭得偏离原样 → 歪曲。",
+    "phrase": "The media often distort the facts.",
+    "phrase_ipa": "/ðə ˈmidiə ˈɔfən dɪˈstɔrt ðə fækts/",
+    "phrase_cn": "媒体常常歪曲事实。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "tort"
+  },
+  {
+    "word": "torture",
+    "ipa": "/ˈtɔrtʃɚ/",
+    "pos": "n./v.",
+    "meaning": "折磨；拷打",
+    "root": "tort = 扭曲",
+    "root_parts": [
+      {"part": "-tort-", "meaning": "扭曲"},
+      {"part": "-ure", "meaning": "名词/动词后缀"}
+    ],
+    "root_note": "tort（扭曲）+ ure（后缀）→ 把身体扭到极痛 → 折磨。",
+    "phrase": "Waiting for the result was pure torture.",
+    "phrase_ipa": "/ˈweɪtɪŋ fɚ ðə rɪˈzʌlt wʌz pjʊr ˈtɔrtʃɚ/",
+    "phrase_cn": "等待结果的过程纯粹是折磨。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "tort"
+  },
+  {
+    "word": "retort",
+    "ipa": "/rɪˈtɔrt/",
+    "pos": "v./n.",
+    "meaning": "反驳；回嘴",
+    "root": "tort = 扭曲",
+    "root_parts": [
+      {"part": "re-", "meaning": "回"},
+      {"part": "-tort-", "meaning": "扭曲"}
+    ],
+    "root_note": "re（回）+ tort（扭）→ 把话扭回去顶对方 → 反驳。",
+    "phrase": "She retorted that the plan was unfair.",
+    "phrase_ipa": "/ʃi rɪˈtɔrtɪd ðæt ðə plæn wʌz ʌnˈfɛr/",
+    "phrase_cn": "她反驳说这个计划不公平。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "tort"
+  },
+  {
+    "word": "extort",
+    "ipa": "/ɪkˈstɔrt/",
+    "pos": "v.",
+    "meaning": "敲诈；勒索",
+    "root": "tort = 扭曲",
+    "root_parts": [
+      {"part": "ex-", "meaning": "向外"},
+      {"part": "-tort-", "meaning": "扭曲"}
+    ],
+    "root_note": "ex（向外）+ tort（扭）→ 硬把别人的东西扭出来 → 勒索。",
+    "phrase": "He tried to extort money from his boss.",
+    "phrase_ipa": "/hi traɪd tə ɪkˈstɔrt ˈmʌni frəm hɪz bɔs/",
+    "phrase_cn": "他试图向老板勒索钱财。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "tort"
+  },
+  {
+    "word": "tortuous",
+    "ipa": "/ˈtɔrtʃuəs/",
+    "pos": "adj.",
+    "meaning": "曲折的；转弯抹角的",
+    "root": "tort = 扭曲",
+    "root_parts": [
+      {"part": "-tort-", "meaning": "扭曲"},
+      {"part": "-uous", "meaning": "形容词后缀"}
+    ],
+    "root_note": "tort（扭）+ uous（……的）→ 一路扭来扭去 → 曲折的。",
+    "phrase": "The road up the hill is tortuous.",
+    "phrase_ipa": "/ðə roʊd ʌp ðə hɪl ɪz ˈtɔrtʃuəs/",
+    "phrase_cn": "上山的路弯弯曲曲。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "tort"
+  },
+  {
+    "word": "command",
+    "ipa": "/kəˈmænd/",
+    "pos": "n./v.",
+    "meaning": "命令；指挥",
+    "root": "mand = 命令",
+    "root_parts": [
+      {"part": "com-", "meaning": "加强"},
+      {"part": "-mand-", "meaning": "命令"}
+    ],
+    "root_note": "com（加强）+ mand（命令）→ 郑重地下达指令 → 命令。",
+    "phrase": "The captain commanded his men to retreat.",
+    "phrase_ipa": "/ðə ˈkæptən kəˈmændɪd hɪz mɛn tə rɪˈtrit/",
+    "phrase_cn": "上尉命令手下撤退。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "mand"
+  },
+  {
+    "word": "demand",
+    "ipa": "/dɪˈmænd/",
+    "pos": "n./v.",
+    "meaning": "要求；需求",
+    "root": "mand = 命令",
+    "root_parts": [
+      {"part": "de-", "meaning": "加强"},
+      {"part": "-mand-", "meaning": "命令"}
+    ],
+    "root_note": "de（加强）+ mand（命令）→ 强硬地提出要求 → 需求。",
+    "phrase": "Customers demand better service these days.",
+    "phrase_ipa": "/ˈkʌstəmɚz dɪˈmænd ˈbɛtɚ ˈsɝvɪs ðiz deɪz/",
+    "phrase_cn": "如今顾客要求更好的服务。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "mand"
+  },
+  {
+    "word": "mandate",
+    "ipa": "/ˈmændeɪt/",
+    "pos": "n./v.",
+    "meaning": "授权；命令",
+    "root": "mand = 命令",
+    "root_parts": [
+      {"part": "-mand-", "meaning": "命令"},
+      {"part": "-ate", "meaning": "名词/动词后缀"}
+    ],
+    "root_note": "mand（命令）+ ate（后缀）→ 正式下达的命令 → 授权。",
+    "phrase": "The new law mandates cleaner factory emissions.",
+    "phrase_ipa": "/ðə nu lɔ ˈmændeɪts ˈklinɚ ˈfæktəri ɪˈmɪʃənz/",
+    "phrase_cn": "新法律强制要求工厂减少排放。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "mand"
+  },
+  {
+    "word": "recommend",
+    "ipa": "/ˌrɛkəˈmɛnd/",
+    "pos": "v.",
+    "meaning": "推荐；建议",
+    "root": "mand = 命令/委托",
+    "root_parts": [
+      {"part": "re-", "meaning": "加强"},
+      {"part": "com-", "meaning": "一起"},
+      {"part": "-mend-", "meaning": "委托（=mand）"}
+    ],
+    "root_note": "re（加强）+ commend（郑重托付）→ 满怀信任地托付给人 → 推荐。",
+    "phrase": "I recommend this book to every beginner.",
+    "phrase_ipa": "/aɪ ˌrɛkəˈmɛnd ðɪs bʊk tə ˈɛvri bɪˈɡɪnɚ/",
+    "phrase_cn": "我把这本书推荐给每一位初学者。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "mand"
+  },
+  {
+    "word": "mandatory",
+    "ipa": "/ˈmændəˌtɔri/",
+    "pos": "adj.",
+    "meaning": "强制的；义务的",
+    "root": "mand = 命令",
+    "root_parts": [
+      {"part": "-mand-", "meaning": "命令"},
+      {"part": "-atory", "meaning": "形容词后缀"}
+    ],
+    "root_note": "mand（命令）+ atory（……的）→ 由命令规定的 → 强制的。",
+    "phrase": "Wearing a helmet is mandatory on site.",
+    "phrase_ipa": "/ˈwɛrɪŋ ə ˈhɛlmɪt ɪz ˈmændəˌtɔri ɑn saɪt/",
+    "phrase_cn": "在工地上必须戴头盔。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "mand"
+  },
+  {
+    "word": "notify",
+    "ipa": "/ˈnoʊtəˌfaɪ/",
+    "pos": "v.",
+    "meaning": "通知；告知",
+    "root": "not = 知道/标记",
+    "root_parts": [
+      {"part": "-not-", "meaning": "知道"},
+      {"part": "-ify", "meaning": "使……，动词后缀"}
+    ],
+    "root_note": "not（知道）+ ify（使）→ 使人知道某事 → 通知。",
+    "phrase": "Please notify us of any change.",
+    "phrase_ipa": "/pliz ˈnoʊtəˌfaɪ ʌs əv ˈɛni tʃeɪndʒ/",
+    "phrase_cn": "如有任何变动请通知我们。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "not"
+  },
+  {
+    "word": "notice",
+    "ipa": "/ˈnoʊtɪs/",
+    "pos": "v./n.",
+    "meaning": "注意到；通知",
+    "root": "not = 知道",
+    "root_parts": [
+      {"part": "-not-", "meaning": "知道"},
+      {"part": "-ice", "meaning": "名词后缀"}
+    ],
+    "root_note": "not（知道）+ ice（名词）→ 进入知道的状态 → 注意。",
+    "phrase": "I noticed a strange smell in the room.",
+    "phrase_ipa": "/aɪ ˈnoʊtɪst ə streɪndʒ smɛl ɪn ðə rum/",
+    "phrase_cn": "我注意到房间里有股怪味。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "not"
+  },
+  {
+    "word": "notable",
+    "ipa": "/ˈnoʊtəbəl/",
+    "pos": "adj.",
+    "meaning": "显著的；值得注意的",
+    "root": "not = 标记",
+    "root_parts": [
+      {"part": "-not-", "meaning": "标记"},
+      {"part": "-able", "meaning": "可……的"}
+    ],
+    "root_note": "not（标记）+ able（可……的）→ 值得标出来的 → 显著的。",
+    "phrase": "The city is notable for its old bridges.",
+    "phrase_ipa": "/ðə ˈsɪti ɪz ˈnoʊtəbəl fɚ ɪts oʊld ˈbrɪdʒɪz/",
+    "phrase_cn": "这座城市以古老的桥梁闻名。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "not"
+  },
+  {
+    "word": "notion",
+    "ipa": "/ˈnoʊʃən/",
+    "pos": "n.",
+    "meaning": "概念；想法",
+    "root": "not = 知道",
+    "root_parts": [
+      {"part": "-not-", "meaning": "知道"},
+      {"part": "-ion", "meaning": "名词后缀"}
+    ],
+    "root_note": "not（知道）+ ion（名词）→ 心里知道到的东西 → 概念、想法。",
+    "phrase": "He rejected the notion of giving up.",
+    "phrase_ipa": "/hi rɪˈdʒɛktɪd ðə ˈnoʊʃən əv ˈɡɪvɪŋ ʌp/",
+    "phrase_cn": "他拒绝了放弃的念头。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "not"
+  },
+  {
+    "word": "notorious",
+    "ipa": "/noʊˈtɔriəs/",
+    "pos": "adj.",
+    "meaning": "臭名昭著的",
+    "root": "not = 知道",
+    "root_parts": [
+      {"part": "-not-", "meaning": "知道"},
+      {"part": "-orious", "meaning": "形容词后缀"}
+    ],
+    "root_note": "not（知道）+ orious（……的）→ 人人都知道的（坏名声）→ 臭名昭著的。",
+    "phrase": "This street is notorious for heavy traffic.",
+    "phrase_ipa": "/ðɪs strit ɪz noʊˈtɔriəs fɚ ˈhɛvi ˈtræfɪk/",
+    "phrase_cn": "这条街因交通拥堵而出了名。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "not"
+  },
+  {
+    "word": "novel",
+    "ipa": "/ˈnɑvəl/",
+    "pos": "n./adj.",
+    "meaning": "小说；新颖的",
+    "root": "nov = 新",
+    "root_parts": [
+      {"part": "-nov-", "meaning": "新"},
+      {"part": "-el", "meaning": "名词后缀，物"}
+    ],
+    "root_note": "nov（新）+ el（物）→ 新写出来的故事 → 小说；新的 → 新颖的。",
+    "phrase": "Her first novel became a bestseller.",
+    "phrase_ipa": "/hɚ fɝst ˈnɑvəl bɪˈkeɪm ə ˈbɛstˌsɛlɚ/",
+    "phrase_cn": "她的第一部小说成了畅销书。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "nov"
+  },
+  {
+    "word": "innovate",
+    "ipa": "/ˈɪnəˌveɪt/",
+    "pos": "v.",
+    "meaning": "创新；革新",
+    "root": "nov = 新",
+    "root_parts": [
+      {"part": "in-", "meaning": "使"},
+      {"part": "-nov-", "meaning": "新"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "in（使）+ nov（新）+ ate（动词）→ 使旧东西变新 → 创新。",
+    "phrase": "Small firms must innovate to survive.",
+    "phrase_ipa": "/smɔl fɝmz mʌst ˈɪnəˌveɪt tə sɚˈvaɪv/",
+    "phrase_cn": "小公司必须创新才能生存。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "nov"
+  },
+  {
+    "word": "renovate",
+    "ipa": "/ˈrɛnəˌveɪt/",
+    "pos": "v.",
+    "meaning": "翻新；整修",
+    "root": "nov = 新",
+    "root_parts": [
+      {"part": "re-", "meaning": "再"},
+      {"part": "-nov-", "meaning": "新"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "re（再）+ nov（新）+ ate（动词）→ 让旧房子再变新 → 翻新。",
+    "phrase": "They plan to renovate the old theater.",
+    "phrase_ipa": "/ðeɪ plæn tə ˈrɛnəˌveɪt ði oʊld ˈθiətɚ/",
+    "phrase_cn": "他们计划翻新那座旧剧院。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "nov"
+  },
+  {
+    "word": "novice",
+    "ipa": "/ˈnɑvɪs/",
+    "pos": "n.",
+    "meaning": "新手；初学者",
+    "root": "nov = 新",
+    "root_parts": [
+      {"part": "-nov-", "meaning": "新"},
+      {"part": "-ice", "meaning": "人、状态"}
+    ],
+    "root_note": "nov（新）+ ice（人）→ 刚入门的新人 → 新手。",
+    "phrase": "As a novice, he asked many questions.",
+    "phrase_ipa": "/æz ə ˈnɑvɪs hi æskt ˈmɛni ˈkwɛstʃənz/",
+    "phrase_cn": "作为新手，他问了很多问题。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "nov"
+  },
+  {
+    "word": "novelty",
+    "ipa": "/ˈnɑvəlti/",
+    "pos": "n.",
+    "meaning": "新奇；新鲜事物",
+    "root": "nov = 新",
+    "root_parts": [
+      {"part": "-nov-", "meaning": "新"},
+      {"part": "-el", "meaning": "名词后缀"},
+      {"part": "-ty", "meaning": "名词后缀，性质"}
+    ],
+    "root_note": "nov（新）+ el + ty（性质）→ 新的性质 → 新奇、新鲜事物。",
+    "phrase": "The novelty of the job soon wore off.",
+    "phrase_ipa": "/ðə ˈnɑvəlti əv ðə dʒɑb sun wɔr ɔf/",
+    "phrase_cn": "这份工作的新鲜感很快就消失了。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "nov"
+  }
+]

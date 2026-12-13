@@ -1,0 +1,931 @@
+[
+  {
+    "word": "antonym",
+    "ipa": "/ˈæntəˌnɪm/",
+    "pos": "n.",
+    "meaning": "反义词",
+    "root": "anti = 相反；onym = 名字",
+    "root_parts": [
+      {"part": "anti-", "meaning": "相反"},
+      {"part": "-onym", "meaning": "名字，词"}
+    ],
+    "root_note": "anti（相反）+ onym（名字、词）→ 意思正好相反的词 → 反义词。",
+    "phrase": "Hot is the antonym of cold.",
+    "phrase_ipa": "/hɑt ɪz ði ˈæntəˌnɪm əv koʊld/",
+    "phrase_cn": "hot 是 cold 的反义词。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "nom/nym"
+  },
+  {
+    "word": "pseudonym",
+    "ipa": "/ˈsudəˌnɪm/",
+    "pos": "n.",
+    "meaning": "笔名；假名",
+    "root": "pseudo = 假；onym = 名字",
+    "root_parts": [
+      {"part": "pseud-", "meaning": "假的"},
+      {"part": "-onym", "meaning": "名字"}
+    ],
+    "root_note": "pseud（假）+ onym（名字）→ 假的名字 → 笔名、假名。",
+    "phrase": "The writer published the novel under a pseudonym.",
+    "phrase_ipa": "/ðə ˈraɪtɚ ˈpʌblɪʃt ðə ˈnɑvəl ˈʌndɚ ə ˈsudəˌnɪm/",
+    "phrase_cn": "那位作家用笔名出版了这部小说。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "nom/nym"
+  },
+  {
+    "word": "anonymity",
+    "ipa": "/ˌænəˈnɪməti/",
+    "pos": "n.",
+    "meaning": "匿名；无名",
+    "root": "an = 无；onym = 名字",
+    "root_parts": [
+      {"part": "an-", "meaning": "无，没有"},
+      {"part": "-onym-", "meaning": "名字"},
+      {"part": "-ity", "meaning": "名词后缀，状态"}
+    ],
+    "root_note": "an（无）+ onym（名字）+ ity（状态）→ 没有名字的状态 → 匿名。",
+    "phrase": "The witness spoke on condition of anonymity.",
+    "phrase_ipa": "/ðə ˈwɪtnəs spoʊk ɑn kənˈdɪʃən əv ˌænəˈnɪməti/",
+    "phrase_cn": "那位证人以匿名为条件发言。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "nom/nym"
+  },
+  {
+    "word": "acronym",
+    "ipa": "/ˈækrəˌnɪm/",
+    "pos": "n.",
+    "meaning": "首字母缩略词",
+    "root": "acro = 开头；onym = 名字",
+    "root_parts": [
+      {"part": "acr-", "meaning": "开头，顶端"},
+      {"part": "-onym", "meaning": "名字，词"}
+    ],
+    "root_note": "acro（开头）+ onym（名字）→ 由开头字母组成的词 → 缩略词。",
+    "phrase": "The word laser began as an acronym.",
+    "phrase_ipa": "/ðə wɝd ˈleɪzɚ bɪˈɡæn əz ən ˈækrəˌnɪm/",
+    "phrase_cn": "laser 这个词最初是一个首字母缩略词。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "nom/nym"
+  },
+  {
+    "word": "nominee",
+    "ipa": "/ˌnɑməˈni/",
+    "pos": "n.",
+    "meaning": "被提名者；候选人",
+    "root": "nomin = 名字；ee = 被…的人",
+    "root_parts": [
+      {"part": "-nomin-", "meaning": "名字"},
+      {"part": "-ee", "meaning": "被…的人"}
+    ],
+    "root_note": "nomin（名字）+ ee（被…的人）→ 名字被报上去的人 → 被提名者。",
+    "phrase": "The nominee gave a short acceptance speech.",
+    "phrase_ipa": "/ðə ˌnɑməˈni ɡeɪv ə ʃɔrt əkˈsɛptəns spitʃ/",
+    "phrase_cn": "被提名者做了简短的表态发言。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "nom/nym"
+  },
+  {
+    "word": "advocate",
+    "ipa": "/ˈædvəkeɪt/",
+    "pos": "v.",
+    "meaning": "提倡；主张",
+    "root": "ad = 朝向；voc = 叫",
+    "root_parts": [
+      {"part": "ad-", "meaning": "朝向"},
+      {"part": "-voc-", "meaning": "叫，发声"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "ad（朝向）+ voc（叫）+ ate → 朝着大众发声支持 → 提倡、主张。",
+    "phrase": "She advocates a ban on plastic bags.",
+    "phrase_ipa": "/ʃi ˈædvəkeɪts ə bæn ɑn ˈplæstɪk bæɡz/",
+    "phrase_cn": "她主张禁用塑料袋。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "voc/vok"
+  },
+  {
+    "word": "evoke",
+    "ipa": "/ɪˈvoʊk/",
+    "pos": "v.",
+    "meaning": "唤起；引起",
+    "root": "e = 向外；vok = 叫",
+    "root_parts": [
+      {"part": "e-", "meaning": "向外"},
+      {"part": "-vok-", "meaning": "叫，召唤"},
+      {"part": "-e", "meaning": "动词词尾"}
+    ],
+    "root_note": "e（向外）+ vok（叫）→ 把沉睡的记忆叫出来 → 唤起。",
+    "phrase": "The old song evoked memories of my childhood.",
+    "phrase_ipa": "/ði oʊld sɔŋ ɪˈvoʊkt ˈmɛmɚiz əv maɪ ˈtʃaɪldhʊd/",
+    "phrase_cn": "那首老歌唤起了我童年的回忆。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "voc/vok"
+  },
+  {
+    "word": "revoke",
+    "ipa": "/rɪˈvoʊk/",
+    "pos": "v.",
+    "meaning": "撤销；吊销",
+    "root": "re = 回；vok = 叫",
+    "root_parts": [
+      {"part": "re-", "meaning": "回，往回"},
+      {"part": "-vok-", "meaning": "叫"},
+      {"part": "-e", "meaning": "动词词尾"}
+    ],
+    "root_note": "re（往回）+ vok（叫）→ 把已发出的命令叫回来 → 撤销、吊销。",
+    "phrase": "The city revoked his driving license.",
+    "phrase_ipa": "/ðə ˈsɪti rɪˈvoʊkt hɪz ˈdraɪvɪŋ ˈlaɪsəns/",
+    "phrase_cn": "市政当局吊销了他的驾照。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "voc/vok"
+  },
+  {
+    "word": "vocation",
+    "ipa": "/voʊˈkeɪʃən/",
+    "pos": "n.",
+    "meaning": "职业；天职；使命感",
+    "root": "voc = 叫；ation = 名词后缀",
+    "root_parts": [
+      {"part": "-voc-", "meaning": "叫，召唤"},
+      {"part": "-ation", "meaning": "名词后缀"}
+    ],
+    "root_note": "voc（召唤）+ ation → 内心被召唤去做的事 → 职业、天职。",
+    "phrase": "Teaching is more than a job, it's a vocation.",
+    "phrase_ipa": "/ˈtitʃɪŋ ɪz mɔr ðæn ə dʒɑb ɪts ə voʊˈkeɪʃən/",
+    "phrase_cn": "教书不只是一份工作，更是一种使命。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "voc/vok"
+  },
+  {
+    "word": "vocabulary",
+    "ipa": "/vəˈkæbjəˌlɛri/",
+    "pos": "n.",
+    "meaning": "词汇；词汇量",
+    "root": "voc = 说；ary = 集合",
+    "root_parts": [
+      {"part": "-voc-", "meaning": "说，声音"},
+      {"part": "-abul-", "meaning": "可用之物"},
+      {"part": "-ary", "meaning": "集合名词后缀"}
+    ],
+    "root_note": "voc（说）+ bul（可用之物）+ ary（集合）→ 供说话使用的词 → 词汇。",
+    "phrase": "Reading widely builds a large vocabulary.",
+    "phrase_ipa": "/ˈridɪŋ ˈwaɪdli bɪldz ə lɑrdʒ vəˈkæbjəˌlɛri/",
+    "phrase_cn": "广泛阅读能积累大量词汇。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "voc/vok"
+  },
+  {
+    "word": "clamor",
+    "ipa": "/ˈklæmɚ/",
+    "pos": "n.",
+    "meaning": "喧闹；强烈的呼声",
+    "root": "clam = 喊",
+    "root_parts": [
+      {"part": "-clam-", "meaning": "喊，叫"},
+      {"part": "-or", "meaning": "名词后缀"}
+    ],
+    "root_note": "clam（喊）+ or → 一片喊声 → 喧闹、强烈的呼声。",
+    "phrase": "A clamor of voices filled the hall.",
+    "phrase_ipa": "/ə ˈklæmɚ əv ˈvɔɪsɪz fɪld ðə hɔl/",
+    "phrase_cn": "一片喧哗声充满了大厅。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "clam/claim"
+  },
+  {
+    "word": "exclamation",
+    "ipa": "/ˌɛkskləˈmeɪʃən/",
+    "pos": "n.",
+    "meaning": "惊呼；感叹",
+    "root": "ex = 向外；clam = 喊",
+    "root_parts": [
+      {"part": "ex-", "meaning": "向外"},
+      {"part": "-clam-", "meaning": "喊"},
+      {"part": "-ation", "meaning": "名词后缀"}
+    ],
+    "root_note": "ex（向外）+ clam（喊）+ ation → 一下子喊出声 → 惊呼。",
+    "phrase": "She gave an exclamation of surprise.",
+    "phrase_ipa": "/ʃi ɡeɪv ən ˌɛkskləˈmeɪʃən əv sɚˈpraɪz/",
+    "phrase_cn": "她发出一声惊讶的惊呼。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "clam/claim"
+  },
+  {
+    "word": "proclamation",
+    "ipa": "/ˌprɑkləˈmeɪʃən/",
+    "pos": "n.",
+    "meaning": "公告；宣告",
+    "root": "pro = 公开；clam = 喊",
+    "root_parts": [
+      {"part": "pro-", "meaning": "向前，公开"},
+      {"part": "-clam-", "meaning": "喊"},
+      {"part": "-ation", "meaning": "名词后缀"}
+    ],
+    "root_note": "pro（公开）+ clam（喊）+ ation → 当众喊出的话 → 公告、宣告。",
+    "phrase": "The king issued a proclamation at dawn.",
+    "phrase_ipa": "/ðə kɪŋ ˈɪʃud ə ˌprɑkləˈmeɪʃən ət dɔn/",
+    "phrase_cn": "国王在黎明时发布了一道公告。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "clam/claim"
+  },
+  {
+    "word": "acclamation",
+    "ipa": "/ˌækləˈmeɪʃən/",
+    "pos": "n.",
+    "meaning": "欢呼；一致赞成",
+    "root": "ac = 朝向；clam = 喊",
+    "root_parts": [
+      {"part": "ac-", "meaning": "朝向"},
+      {"part": "-clam-", "meaning": "喊"},
+      {"part": "-ation", "meaning": "名词后缀"}
+    ],
+    "root_note": "ac（朝向）+ clam（喊）+ ation → 朝着人齐声喊好 → 欢呼、一致赞成。",
+    "phrase": "The motion passed by acclamation.",
+    "phrase_ipa": "/ðə ˈmoʊʃən pæst baɪ ˌækləˈmeɪʃən/",
+    "phrase_cn": "该动议在欢呼声中通过。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "clam/claim"
+  },
+  {
+    "word": "disclaimer",
+    "ipa": "/dɪsˈkleɪmɚ/",
+    "pos": "n.",
+    "meaning": "免责声明；否认",
+    "root": "dis = 否定；claim = 喊",
+    "root_parts": [
+      {"part": "dis-", "meaning": "否定，分开"},
+      {"part": "-claim-", "meaning": "喊，声称"},
+      {"part": "-er", "meaning": "名词后缀"}
+    ],
+    "root_note": "dis（否定）+ claim（声称）+ er → 声明“此事与我无关” → 免责声明。",
+    "phrase": "The website posts a disclaimer on every page.",
+    "phrase_ipa": "/ðə ˈwɛbsaɪt poʊsts ə dɪsˈkleɪmɚ ɑn ˈɛvɚi peɪdʒ/",
+    "phrase_cn": "该网站在每个页面都放有免责声明。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "clam/claim"
+  },
+  {
+    "word": "sonic",
+    "ipa": "/ˈsɑnɪk/",
+    "pos": "adj.",
+    "meaning": "声音的；音速的",
+    "root": "son = 声音",
+    "root_parts": [
+      {"part": "-son-", "meaning": "声音"},
+      {"part": "-ic", "meaning": "形容词后缀"}
+    ],
+    "root_note": "son（声音）+ ic（…的）→ 与声音有关的 → 声音的、音速的。",
+    "phrase": "The plane broke the sonic barrier.",
+    "phrase_ipa": "/ðə pleɪn broʊk ðə ˈsɑnɪk ˈbæriɚ/",
+    "phrase_cn": "那架飞机突破了音障。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "son"
+  },
+  {
+    "word": "resonance",
+    "ipa": "/ˈrɛzənəns/",
+    "pos": "n.",
+    "meaning": "共鸣；共振",
+    "root": "re = 回；son = 声音",
+    "root_parts": [
+      {"part": "re-", "meaning": "回，返回"},
+      {"part": "-son-", "meaning": "声音"},
+      {"part": "-ance", "meaning": "名词后缀"}
+    ],
+    "root_note": "re（回）+ son（声音）+ ance → 声音折回来一起响 → 共鸣。",
+    "phrase": "Her speech had a deep resonance with students.",
+    "phrase_ipa": "/hɚ spitʃ hæd ə dip ˈrɛzənəns wɪð ˈstudənts/",
+    "phrase_cn": "她的演讲在学生中引起了深深的共鸣。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "son"
+  },
+  {
+    "word": "dissonance",
+    "ipa": "/ˈdɪsənəns/",
+    "pos": "n.",
+    "meaning": "不和谐；不一致",
+    "root": "dis = 相反；son = 声音",
+    "root_parts": [
+      {"part": "dis-", "meaning": "相反，分开"},
+      {"part": "-son-", "meaning": "声音"},
+      {"part": "-ance", "meaning": "名词后缀"}
+    ],
+    "root_note": "dis（相反）+ son（声音）+ ance → 声音互相冲突 → 不和谐。",
+    "phrase": "The dissonance of the two reports puzzled us.",
+    "phrase_ipa": "/ðə ˈdɪsənəns əv ðə tu rɪˈpɔrts ˈpʌzəld ʌs/",
+    "phrase_cn": "两份报告的不一致让我们困惑。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "son"
+  },
+  {
+    "word": "unison",
+    "ipa": "/ˈjunɪsən/",
+    "pos": "n.",
+    "meaning": "齐声；一致",
+    "root": "uni = 一；son = 声音",
+    "root_parts": [
+      {"part": "uni-", "meaning": "一，单一"},
+      {"part": "-son", "meaning": "声音"}
+    ],
+    "root_note": "uni（一）+ son（声音）→ 所有人发出同一个声音 → 齐声、一致。",
+    "phrase": "The class answered in unison.",
+    "phrase_ipa": "/ðə klæs ˈænsɚd ɪn ˈjunɪsən/",
+    "phrase_cn": "全班齐声回答。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "son"
+  },
+  {
+    "word": "consonant",
+    "ipa": "/ˈkɑnsənənt/",
+    "pos": "adj./n.",
+    "meaning": "一致的；辅音",
+    "root": "con = 一起；son = 声音",
+    "root_parts": [
+      {"part": "con-", "meaning": "一起，共同"},
+      {"part": "-son-", "meaning": "声音"},
+      {"part": "-ant", "meaning": "形容词/名词后缀"}
+    ],
+    "root_note": "con（一起）+ son（声音）+ ant → 声音能合到一起 → 一致的；辅音。",
+    "phrase": "His action is consonant with his words.",
+    "phrase_ipa": "/hɪz ˈækʃən ɪz ˈkɑnsənənt wɪð hɪz wɝdz/",
+    "phrase_cn": "他的行动与他的话语一致。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "son"
+  },
+  {
+    "word": "intact",
+    "ipa": "/ɪnˈtækt/",
+    "pos": "adj.",
+    "meaning": "完好无损的",
+    "root": "in = 不；tact = 触摸",
+    "root_parts": [
+      {"part": "in-", "meaning": "不，未"},
+      {"part": "-tact-", "meaning": "触摸"}
+    ],
+    "root_note": "in（不）+ tact（碰）→ 没有被碰过、没被动过 → 完好无损的。",
+    "phrase": "The vase survived the move completely intact.",
+    "phrase_ipa": "/ðə veɪs sɚˈvaɪvd ðə muv kəmˈplitli ɪnˈtækt/",
+    "phrase_cn": "那个花瓶搬完后完好无损。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "tact/tang"
+  },
+  {
+    "word": "contagious",
+    "ipa": "/kənˈteɪdʒəs/",
+    "pos": "adj.",
+    "meaning": "传染的；有感染力的",
+    "root": "con = 一起；tag = 接触",
+    "root_parts": [
+      {"part": "con-", "meaning": "一起，相互"},
+      {"part": "-tag-", "meaning": "接触"},
+      {"part": "-ious", "meaning": "形容词后缀"}
+    ],
+    "root_note": "con（相互）+ tag（接触）+ ious → 一接触就传开 → 传染的。",
+    "phrase": "Her laughter is contagious in the office.",
+    "phrase_ipa": "/hɚ ˈlæftɚ ɪz kənˈteɪdʒəs ɪn ði ˈɔfɪs/",
+    "phrase_cn": "她的笑声在办公室里很有感染力。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "tact/tang"
+  },
+  {
+    "word": "tactful",
+    "ipa": "/ˈtæktfəl/",
+    "pos": "adj.",
+    "meaning": "得体的；圆通的",
+    "root": "tact = 触摸；ful = 充满…的",
+    "root_parts": [
+      {"part": "-tact-", "meaning": "触摸，分寸"},
+      {"part": "-ful", "meaning": "充满…的"}
+    ],
+    "root_note": "tact（触摸，分寸）+ ful（充满）→ 说话懂得拿捏分寸 → 得体的。",
+    "phrase": "He gave a tactful answer to her question.",
+    "phrase_ipa": "/hi ɡeɪv ə ˈtæktfəl ˈænsɚ tə hɚ ˈkwɛstʃən/",
+    "phrase_cn": "他对她的问题作了得体的回答。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "tact/tang"
+  },
+  {
+    "word": "tangent",
+    "ipa": "/ˈtændʒənt/",
+    "pos": "n.",
+    "meaning": "切线；离题的话",
+    "root": "tang = 触摸",
+    "root_parts": [
+      {"part": "-tang-", "meaning": "触摸"},
+      {"part": "-ent", "meaning": "名词后缀"}
+    ],
+    "root_note": "tang（接触）+ ent → 只与曲线碰一点的线 → 切线；引申为离题。",
+    "phrase": "The teacher went off on a tangent again.",
+    "phrase_ipa": "/ðə ˈtitʃɚ wɛnt ɔf ɑn ə ˈtændʒənt əˈɡɛn/",
+    "phrase_cn": "老师又跑题了。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "tact/tang"
+  },
+  {
+    "word": "tangential",
+    "ipa": "/tænˈdʒɛnʃəl/",
+    "pos": "adj.",
+    "meaning": "切线的；离题的；次要的",
+    "root": "tang = 触摸；ial = …的",
+    "root_parts": [
+      {"part": "-tang-", "meaning": "触摸"},
+      {"part": "-ential", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "tang（触摸）+ ential（…的）→ 只轻轻碰到一点 → 切线的、离题的。",
+    "phrase": "That point is tangential to our main argument.",
+    "phrase_ipa": "/ðæt pɔɪnt ɪz tænˈdʒɛnʃəl tə ˈaʊɚ meɪn ˈɑrɡjəmənt/",
+    "phrase_cn": "那一点与我们的主要论点只有间接关系。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "tact/tang"
+  },
+  {
+    "word": "emancipate",
+    "ipa": "/ɪˈmænsəˌpeɪt/",
+    "pos": "v.",
+    "meaning": "解放；使不受束缚",
+    "root": "e = 向外；manu = 手；cip = 拿",
+    "root_parts": [
+      {"part": "e-", "meaning": "向外"},
+      {"part": "-manu-", "meaning": "手"},
+      {"part": "-cip-", "meaning": "拿，抓"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "e（向外）+ manu（手）+ cip（拿）→ 把人从别人手里放出去 → 解放。",
+    "phrase": "The law emancipated women from old restrictions.",
+    "phrase_ipa": "/ðə lɔ ɪˈmænsəˌpeɪtɪd ˈwɪmɪn frəm oʊld rɪˈstrɪkʃənz/",
+    "phrase_cn": "这条法律把女性从旧限制中解放出来。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "manu"
+  },
+  {
+    "word": "manicure",
+    "ipa": "/ˈmænɪˌkjʊr/",
+    "pos": "n./v.",
+    "meaning": "修指甲；美甲",
+    "root": "mani = 手；cure = 护理",
+    "root_parts": [
+      {"part": "-mani-", "meaning": "手，=manu-"},
+      {"part": "-cure", "meaning": "护理，照料"}
+    ],
+    "root_note": "mani（手）+ cure（护理）→ 精心护理双手 → 修指甲、美甲。",
+    "phrase": "She got a manicure before the party.",
+    "phrase_ipa": "/ʃi ɡɑt ə ˈmænɪˌkjʊr bɪˈfɔr ðə ˈpɑrti/",
+    "phrase_cn": "她在聚会前做了美甲。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "manu"
+  },
+  {
+    "word": "manipulative",
+    "ipa": "/məˈnɪpjəˌleɪtɪv/",
+    "pos": "adj.",
+    "meaning": "操纵他人的；会摆布的",
+    "root": "mani = 手；pul = 抓；ative = …的",
+    "root_parts": [
+      {"part": "-mani-", "meaning": "手，=manu-"},
+      {"part": "-pul-", "meaning": "抓，握"},
+      {"part": "-ative", "meaning": "形容词后缀"}
+    ],
+    "root_note": "mani（手）+ pul（抓）+ ative → 用手随意摆弄别人的 → 操纵他人的。",
+    "phrase": "His manipulative behavior cost him many friends.",
+    "phrase_ipa": "/hɪz məˈnɪpjəˌleɪtɪv bɪˈheɪvjɚ kɔst hɪm ˈmɛni frɛndz/",
+    "phrase_cn": "他操纵他人的做法让他失去了很多朋友。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "manu"
+  },
+  {
+    "word": "manumit",
+    "ipa": "/ˌmænjəˈmɪt/",
+    "pos": "v.",
+    "meaning": "释放（奴隶）",
+    "root": "manu = 手；mit = 送",
+    "root_parts": [
+      {"part": "-manu-", "meaning": "手"},
+      {"part": "-mit-", "meaning": "送，放"}
+    ],
+    "root_note": "manu（手）+ mit（送）→ 把人从手中送走 → 释放奴隶。",
+    "phrase": "The owner chose to manumit his slaves.",
+    "phrase_ipa": "/ði ˈoʊnɚ tʃoʊz tə ˌmænjəˈmɪt hɪz sleɪvz/",
+    "phrase_cn": "那位主人选择释放他的奴隶。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "manu"
+  },
+  {
+    "word": "manacle",
+    "ipa": "/ˈmænəkəl/",
+    "pos": "n./v.",
+    "meaning": "手铐；束缚",
+    "root": "man = 手；acle = 物",
+    "root_parts": [
+      {"part": "-man-", "meaning": "手，=manu-"},
+      {"part": "-acle", "meaning": "名词后缀，物"}
+    ],
+    "root_note": "man（手）+ acle（东西）→ 套在手上的东西 → 手铐；引申为束缚。",
+    "phrase": "The guard locked a manacle around his wrist.",
+    "phrase_ipa": "/ðə ɡɑrd lɑkt ə ˈmænəkəl əˈraʊnd hɪz rɪst/",
+    "phrase_cn": "看守把一副手铐锁在他的手腕上。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "manu"
+  },
+  {
+    "word": "ambulance",
+    "ipa": "/ˈæmbjələns/",
+    "pos": "n.",
+    "meaning": "救护车",
+    "root": "ambul = 走",
+    "root_parts": [
+      {"part": "-ambul-", "meaning": "走，走动"},
+      {"part": "-ance", "meaning": "名词后缀"}
+    ],
+    "root_note": "ambul（走）+ ance → 会跟着病人走的流动医院 → 救护车。",
+    "phrase": "An ambulance rushed him to the hospital.",
+    "phrase_ipa": "/ən ˈæmbjələns rʌʃt hɪm tə ðə ˈhɑspɪtəl/",
+    "phrase_cn": "一辆救护车把他紧急送到医院。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "ambul"
+  },
+  {
+    "word": "amble",
+    "ipa": "/ˈæmbəl/",
+    "pos": "v.",
+    "meaning": "漫步；缓行",
+    "root": "amb = 走；le = 反复",
+    "root_parts": [
+      {"part": "-amb-", "meaning": "走，=ambul-"},
+      {"part": "-le", "meaning": "动词后缀，反复动作"}
+    ],
+    "root_note": "amb（走）+ le（反复）→ 慢慢地走来走去 → 漫步、缓行。",
+    "phrase": "We ambled along the quiet river path.",
+    "phrase_ipa": "/wi ˈæmbəld əˈlɔŋ ðə ˈkwaɪət ˈrɪvɚ pæθ/",
+    "phrase_cn": "我们沿着安静的河边小路漫步。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "ambul"
+  },
+  {
+    "word": "preamble",
+    "ipa": "/ˈpriˌæmbəl/",
+    "pos": "n.",
+    "meaning": "前言；序言",
+    "root": "pre = 在前；ambul = 走",
+    "root_parts": [
+      {"part": "pre-", "meaning": "在前"},
+      {"part": "-ambul-", "meaning": "走"},
+      {"part": "-e", "meaning": "名词词尾"}
+    ],
+    "root_note": "pre（在前）+ ambul（走）→ 走在正文前面的部分 → 前言、序言。",
+    "phrase": "The preamble explains the purpose of the treaty.",
+    "phrase_ipa": "/ðə ˈpriˌæmbəl ɪkˈspleɪnz ðə ˈpɝpəs əv ðə ˈtriti/",
+    "phrase_cn": "序言解释了该条约的目的。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "ambul"
+  },
+  {
+    "word": "ambulatory",
+    "ipa": "/ˈæmbjələˌtɔri/",
+    "pos": "adj.",
+    "meaning": "能走动的；流动的",
+    "root": "ambul = 走；atory = …的",
+    "root_parts": [
+      {"part": "-ambul-", "meaning": "走"},
+      {"part": "-atory", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "ambul（走）+ atory（…的）→ 能够走来走去的 → 可走动的。",
+    "phrase": "The patient is ambulatory after the surgery.",
+    "phrase_ipa": "/ðə ˈpeɪʃənt ɪz ˈæmbjələˌtɔri ˈæftɚ ðə ˈsɝdʒəri/",
+    "phrase_cn": "病人手术后已经能走动。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "ambul"
+  },
+  {
+    "word": "ambulate",
+    "ipa": "/ˈæmbjəˌleɪt/",
+    "pos": "v.",
+    "meaning": "行走；走动",
+    "root": "ambul = 走；ate = 动词后缀",
+    "root_parts": [
+      {"part": "-ambul-", "meaning": "走"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "ambul（走）+ ate（动词）→ 用脚一步步走 → 行走、走动。",
+    "phrase": "He could barely ambulate without a cane.",
+    "phrase_ipa": "/hi kʊd ˈbɛrli ˈæmbjəˌleɪt wɪˈθaʊt ə keɪn/",
+    "phrase_cn": "没有拐杖他几乎走不了路。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "ambul"
+  },
+  {
+    "word": "antebellum",
+    "ipa": "/ˌæntiˈbɛləm/",
+    "pos": "adj.",
+    "meaning": "战前的",
+    "root": "ante = 之前；bell = 战争",
+    "root_parts": [
+      {"part": "ante-", "meaning": "之前"},
+      {"part": "-bell-", "meaning": "战争"},
+      {"part": "-um", "meaning": "形容词词尾"}
+    ],
+    "root_note": "ante（之前）+ bell（战争）→ 战争之前的那段时期 → 战前的。",
+    "phrase": "The museum preserves antebellum houses in the town.",
+    "phrase_ipa": "/ðə mjuˈziəm prɪˈzɝvz ˌæntiˈbɛləm ˈhaʊzɪz ɪn ðə taʊn/",
+    "phrase_cn": "博物馆保存着镇上战前的房屋。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "bell"
+  },
+  {
+    "word": "postbellum",
+    "ipa": "/ˌpoʊstˈbɛləm/",
+    "pos": "adj.",
+    "meaning": "战后的",
+    "root": "post = 之后；bell = 战争",
+    "root_parts": [
+      {"part": "post-", "meaning": "之后"},
+      {"part": "-bell-", "meaning": "战争"},
+      {"part": "-um", "meaning": "形容词词尾"}
+    ],
+    "root_note": "post（之后）+ bell（战争）→ 战争之后的那段时期 → 战后的。",
+    "phrase": "The postbellum economy grew slowly but steadily.",
+    "phrase_ipa": "/ði ˌpoʊstˈbɛləm ɪˈkɑnəmi ɡru ˈsloʊli bʌt ˈstɛdəli/",
+    "phrase_cn": "战后经济缓慢但稳定地增长。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "bell"
+  },
+  {
+    "word": "rebellious",
+    "ipa": "/rɪˈbɛljəs/",
+    "pos": "adj.",
+    "meaning": "反叛的；叛逆的",
+    "root": "re = 相反；bell = 战争",
+    "root_parts": [
+      {"part": "re-", "meaning": "相反，反过来"},
+      {"part": "-bell-", "meaning": "战争"},
+      {"part": "-ious", "meaning": "形容词后缀"}
+    ],
+    "root_note": "re（反过来）+ bell（战争）+ ious → 反过来向自己人开战 → 反叛的。",
+    "phrase": "The rebellious students refused to follow the rule.",
+    "phrase_ipa": "/ðə rɪˈbɛljəs ˈstudənts rɪˈfjuzd tə ˈfɑloʊ ðə rul/",
+    "phrase_cn": "那些叛逆的学生拒绝遵守规定。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "bell"
+  },
+  {
+    "word": "belligerence",
+    "ipa": "/bəˈlɪdʒɚəns/",
+    "pos": "n.",
+    "meaning": "好战；敌意",
+    "root": "bell = 战争；ger = 进行",
+    "root_parts": [
+      {"part": "-bell-", "meaning": "战争"},
+      {"part": "-iger-", "meaning": "进行，从事"},
+      {"part": "-ence", "meaning": "名词后缀"}
+    ],
+    "root_note": "bell（战争）+ ger（进行）+ ence → 正在打仗的状态 → 好战、敌意。",
+    "phrase": "His belligerence made any compromise impossible.",
+    "phrase_ipa": "/hɪz bəˈlɪdʒɚəns meɪd ˈɛni ˈkɑmprəˌmaɪz ɪmˈpɑsəbəl/",
+    "phrase_cn": "他的好战态度让任何妥协都不可能。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "bell"
+  },
+  {
+    "word": "bellicosity",
+    "ipa": "/ˌbɛləˈkɑsəti/",
+    "pos": "n.",
+    "meaning": "好战；好斗",
+    "root": "bell = 战争；osity = 性质",
+    "root_parts": [
+      {"part": "-bell-", "meaning": "战争"},
+      {"part": "-ic-", "meaning": "形容词词干"},
+      {"part": "-osity", "meaning": "名词后缀，性质"}
+    ],
+    "root_note": "bell（战争）+ ic + osity（性质）→ 满身战争气息的性质 → 好战。",
+    "phrase": "The speech was full of bellicosity and threat.",
+    "phrase_ipa": "/ðə spitʃ wʌz fʊl əv ˌbɛləˈkɑsəti ænd θrɛt/",
+    "phrase_cn": "那篇演讲充满好战与威胁。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "bell"
+  },
+  {
+    "word": "pact",
+    "ipa": "/pækt/",
+    "pos": "n.",
+    "meaning": "协定；条约",
+    "root": "pac = 和平",
+    "root_parts": [
+      {"part": "-pac-", "meaning": "和平"},
+      {"part": "-t", "meaning": "名词词尾"}
+    ],
+    "root_note": "pac（和平）+ t → 为求和平而订下的约定 → 协定、条约。",
+    "phrase": "The two countries signed a peace pact.",
+    "phrase_ipa": "/ðə tu ˈkʌntriz saɪnd ə pis pækt/",
+    "phrase_cn": "两国签署了一项和平协定。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "pac"
+  },
+  {
+    "word": "pacifism",
+    "ipa": "/ˈpæsəˌfɪzəm/",
+    "pos": "n.",
+    "meaning": "和平主义",
+    "root": "pac = 和平；ism = 主义",
+    "root_parts": [
+      {"part": "-pac-", "meaning": "和平"},
+      {"part": "-ific-", "meaning": "促成…的"},
+      {"part": "-ism", "meaning": "名词后缀，主义"}
+    ],
+    "root_note": "pac（和平）+ ific（促成）+ ism（主义）→ 主张促成和平的主义 → 和平主义。",
+    "phrase": "His pacifism grew during the long war.",
+    "phrase_ipa": "/hɪz ˈpæsəˌfɪzəm ɡru ˈdʊrɪŋ ðə lɔŋ wɔr/",
+    "phrase_cn": "他的和平主义在漫长的战争中逐渐形成。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "pac"
+  },
+  {
+    "word": "pacification",
+    "ipa": "/ˌpæsəfəˈkeɪʃən/",
+    "pos": "n.",
+    "meaning": "平定；安抚",
+    "root": "pac = 和平；ation = 名词后缀",
+    "root_parts": [
+      {"part": "-pac-", "meaning": "和平"},
+      {"part": "-ific-", "meaning": "使…"},
+      {"part": "-ation", "meaning": "名词后缀"}
+    ],
+    "root_note": "pac（和平）+ ific（使）+ ation → 使某地变和平 → 平定、安抚。",
+    "phrase": "The pacification of the region took years.",
+    "phrase_ipa": "/ðə ˌpæsəfəˈkeɪʃən əv ðə ˈridʒən tʊk jɪrz/",
+    "phrase_cn": "该地区的平定花了数年时间。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "pac"
+  },
+  {
+    "word": "pacifier",
+    "ipa": "/ˈpæsəˌfaɪɚ/",
+    "pos": "n.",
+    "meaning": "安抚奶嘴；调停者",
+    "root": "pac = 和平；ify = 使…",
+    "root_parts": [
+      {"part": "-pac-", "meaning": "和平"},
+      {"part": "-ify", "meaning": "动词后缀，使…"},
+      {"part": "-er", "meaning": "名词后缀，物或人"}
+    ],
+    "root_note": "pac（和平）+ ify（使）+ er（物）→ 让婴儿安静下来的东西 → 奶嘴。",
+    "phrase": "The baby fell asleep with a pacifier.",
+    "phrase_ipa": "/ðə ˈbeɪbi fɛl əˈslip wɪð ə ˈpæsəˌfaɪɚ/",
+    "phrase_cn": "婴儿含着奶嘴睡着了。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "pac"
+  },
+  {
+    "word": "pacifistic",
+    "ipa": "/ˌpæsəˈfɪstɪk/",
+    "pos": "adj.",
+    "meaning": "和平主义的",
+    "root": "pac = 和平；ist = 主张者",
+    "root_parts": [
+      {"part": "-pac-", "meaning": "和平"},
+      {"part": "-ist", "meaning": "名词后缀，主张…的人"},
+      {"part": "-ic", "meaning": "形容词后缀"}
+    ],
+    "root_note": "pac（和平）+ ist（主张者）+ ic（…的）→ 主张和平的 → 和平主义的。",
+    "phrase": "They took a pacifistic stand on the war.",
+    "phrase_ipa": "/ðeɪ tʊk ə ˌpæsəˈfɪstɪk stænd ɑn ðə wɔr/",
+    "phrase_cn": "他们对这场战争采取和平主义立场。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "pac"
+  },
+  {
+    "word": "military",
+    "ipa": "/ˈmɪləˌtɛri/",
+    "pos": "adj./n.",
+    "meaning": "军事的；军队",
+    "root": "milit = 士兵；ary = …的",
+    "root_parts": [
+      {"part": "-milit-", "meaning": "士兵，打仗"},
+      {"part": "-ary", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "milit（士兵）+ ary（…的）→ 与士兵、打仗有关的 → 军事的、军队。",
+    "phrase": "The country spends heavily on military research.",
+    "phrase_ipa": "/ðə ˈkʌntri spɛndz ˈhɛvəli ɑn ˈmɪləˌtɛri rɪˈsɝtʃ/",
+    "phrase_cn": "这个国家在军事研究上投入很大。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "milit"
+  },
+  {
+    "word": "militia",
+    "ipa": "/məˈlɪʃə/",
+    "pos": "n.",
+    "meaning": "民兵组织；民兵",
+    "root": "milit = 士兵；ia = 集合",
+    "root_parts": [
+      {"part": "-milit-", "meaning": "士兵"},
+      {"part": "-ia", "meaning": "集合名词后缀"}
+    ],
+    "root_note": "milit（士兵）+ ia（集合）→ 一群拿起武器的士兵 → 民兵组织。",
+    "phrase": "The local militia guarded the village bridge.",
+    "phrase_ipa": "/ðə ˈloʊkəl məˈlɪʃə ˈɡɑrdɪd ðə ˈvɪlɪdʒ brɪdʒ/",
+    "phrase_cn": "当地民兵守卫着村里的桥。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "milit"
+  },
+  {
+    "word": "militant",
+    "ipa": "/ˈmɪlətənt/",
+    "pos": "adj./n.",
+    "meaning": "激进的；好斗的；激进分子",
+    "root": "milit = 士兵；ant = …的",
+    "root_parts": [
+      {"part": "-milit-", "meaning": "士兵，打仗"},
+      {"part": "-ant", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "milit（士兵）+ ant（…的）→ 像士兵一样强硬的 → 好斗的、激进的。",
+    "phrase": "Militant groups rejected the peace plan.",
+    "phrase_ipa": "/ˈmɪlətənt ɡrups rɪˈdʒɛktɪd ðə pis plæn/",
+    "phrase_cn": "激进组织拒绝了和平方案。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "milit"
+  },
+  {
+    "word": "militarism",
+    "ipa": "/ˈmɪlətəˌrɪzəm/",
+    "pos": "n.",
+    "meaning": "军国主义；尚武精神",
+    "root": "milit = 士兵；ism = 主义",
+    "root_parts": [
+      {"part": "-milit-", "meaning": "士兵，打仗"},
+      {"part": "-ary", "meaning": "形容词后缀"},
+      {"part": "-ism", "meaning": "名词后缀，主义"}
+    ],
+    "root_note": "milit（士兵）+ ary + ism（主义）→ 崇尚武力与军队的主义 → 军国主义。",
+    "phrase": "The book warns against the rise of militarism.",
+    "phrase_ipa": "/ðə bʊk wɔrnz əˈɡɛnst ðə raɪz əv ˈmɪlətəˌrɪzəm/",
+    "phrase_cn": "这本书警告军国主义的抬头。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "milit"
+  },
+  {
+    "word": "demilitarize",
+    "ipa": "/diˈmɪlətəˌraɪz/",
+    "pos": "v.",
+    "meaning": "使非军事化",
+    "root": "de = 去除；milit = 士兵",
+    "root_parts": [
+      {"part": "de-", "meaning": "去除，取消"},
+      {"part": "-milit-", "meaning": "士兵，军队"},
+      {"part": "-ar-", "meaning": "形容词成分，…的"},
+      {"part": "-ize", "meaning": "动词后缀，使…"}
+    ],
+    "root_note": "de（去除）+ milit（军队）+ ize（使）→ 使某地不再驻军 → 非军事化。",
+    "phrase": "Both sides agreed to demilitarize the border.",
+    "phrase_ipa": "/boʊθ saɪdz əˈɡrid tə diˈmɪlətəˌraɪz ðə ˈbɔrdɚ/",
+    "phrase_cn": "双方同意使边境非军事化。",
+    "level": "考研",
+    "exam": "考研",
+    "root_family": "milit"
+  }
+]

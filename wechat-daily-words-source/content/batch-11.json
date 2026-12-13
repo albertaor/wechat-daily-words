@@ -1,0 +1,490 @@
+[
+  {
+    "word": "reflect",
+    "ipa": "/rɪˈflekt/",
+    "pos": "v.",
+    "meaning": "反射；反映；反思",
+    "root": "flect = 弯曲",
+    "root_parts": [
+      {"part": "re-", "meaning": "回，向后"},
+      {"part": "-flect-", "meaning": "弯曲"}
+    ],
+    "root_note": "re（回）+ flect（弯）→ 光线弯折回来 → 反射、反映。",
+    "phrase": "The lake reflects the evening sky.",
+    "phrase_ipa": "/ðə leɪk rɪˈflekts ði ˈiːvnɪŋ skaɪ/",
+    "phrase_cn": "湖面倒映着傍晚的天空。",
+    "level": "CET4"
+  },
+  {
+    "word": "flexible",
+    "ipa": "/ˈfleksəbl/",
+    "pos": "adj.",
+    "meaning": "灵活的；可弯曲的",
+    "root": "flex = 弯曲",
+    "root_parts": [
+      {"part": "flex-", "meaning": "弯曲"},
+      {"part": "-ible", "meaning": "形容词后缀，能…的"}
+    ],
+    "root_note": "flex（弯曲）+ ible（能…的）→ 能弯得动的 → 灵活的。",
+    "phrase": "Her schedule is flexible enough for a trip.",
+    "phrase_ipa": "/hər ˈskedʒuːl ɪz ˈfleksəbl ɪˈnʌf fər ə trɪp/",
+    "phrase_cn": "她的日程够灵活，能安排一次旅行。",
+    "level": "CET4"
+  },
+  {
+    "word": "deflect",
+    "ipa": "/dɪˈflekt/",
+    "pos": "v.",
+    "meaning": "使偏转；挡开",
+    "root": "flect = 弯曲",
+    "root_parts": [
+      {"part": "de-", "meaning": "离开，偏离"},
+      {"part": "-flect-", "meaning": "弯曲"}
+    ],
+    "root_note": "de（偏离）+ flect（弯）→ 把东西弯离原方向 → 挡开、偏转。",
+    "phrase": "The shield deflected the blow easily.",
+    "phrase_ipa": "/ðə ʃiːld dɪˈflektɪd ðə bloʊ ˈiːzəli/",
+    "phrase_cn": "盾牌轻松地挡开了这一击。",
+    "level": "考研"
+  },
+  {
+    "word": "interrupt",
+    "ipa": "/ˌɪntəˈrʌpt/",
+    "pos": "v.",
+    "meaning": "打断；中断",
+    "root": "rupt = 断裂",
+    "root_parts": [
+      {"part": "inter-", "meaning": "在…之间"},
+      {"part": "-rupt-", "meaning": "断裂"}
+    ],
+    "root_note": "inter（在中间）+ rupt（断）→ 从中间断开 → 打断、中断。",
+    "phrase": "Please don't interrupt me while I speak.",
+    "phrase_ipa": "/pliːz doʊnt ˌɪntəˈrʌpt miː waɪl aɪ spiːk/",
+    "phrase_cn": "我说话的时候请不要打断我。",
+    "level": "CET4"
+  },
+  {
+    "word": "erupt",
+    "ipa": "/ɪˈrʌpt/",
+    "pos": "v.",
+    "meaning": "爆发；喷发",
+    "root": "rupt = 断裂",
+    "root_parts": [
+      {"part": "e-", "meaning": "向外，出来"},
+      {"part": "-rupt-", "meaning": "断裂，冲出"}
+    ],
+    "root_note": "e（向外）+ rupt（冲出）→ 地壳断裂向外冲出 → 喷发、爆发。",
+    "phrase": "The volcano could erupt at any moment.",
+    "phrase_ipa": "/ðə vɑːlˈkeɪnoʊ kʊd ɪˈrʌpt æt ˈeni ˈmoʊmənt/",
+    "phrase_cn": "这座火山随时可能喷发。",
+    "level": "CET6"
+  },
+  {
+    "word": "bankrupt",
+    "ipa": "/ˈbæŋkrʌpt/",
+    "pos": "adj.",
+    "meaning": "破产的；使破产",
+    "root": "rupt = 断裂",
+    "root_parts": [
+      {"part": "bank-", "meaning": "长凳；钱台"},
+      {"part": "-rupt-", "meaning": "断裂"}
+    ],
+    "root_note": "bank（钱台）+ rupt（断）→ 钱台被砸断 → 生意垮掉 → 破产的。",
+    "phrase": "The company went bankrupt last year.",
+    "phrase_ipa": "/ðə ˈkʌmpəni went ˈbæŋkrʌpt læst jɪr/",
+    "phrase_cn": "这家公司去年破产了。",
+    "level": "CET6"
+  },
+  {
+    "word": "fracture",
+    "ipa": "/ˈfræktʃər/",
+    "pos": "n.",
+    "meaning": "骨折；裂缝",
+    "root": "fract = 破碎",
+    "root_parts": [
+      {"part": "fract-", "meaning": "破碎"},
+      {"part": "-ure", "meaning": "名词后缀，表结果"}
+    ],
+    "root_note": "fract（碎）+ ure（结果）→ 骨头碎裂的结果 → 骨折。",
+    "phrase": "He suffered a small fracture in his wrist.",
+    "phrase_ipa": "/hiː ˈsʌfərd ə smɔːl ˈfræktʃər ɪn hɪz rɪst/",
+    "phrase_cn": "他的手腕有轻微骨折。",
+    "level": "CET6"
+  },
+  {
+    "word": "fragment",
+    "ipa": "/ˈfræɡmənt/",
+    "pos": "n.",
+    "meaning": "碎片；片段",
+    "root": "frag = 破碎",
+    "root_parts": [
+      {"part": "frag-", "meaning": "破碎"},
+      {"part": "-ment", "meaning": "名词后缀，表物"}
+    ],
+    "root_note": "frag（碎）+ ment（物）→ 从整块上碎下来的小块 → 碎片。",
+    "phrase": "A tiny fragment of glass cut my foot.",
+    "phrase_ipa": "/ə ˈtaɪni ˈfræɡmənt əv ɡlæs kʌt maɪ fʊt/",
+    "phrase_cn": "一小片玻璃划破了我的脚。",
+    "level": "CET6"
+  },
+  {
+    "word": "fragile",
+    "ipa": "/ˈfrædʒəl/",
+    "pos": "adj.",
+    "meaning": "易碎的；脆弱的",
+    "root": "frag = 破碎",
+    "root_parts": [
+      {"part": "frag-", "meaning": "破碎"},
+      {"part": "-ile", "meaning": "形容词后缀，易…的"}
+    ],
+    "root_note": "frag（碎）+ ile（易…的）→ 一碰就碎的 → 脆弱的。",
+    "phrase": "Be careful, because the old vase is fragile.",
+    "phrase_ipa": "/biː ˈkerfl bɪˈkɔːz ði oʊld veɪs ɪz ˈfrædʒəl/",
+    "phrase_cn": "小心点，这个旧花瓶很容易碎。",
+    "level": "CET6"
+  },
+  {
+    "word": "junction",
+    "ipa": "/ˈdʒʌŋkʃn/",
+    "pos": "n.",
+    "meaning": "交叉路口；接合处",
+    "root": "junct = 连接",
+    "root_parts": [
+      {"part": "junct-", "meaning": "连接"},
+      {"part": "-ion", "meaning": "名词后缀，表事物"}
+    ],
+    "root_note": "junct（连接）+ ion（名词）→ 几条路相连之处 → 路口、接合处。",
+    "phrase": "Turn left at the next junction.",
+    "phrase_ipa": "/tɜːrn left æt ðə nekst ˈdʒʌŋkʃn/",
+    "phrase_cn": "在下一个路口向左转。",
+    "level": "雅思"
+  },
+  {
+    "word": "conjunction",
+    "ipa": "/kənˈdʒʌŋkʃn/",
+    "pos": "n.",
+    "meaning": "连词；结合",
+    "root": "junct = 连接",
+    "root_parts": [
+      {"part": "con-", "meaning": "一起，共同"},
+      {"part": "-junct-", "meaning": "连接"},
+      {"part": "-ion", "meaning": "名词后缀"}
+    ],
+    "root_note": "con（一起）+ junct（连）+ ion → 把词连在一起的东西 → 连词。",
+    "phrase": "Read the report in conjunction with the map.",
+    "phrase_ipa": "/riːd ðə rɪˈpɔːrt ɪn kənˈdʒʌŋkʃn wɪð ðə mæp/",
+    "phrase_cn": "请结合地图一起看这份报告。",
+    "level": "CET6"
+  },
+  {
+    "word": "adjunct",
+    "ipa": "/ˈædʒʌŋkt/",
+    "pos": "n.",
+    "meaning": "附属物；附加成分",
+    "root": "junct = 连接",
+    "root_parts": [
+      {"part": "ad-", "meaning": "向，附加"},
+      {"part": "-junct-", "meaning": "连接"}
+    ],
+    "root_note": "ad（附加）+ junct（连接）→ 连在主物旁边的东西 → 附属物。",
+    "phrase": "This tool is a useful adjunct to the course.",
+    "phrase_ipa": "/ðɪs tuːl ɪz ə ˈjuːsfl ˈædʒʌŋkt tu ðə kɔːrs/",
+    "phrase_cn": "这个工具是这门课的有益补充。",
+    "level": "考研"
+  },
+  {
+    "word": "section",
+    "ipa": "/ˈsekʃn/",
+    "pos": "n.",
+    "meaning": "部分；部门；剖面",
+    "root": "sect = 切",
+    "root_parts": [
+      {"part": "sect-", "meaning": "切，割"},
+      {"part": "-ion", "meaning": "名词后缀"}
+    ],
+    "root_note": "sect（切）+ ion（名词）→ 从整体切下的一块 → 部分、部门。",
+    "phrase": "The sports section is on page ten.",
+    "phrase_ipa": "/ðə spɔːrts ˈsekʃn ɪz ɑːn peɪdʒ ten/",
+    "phrase_cn": "体育版在第十页。",
+    "level": "CET4"
+  },
+  {
+    "word": "insect",
+    "ipa": "/ˈɪnsekt/",
+    "pos": "n.",
+    "meaning": "昆虫",
+    "root": "sect = 切",
+    "root_parts": [
+      {"part": "in-", "meaning": "里面；分成"},
+      {"part": "-sect-", "meaning": "切，割"}
+    ],
+    "root_note": "in（入）+ sect（切）→ 身体被切出一道道环节的虫 → 昆虫。",
+    "phrase": "An insect landed on my laptop screen.",
+    "phrase_ipa": "/ən ˈɪnsekt ˈlændɪd ɑːn maɪ ˈlæptɑːp skriːn/",
+    "phrase_cn": "一只昆虫落在了我的笔记本电脑屏幕上。",
+    "level": "CET4"
+  },
+  {
+    "word": "dissect",
+    "ipa": "/daɪˈsekt/",
+    "pos": "v.",
+    "meaning": "解剖；剖析",
+    "root": "sect = 切",
+    "root_parts": [
+      {"part": "dis-", "meaning": "分开，分离"},
+      {"part": "-sect-", "meaning": "切，割"}
+    ],
+    "root_note": "dis（分开）+ sect（切）→ 切开分成几部分 → 解剖、剖析。",
+    "phrase": "Students dissect a frog in biology class.",
+    "phrase_ipa": "/ˈstuːdnts daɪˈsekt ə frɔːɡ ɪn baɪˈɑːlədʒi klæs/",
+    "phrase_cn": "学生们在生物课上解剖青蛙。",
+    "level": "雅思"
+  },
+  {
+    "word": "decide",
+    "ipa": "/dɪˈsaɪd/",
+    "pos": "v.",
+    "meaning": "决定；判决",
+    "root": "cid = 切",
+    "root_parts": [
+      {"part": "de-", "meaning": "离开；彻底"},
+      {"part": "-cid-", "meaning": "切，割"}
+    ],
+    "root_note": "de（彻底）+ cid（切）→ 一刀切掉其他可能 → 决定。",
+    "phrase": "We must decide before the deadline.",
+    "phrase_ipa": "/wiː mʌst dɪˈsaɪd bɪˈfɔːr ðə ˈdedlaɪn/",
+    "phrase_cn": "我们必须在截止日期前做出决定。",
+    "level": "CET4"
+  },
+  {
+    "word": "precise",
+    "ipa": "/prɪˈsaɪs/",
+    "pos": "adj.",
+    "meaning": "精确的；准确的",
+    "root": "cis = 切",
+    "root_parts": [
+      {"part": "pre-", "meaning": "预先，在前"},
+      {"part": "-cis-", "meaning": "切，割"}
+    ],
+    "root_note": "pre（预先）+ cis（切）→ 提前切得整整齐齐 → 精确的。",
+    "phrase": "Give me the precise time of arrival.",
+    "phrase_ipa": "/ɡɪv miː ðə prɪˈsaɪs taɪm əv əˈraɪvl/",
+    "phrase_cn": "告诉我准确的到达时间。",
+    "level": "CET6"
+  },
+  {
+    "word": "incision",
+    "ipa": "/ɪnˈsɪʒn/",
+    "pos": "n.",
+    "meaning": "切口；切开",
+    "root": "cis = 切",
+    "root_parts": [
+      {"part": "in-", "meaning": "进入，向内"},
+      {"part": "-cis-", "meaning": "切，割"},
+      {"part": "-ion", "meaning": "名词后缀"}
+    ],
+    "root_note": "in（向内）+ cis（切）+ ion → 向里切出的口子 → 切口。",
+    "phrase": "The surgeon made a tiny incision here.",
+    "phrase_ipa": "/ðə ˈsɜːrdʒən meɪd ə ˈtaɪni ɪnˈsɪʒn hɪr/",
+    "phrase_cn": "外科医生在这里开了一个很小的切口。",
+    "level": "考研"
+  },
+  {
+    "word": "gradual",
+    "ipa": "/ˈɡrædʒuəl/",
+    "pos": "adj.",
+    "meaning": "逐渐的；渐进的",
+    "root": "grad = 走",
+    "root_parts": [
+      {"part": "grad-", "meaning": "走，步"},
+      {"part": "-ual", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "grad（步）+ ual（…的）→ 一步一步走的 → 逐渐的。",
+    "phrase": "We saw a gradual change in climate.",
+    "phrase_ipa": "/wiː sɔː ə ˈɡrædʒuəl tʃeɪndʒ ɪn ˈklaɪmət/",
+    "phrase_cn": "我们看到气候在逐渐变化。",
+    "level": "CET4"
+  },
+  {
+    "word": "progress",
+    "ipa": "/ˈprɑːɡres/",
+    "pos": "n.",
+    "meaning": "进步；进展",
+    "root": "gress = 走",
+    "root_parts": [
+      {"part": "pro-", "meaning": "向前"},
+      {"part": "-gress-", "meaning": "走，行进"}
+    ],
+    "root_note": "pro（向前）+ gress（走）→ 向前走 → 进步、进展。",
+    "phrase": "She made great progress in speaking.",
+    "phrase_ipa": "/ʃiː meɪd ɡreɪt ˈprɑːɡres ɪn ˈspiːkɪŋ/",
+    "phrase_cn": "她在口语上取得了很大进步。",
+    "level": "CET4"
+  },
+  {
+    "word": "aggressive",
+    "ipa": "/əˈɡresɪv/",
+    "pos": "adj.",
+    "meaning": "好斗的；有进取心的",
+    "root": "gress = 走",
+    "root_parts": [
+      {"part": "ag-", "meaning": "向，朝（ad- 的变体）"},
+      {"part": "-gress-", "meaning": "走，行进"},
+      {"part": "-ive", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "ag（向）+ gress（走）+ ive → 步步逼上来的 → 好斗的、敢冲的。",
+    "phrase": "His aggressive tone surprised everyone in the room.",
+    "phrase_ipa": "/hɪz əˈɡresɪv toʊn sərˈpraɪzd ˈevriwʌn ɪn ðə ruːm/",
+    "phrase_cn": "他咄咄逼人的语气让屋里所有人都很意外。",
+    "level": "CET6"
+  },
+  {
+    "word": "sequence",
+    "ipa": "/ˈsiːkwəns/",
+    "pos": "n.",
+    "meaning": "顺序；一系列",
+    "root": "sequ = 跟随",
+    "root_parts": [
+      {"part": "sequ-", "meaning": "跟随"},
+      {"part": "-ence", "meaning": "名词后缀"}
+    ],
+    "root_note": "sequ（跟随）+ ence（名词）→ 一个跟着一个排下去 → 顺序。",
+    "phrase": "Follow the steps in the correct sequence.",
+    "phrase_ipa": "/ˈfɑːloʊ ðə steps ɪn ðə kəˈrekt ˈsiːkwəns/",
+    "phrase_cn": "请按正确的顺序执行这些步骤。",
+    "level": "CET6"
+  },
+  {
+    "word": "consequence",
+    "ipa": "/ˈkɑːnsɪkwens/",
+    "pos": "n.",
+    "meaning": "后果；结果",
+    "root": "sequ = 跟随",
+    "root_parts": [
+      {"part": "con-", "meaning": "一起，随之"},
+      {"part": "-sequ-", "meaning": "跟随"},
+      {"part": "-ence", "meaning": "名词后缀"}
+    ],
+    "root_note": "con（随之）+ sequ（跟随）+ ence → 跟着某事而来的事 → 后果。",
+    "phrase": "He must accept the consequence of lying.",
+    "phrase_ipa": "/hiː mʌst əkˈsept ðə ˈkɑːnsɪkwens əv ˈlaɪɪŋ/",
+    "phrase_cn": "他必须承担撒谎的后果。",
+    "level": "CET4"
+  },
+  {
+    "word": "consecutive",
+    "ipa": "/kənˈsekjətɪv/",
+    "pos": "adj.",
+    "meaning": "连续的；接连的",
+    "root": "secut = 跟随",
+    "root_parts": [
+      {"part": "con-", "meaning": "一起，相接"},
+      {"part": "-secut-", "meaning": "跟随"},
+      {"part": "-ive", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "con（相接）+ secut（跟随）+ ive → 一个紧跟一个的 → 连续的。",
+    "phrase": "It rained for five consecutive days.",
+    "phrase_ipa": "/ɪt reɪnd fər faɪv kənˈsekjətɪv deɪz/",
+    "phrase_cn": "雨连续下了五天。",
+    "level": "雅思"
+  },
+  {
+    "word": "fluent",
+    "ipa": "/ˈfluːənt/",
+    "pos": "adj.",
+    "meaning": "流利的；流畅的",
+    "root": "flu = 流",
+    "root_parts": [
+      {"part": "flu-", "meaning": "流，流动"},
+      {"part": "-ent", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "flu（流）+ ent（…的）→ 话像水一样不断流出 → 流利的。",
+    "phrase": "She is fluent in three languages.",
+    "phrase_ipa": "/ʃiː ɪz ˈfluːənt ɪn θriː ˈlæŋɡwɪdʒɪz/",
+    "phrase_cn": "她能流利地说三种语言。",
+    "level": "CET4"
+  },
+  {
+    "word": "influence",
+    "ipa": "/ˈɪnfluəns/",
+    "pos": "n.",
+    "meaning": "影响；影响力",
+    "root": "flu = 流",
+    "root_parts": [
+      {"part": "in-", "meaning": "进入，流入"},
+      {"part": "-flu-", "meaning": "流，流动"},
+      {"part": "-ence", "meaning": "名词后缀"}
+    ],
+    "root_note": "in（流入）+ flu（流）+ ence → 流进人心里的力量 → 影响。",
+    "phrase": "His words had a lasting influence on me.",
+    "phrase_ipa": "/hɪz wɜːrdz hæd ə ˈlæstɪŋ ˈɪnfluəns ɑːn miː/",
+    "phrase_cn": "他的话对我有持久的影响。",
+    "level": "CET4"
+  },
+  {
+    "word": "fluctuate",
+    "ipa": "/ˈflʌktʃueɪt/",
+    "pos": "v.",
+    "meaning": "波动；起伏不定",
+    "root": "fluct = 流",
+    "root_parts": [
+      {"part": "-fluct-", "meaning": "流动，波浪"},
+      {"part": "-ate", "meaning": "动词后缀，使…"}
+    ],
+    "root_note": "fluct（波浪般流动）+ ate（动词）→ 像水一样上下起伏 → 波动。",
+    "phrase": "Prices fluctuate with the seasons here.",
+    "phrase_ipa": "/ˈpraɪsɪz ˈflʌktʃueɪt wɪð ðə ˈsiːznz hɪr/",
+    "phrase_cn": "这里的价格随季节波动。",
+    "level": "考研"
+  },
+  {
+    "word": "vocal",
+    "ipa": "/ˈvoʊkl/",
+    "pos": "adj.",
+    "meaning": "嗓音的；直言不讳的",
+    "root": "voc = 声音",
+    "root_parts": [
+      {"part": "voc-", "meaning": "声音，叫"},
+      {"part": "-al", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "voc（声音）+ al（…的）→ 与发声有关的 → 嗓音的、敢发声的。",
+    "phrase": "She has been vocal about the issue.",
+    "phrase_ipa": "/ʃiː hæz bɪn ˈvoʊkl əˈbaʊt ði ˈɪʃuː/",
+    "phrase_cn": "她一直就这个问题公开发声。",
+    "level": "CET6"
+  },
+  {
+    "word": "invoke",
+    "ipa": "/ɪnˈvoʊk/",
+    "pos": "v.",
+    "meaning": "援引；祈求",
+    "root": "voc = 叫",
+    "root_parts": [
+      {"part": "in-", "meaning": "向，朝向"},
+      {"part": "-vok-", "meaning": "叫，呼喊"},
+      {"part": "-e", "meaning": "动词词尾"}
+    ],
+    "root_note": "in（向）+ vok（叫）→ 向神灵或条文呼喊求助 → 祈求、援引。",
+    "phrase": "The lawyer invoked an old law.",
+    "phrase_ipa": "/ðə ˈlɔːjər ɪnˈvoʊkt ən oʊld lɔː/",
+    "phrase_cn": "律师援引了一条古老的法律。",
+    "level": "考研"
+  },
+  {
+    "word": "provoke",
+    "ipa": "/prəˈvoʊk/",
+    "pos": "v.",
+    "meaning": "激怒；引起",
+    "root": "voc = 叫",
+    "root_parts": [
+      {"part": "pro-", "meaning": "向前，向外"},
+      {"part": "-vok-", "meaning": "叫，呼喊"},
+      {"part": "-e", "meaning": "动词词尾"}
+    ],
+    "root_note": "pro（向前）+ vok（叫）→ 冲到人前叫嚷挑衅 → 激怒、惹起。",
+    "phrase": "Don't provoke the dog by staring.",
+    "phrase_ipa": "/doʊnt prəˈvoʊk ðə dɔːɡ baɪ ˈsterɪŋ/",
+    "phrase_cn": "别盯着那条狗看，会激怒它。",
+    "level": "CET6"
+  }
+]

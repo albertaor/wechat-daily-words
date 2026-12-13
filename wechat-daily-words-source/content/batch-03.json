@@ -1,0 +1,492 @@
+[
+  {
+    "word": "construct",
+    "ipa": "/kənˈstrʌkt/",
+    "pos": "v.",
+    "meaning": "建造；构建",
+    "root": "struct = 建造",
+    "root_parts": [
+      {"part": "con-", "meaning": "一起"},
+      {"part": "-struct-", "meaning": "建造"}
+    ],
+    "root_note": "con（一起）+ struct（建造）→ 把材料堆到一起 → 建造。",
+    "phrase": "Workers construct the bridge in two years.",
+    "phrase_ipa": "/ˈwɝːkərz kənˈstrʌkt ðə brɪdʒ ɪn tuː jɪrz/",
+    "phrase_cn": "工人们用两年时间建造这座桥。",
+    "level": "CET4"
+  },
+  {
+    "word": "structure",
+    "ipa": "/ˈstrʌktʃər/",
+    "pos": "n.",
+    "meaning": "结构；构造",
+    "root": "struct = 建造",
+    "root_parts": [
+      {"part": "-struct-", "meaning": "建造"},
+      {"part": "-ure", "meaning": "名词后缀，结果"}
+    ],
+    "root_note": "struct（建造）+ ure（结果）→ 建造出来的东西 → 结构。",
+    "phrase": "The structure of the sentence is simple.",
+    "phrase_ipa": "/ðə ˈstrʌktʃər əv ðə ˈsɛntəns ɪz ˈsɪmpəl/",
+    "phrase_cn": "这个句子的结构很简单。",
+    "level": "CET4"
+  },
+  {
+    "word": "instruct",
+    "ipa": "/ɪnˈstrʌkt/",
+    "pos": "v.",
+    "meaning": "指导；教授",
+    "root": "struct = 建造",
+    "root_parts": [
+      {"part": "in-", "meaning": "进入"},
+      {"part": "-struct-", "meaning": "建造"}
+    ],
+    "root_note": "in（进入头脑）+ struct（建造）→ 在头脑里搭起知识 → 指导、教授。",
+    "phrase": "The coach instructed us to warm up.",
+    "phrase_ipa": "/ðə koʊtʃ ɪnˈstrʌktɪd ʌs tə wɔːrm ʌp/",
+    "phrase_cn": "教练指导我们做热身。",
+    "level": "CET4"
+  },
+  {
+    "word": "reform",
+    "ipa": "/rɪˈfɔːrm/",
+    "pos": "v.",
+    "meaning": "改革；改良",
+    "root": "form = 形状",
+    "root_parts": [
+      {"part": "re-", "meaning": "重新"},
+      {"part": "-form-", "meaning": "形状"}
+    ],
+    "root_note": "re（重新）+ form（形状）→ 重新塑造形状 → 改革。",
+    "phrase": "The government promised to reform the tax system.",
+    "phrase_ipa": "/ðə ˈɡʌvərnmənt ˈprɑːmɪst tə rɪˈfɔːrm ðə tæks ˈsɪstəm/",
+    "phrase_cn": "政府承诺改革税收制度。",
+    "level": "CET4"
+  },
+  {
+    "word": "conform",
+    "ipa": "/kənˈfɔːrm/",
+    "pos": "v.",
+    "meaning": "遵从；符合",
+    "root": "form = 形状",
+    "root_parts": [
+      {"part": "con-", "meaning": "共同"},
+      {"part": "-form-", "meaning": "形状"}
+    ],
+    "root_note": "con（共同）+ form（形状）→ 与共同的形状一致 → 遵从、符合。",
+    "phrase": "All products must conform to safety standards.",
+    "phrase_ipa": "/ɔːl ˈprɑːdəkts mʌst kənˈfɔːrm tə ˈseɪfti ˈstændərdz/",
+    "phrase_cn": "所有产品都必须符合安全标准。",
+    "level": "CET6"
+  },
+  {
+    "word": "deform",
+    "ipa": "/dɪˈfɔːrm/",
+    "pos": "v.",
+    "meaning": "使变形；破坏外形",
+    "root": "form = 形状",
+    "root_parts": [
+      {"part": "de-", "meaning": "去掉"},
+      {"part": "-form-", "meaning": "形状"}
+    ],
+    "root_note": "de（去掉）+ form（形状）→ 把原有形状去掉 → 使变形。",
+    "phrase": "Heat can deform the plastic bottle.",
+    "phrase_ipa": "/hiːt kæn dɪˈfɔːrm ðə ˈplæstɪk ˈbɑːtəl/",
+    "phrase_cn": "高温会使塑料瓶变形。",
+    "level": "考研"
+  },
+  {
+    "word": "amorphous",
+    "ipa": "/əˈmɔːrfəs/",
+    "pos": "adj.",
+    "meaning": "无定形的；无组织的",
+    "root": "morph = 形态",
+    "root_parts": [
+      {"part": "a-", "meaning": "无"},
+      {"part": "-morph-", "meaning": "形态"},
+      {"part": "-ous", "meaning": "形容词后缀"}
+    ],
+    "root_note": "a（无）+ morph（形态）+ ous（形容词后缀）→ 没有固定形态的 → 无定形的。",
+    "phrase": "The jelly has an amorphous shape.",
+    "phrase_ipa": "/ðə ˈdʒɛli hæz ən əˈmɔːrfəs ʃeɪp/",
+    "phrase_cn": "这团果冻没有固定的形状。",
+    "level": "雅思"
+  },
+  {
+    "word": "morphology",
+    "ipa": "/mɔːrˈfɑːlədʒi/",
+    "pos": "n.",
+    "meaning": "形态学；形态结构",
+    "root": "morph = 形态",
+    "root_parts": [
+      {"part": "-morph-", "meaning": "形态"},
+      {"part": "-ology", "meaning": "学科"}
+    ],
+    "root_note": "morph（形态）+ ology（学科）→ 研究形态的学问 → 形态学。",
+    "phrase": "She studies the morphology of plants.",
+    "phrase_ipa": "/ʃi ˈstʌdiz ðə mɔːrˈfɑːlədʒi əv plænts/",
+    "phrase_cn": "她研究植物的形态结构。",
+    "level": "雅思"
+  },
+  {
+    "word": "metamorphosis",
+    "ipa": "/ˌmɛtəˈmɔːrfəsɪs/",
+    "pos": "n.",
+    "meaning": "变形；彻底改变",
+    "root": "morph = 形态",
+    "root_parts": [
+      {"part": "meta-", "meaning": "改变"},
+      {"part": "-morph-", "meaning": "形态"},
+      {"part": "-osis", "meaning": "过程"}
+    ],
+    "root_note": "meta（改变）+ morph（形态）+ osis（过程）→ 形态改变的过程 → 变形。",
+    "phrase": "The caterpillar's metamorphosis amazes every child.",
+    "phrase_ipa": "/ðə ˈkætərpɪlərz ˌmɛtəˈmɔːrfəsɪs əˈmeɪzɪz ˈɛvri tʃaɪld/",
+    "phrase_cn": "毛毛虫的蜕变让每个孩子惊叹。",
+    "level": "考研"
+  },
+  {
+    "word": "effect",
+    "ipa": "/ɪˈfɛkt/",
+    "pos": "n.",
+    "meaning": "效果；影响",
+    "root": "fac/fect = 做",
+    "root_parts": [
+      {"part": "ef-", "meaning": "= ex，向外"},
+      {"part": "-fect-", "meaning": "做"}
+    ],
+    "root_note": "ef（向外）+ fect（做）→ 做出来向外显现的结果 → 效果。",
+    "phrase": "The medicine had an immediate effect.",
+    "phrase_ipa": "/ðə ˈmɛdɪsɪn hæd ən ɪˈmiːdiət ɪˈfɛkt/",
+    "phrase_cn": "这种药立刻见效。",
+    "level": "CET4"
+  },
+  {
+    "word": "perfect",
+    "ipa": "/ˈpɜːrfɪkt/",
+    "pos": "adj.",
+    "meaning": "完美的；完全的",
+    "root": "fac/fect = 做",
+    "root_parts": [
+      {"part": "per-", "meaning": "完全"},
+      {"part": "-fect-", "meaning": "做"}
+    ],
+    "root_note": "per（完全）+ fect（做）→ 完全做到位的 → 完美的。",
+    "phrase": "Nobody is perfect, so relax.",
+    "phrase_ipa": "/ˈnoʊbɑːdi ɪz ˈpɜːrfɪkt soʊ rɪˈlæks/",
+    "phrase_cn": "没有人是完美的，放松点。",
+    "level": "CET4"
+  },
+  {
+    "word": "infect",
+    "ipa": "/ɪnˈfɛkt/",
+    "pos": "v.",
+    "meaning": "感染；传染",
+    "root": "fac/fect = 做",
+    "root_parts": [
+      {"part": "in-", "meaning": "进入"},
+      {"part": "-fect-", "meaning": "做"}
+    ],
+    "root_note": "in（进入）+ fect（做）→ 病菌进入体内发作 → 感染。",
+    "phrase": "The virus can infect anyone quickly.",
+    "phrase_ipa": "/ðə ˈvaɪrəs kæn ɪnˈfɛkt ˈɛniwʌn ˈkwɪkli/",
+    "phrase_cn": "这种病毒能迅速感染任何人。",
+    "level": "CET6"
+  },
+  {
+    "word": "create",
+    "ipa": "/kriˈeɪt/",
+    "pos": "v.",
+    "meaning": "创造；创建",
+    "root": "cre/cret = 生长",
+    "root_parts": [
+      {"part": "-cre-", "meaning": "生长"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "cre（生长）+ ate（动词后缀）→ 使事物生长出来 → 创造。",
+    "phrase": "They created a new app last year.",
+    "phrase_ipa": "/ðeɪ kriˈeɪtɪd ə nuː æp læst jɪr/",
+    "phrase_cn": "他们去年做了一款新应用。",
+    "level": "CET4"
+  },
+  {
+    "word": "increase",
+    "ipa": "/ɪnˈkriːs/",
+    "pos": "v.",
+    "meaning": "增加；增长",
+    "root": "cre/cret = 生长",
+    "root_parts": [
+      {"part": "in-", "meaning": "向内，加强"},
+      {"part": "-cre-", "meaning": "生长"}
+    ],
+    "root_note": "in（加强）+ cre（生长）→ 不断往上长 → 增加。",
+    "phrase": "Sales increased by ten percent.",
+    "phrase_ipa": "/seɪlz ɪnˈkriːst baɪ tɛn pərˈsɛnt/",
+    "phrase_cn": "销售额增长了百分之十。",
+    "level": "CET4"
+  },
+  {
+    "word": "concrete",
+    "ipa": "/ˈkɑːnkriːt/",
+    "pos": "adj.",
+    "meaning": "具体的；明确的",
+    "root": "cre/cret = 生长",
+    "root_parts": [
+      {"part": "con-", "meaning": "一起"},
+      {"part": "-cret-", "meaning": "生长"},
+      {"part": "-e", "meaning": "形容词词尾"}
+    ],
+    "root_note": "con（一起）+ cret（生长）→ 长成一块摸得着的实物 → 具体的、混凝土。",
+    "phrase": "We need a concrete plan by Friday.",
+    "phrase_ipa": "/wi niːd ə ˈkɑːnkriːt plæn baɪ ˈfraɪdeɪ/",
+    "phrase_cn": "我们周五前需要一份具体的方案。",
+    "level": "CET4"
+  },
+  {
+    "word": "generate",
+    "ipa": "/ˈdʒɛnəreɪt/",
+    "pos": "v.",
+    "meaning": "产生；生成",
+    "root": "gen = 产生",
+    "root_parts": [
+      {"part": "-gen-", "meaning": "产生"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "gen（产生）+ ate（动词后缀）→ 使产生出来 → 产生、生成。",
+    "phrase": "Solar panels generate clean electricity.",
+    "phrase_ipa": "/ˈsoʊlər ˈpænəlz ˈdʒɛnəreɪt kliːn ɪˌlɛkˈtrɪsəti/",
+    "phrase_cn": "太阳能板产生清洁电力。",
+    "level": "CET6"
+  },
+  {
+    "word": "genetic",
+    "ipa": "/dʒəˈnɛtɪk/",
+    "pos": "adj.",
+    "meaning": "基因的；遗传的",
+    "root": "gen = 产生",
+    "root_parts": [
+      {"part": "-gen-", "meaning": "产生，起源"},
+      {"part": "-etic", "meaning": "形容词后缀"}
+    ],
+    "root_note": "gen（起源）+ etic（形容词后缀）→ 与出生起源有关的 → 遗传的。",
+    "phrase": "A genetic test can reveal hidden risks.",
+    "phrase_ipa": "/ə dʒəˈnɛtɪk tɛst kæn rɪˈviːl ˈhɪdən rɪsks/",
+    "phrase_cn": "一次基因检测能揭示隐藏的风险。",
+    "level": "考研"
+  },
+  {
+    "word": "generous",
+    "ipa": "/ˈdʒɛnərəs/",
+    "pos": "adj.",
+    "meaning": "慷慨的；大方的",
+    "root": "gen = 产生",
+    "root_parts": [
+      {"part": "-gen-", "meaning": "出身，血统"},
+      {"part": "-ous", "meaning": "形容词后缀"}
+    ],
+    "root_note": "gen（出身）+ ous（形容词后缀）→ 出身高贵的 → 慷慨大方的。",
+    "phrase": "He is generous with his time.",
+    "phrase_ipa": "/hiː ɪz ˈdʒɛnərəs wɪð hɪz taɪm/",
+    "phrase_cn": "他很舍得花时间帮人。",
+    "level": "CET4"
+  },
+  {
+    "word": "native",
+    "ipa": "/ˈneɪtɪv/",
+    "pos": "adj.",
+    "meaning": "本地的；土生土长的",
+    "root": "nat = 出生",
+    "root_parts": [
+      {"part": "-nat-", "meaning": "出生"},
+      {"part": "-ive", "meaning": "形容词后缀"}
+    ],
+    "root_note": "nat（出生）+ ive（形容词后缀）→ 出生于此的 → 本地的。",
+    "phrase": "She is a native speaker of Spanish.",
+    "phrase_ipa": "/ʃi ɪz ə ˈneɪtɪv ˈspiːkər əv ˈspænɪʃ/",
+    "phrase_cn": "她的母语是西班牙语。",
+    "level": "CET4"
+  },
+  {
+    "word": "natural",
+    "ipa": "/ˈnætʃərəl/",
+    "pos": "adj.",
+    "meaning": "自然的；天生的",
+    "root": "nat = 出生",
+    "root_parts": [
+      {"part": "-nat-", "meaning": "出生"},
+      {"part": "-al", "meaning": "形容词后缀"}
+    ],
+    "root_note": "nat（出生）+ al（形容词后缀）→ 与生俱来的 → 天生的、自然的。",
+    "phrase": "This juice contains only natural sugar.",
+    "phrase_ipa": "/ðɪs dʒuːs kənˈteɪnz ˈoʊnli ˈnætʃərəl ˈʃʊɡər/",
+    "phrase_cn": "这果汁只含天然糖分。",
+    "level": "CET4"
+  },
+  {
+    "word": "nation",
+    "ipa": "/ˈneɪʃn/",
+    "pos": "n.",
+    "meaning": "国家；民族",
+    "root": "nat = 出生",
+    "root_parts": [
+      {"part": "-nat-", "meaning": "出生"},
+      {"part": "-ion", "meaning": "名词后缀"}
+    ],
+    "root_note": "nat（出生）+ ion（名词后缀）→ 同一出生来源的一群人 → 民族、国家。",
+    "phrase": "The whole nation watched the final game.",
+    "phrase_ipa": "/ðə hoʊl ˈneɪʃn wɑːtʃt ðə ˈfaɪnəl ɡeɪm/",
+    "phrase_cn": "全国人民都观看了决赛。",
+    "level": "CET4"
+  },
+  {
+    "word": "prepare",
+    "ipa": "/prɪˈpɛr/",
+    "pos": "v.",
+    "meaning": "准备；预备",
+    "root": "par = 准备",
+    "root_parts": [
+      {"part": "pre-", "meaning": "预先"},
+      {"part": "-par-", "meaning": "准备"},
+      {"part": "-e", "meaning": "动词词尾"}
+    ],
+    "root_note": "pre（预先）+ par（准备）+ e → 事先准备好 → 准备。",
+    "phrase": "We prepared dinner for ten guests.",
+    "phrase_ipa": "/wi prɪˈpɛrd ˈdɪnər fɔːr tɛn ɡɛsts/",
+    "phrase_cn": "我们为十位客人准备了晚餐。",
+    "level": "CET4"
+  },
+  {
+    "word": "repair",
+    "ipa": "/rɪˈpɛr/",
+    "pos": "v.",
+    "meaning": "修理；修复",
+    "root": "par = 准备",
+    "root_parts": [
+      {"part": "re-", "meaning": "重新"},
+      {"part": "-par-", "meaning": "准备，整理"}
+    ],
+    "root_note": "re（重新）+ par（整理妥当）→ 重新把东西弄妥帖 → 修理。",
+    "phrase": "He repaired the broken chair himself.",
+    "phrase_ipa": "/hi rɪˈpɛrd ðə ˈbroʊkən tʃɛr hɪmˈsɛlf/",
+    "phrase_cn": "他自己修好了那把坏椅子。",
+    "level": "CET4"
+  },
+  {
+    "word": "parade",
+    "ipa": "/pəˈreɪd/",
+    "pos": "n.",
+    "meaning": "游行；阅兵",
+    "root": "par = 准备",
+    "root_parts": [
+      {"part": "-par-", "meaning": "准备"},
+      {"part": "-ade", "meaning": "名词后缀，行列"}
+    ],
+    "root_note": "par（准备）+ ade（行列）→ 准备整齐列队展示 → 游行、阅兵。",
+    "phrase": "The town holds a parade every spring.",
+    "phrase_ipa": "/ðə taʊn hoʊldz ə pəˈreɪd ˈɛvri sprɪŋ/",
+    "phrase_cn": "这个镇每年春天举行游行。",
+    "level": "CET6"
+  },
+  {
+    "word": "compose",
+    "ipa": "/kəmˈpoʊz/",
+    "pos": "v.",
+    "meaning": "组成；创作",
+    "root": "pos/pon = 放置",
+    "root_parts": [
+      {"part": "com-", "meaning": "一起"},
+      {"part": "-pos-", "meaning": "放置"},
+      {"part": "-e", "meaning": "动词词尾"}
+    ],
+    "root_note": "com（一起）+ pos（放置）+ e → 把各部分放在一起 → 组成、作曲。",
+    "phrase": "He composed a song for her birthday.",
+    "phrase_ipa": "/hi kəmˈpoʊzd ə sɔːŋ fɔːr hɜːr ˈbɝːθdeɪ/",
+    "phrase_cn": "他为她的生日写了一首歌。",
+    "level": "CET6"
+  },
+  {
+    "word": "deposit",
+    "ipa": "/dɪˈpɑːzɪt/",
+    "pos": "v.",
+    "meaning": "存放；储蓄",
+    "root": "pos/pon = 放置",
+    "root_parts": [
+      {"part": "de-", "meaning": "向下"},
+      {"part": "-pos-", "meaning": "放置"},
+      {"part": "-it", "meaning": "名词后缀"}
+    ],
+    "root_note": "de（向下）+ pos（放置）+ it（名词后缀）→ 往下放的钱 → 存款、押金。",
+    "phrase": "Please deposit the check at the bank.",
+    "phrase_ipa": "/pliːz dɪˈpɑːzɪt ðə tʃɛk æt ðə bæŋk/",
+    "phrase_cn": "请把支票存入银行。",
+    "level": "CET4"
+  },
+  {
+    "word": "opponent",
+    "ipa": "/əˈpoʊnənt/",
+    "pos": "n.",
+    "meaning": "对手；反对者",
+    "root": "pos/pon = 放置",
+    "root_parts": [
+      {"part": "op-", "meaning": "= ob，相反"},
+      {"part": "-pon-", "meaning": "放置"},
+      {"part": "-ent", "meaning": "名词后缀，人"}
+    ],
+    "root_note": "op（相反）+ pon（放置）+ ent（人）→ 被放在对面的人 → 对手。",
+    "phrase": "My opponent played better than I did.",
+    "phrase_ipa": "/maɪ əˈpoʊnənt pleɪd ˈbɛtər ðæn aɪ dɪd/",
+    "phrase_cn": "我的对手打得比我好。",
+    "level": "CET6"
+  },
+  {
+    "word": "assume",
+    "ipa": "/əˈsuːm/",
+    "pos": "v.",
+    "meaning": "假定；承担",
+    "root": "sum/sumpt = 拿取",
+    "root_parts": [
+      {"part": "as-", "meaning": "= ad，向"},
+      {"part": "-sum-", "meaning": "拿取"},
+      {"part": "-e", "meaning": "动词词尾"}
+    ],
+    "root_note": "as（向）+ sum（拿）+ e → 拿过来当成自己的 → 假定、承担。",
+    "phrase": "I assume you have read the report.",
+    "phrase_ipa": "/aɪ əˈsuːm juː hæv rɛd ðə rɪˈpɔːrt/",
+    "phrase_cn": "我猜你已经看过那份报告了。",
+    "level": "CET6"
+  },
+  {
+    "word": "consume",
+    "ipa": "/kənˈsuːm/",
+    "pos": "v.",
+    "meaning": "消耗；消费",
+    "root": "sum/sumpt = 拿取",
+    "root_parts": [
+      {"part": "con-", "meaning": "完全"},
+      {"part": "-sum-", "meaning": "拿取"},
+      {"part": "-e", "meaning": "动词词尾"}
+    ],
+    "root_note": "con（完全）+ sum（拿取）+ e → 全部拿走用光 → 消耗。",
+    "phrase": "These old cars consume too much fuel.",
+    "phrase_ipa": "/ðiːz oʊld kɑːrz kənˈsuːm tuː mʌtʃ ˈfjuːəl/",
+    "phrase_cn": "这些旧车太费油了。",
+    "level": "CET6"
+  },
+  {
+    "word": "resume",
+    "ipa": "/rɪˈzuːm/",
+    "pos": "v.",
+    "meaning": "恢复；继续",
+    "root": "sum/sumpt = 拿取",
+    "root_parts": [
+      {"part": "re-", "meaning": "重新"},
+      {"part": "-sum-", "meaning": "拿取"},
+      {"part": "-e", "meaning": "动词词尾"}
+    ],
+    "root_note": "re（重新）+ sum（拿起）+ e → 重新拿起来接着做 → 继续、恢复。",
+    "phrase": "She resumed her work after lunch.",
+    "phrase_ipa": "/ʃi rɪˈzuːmd hər wɝːk ˈæftər lʌntʃ/",
+    "phrase_cn": "她午饭后继续工作。",
+    "level": "CET4"
+  }
+]

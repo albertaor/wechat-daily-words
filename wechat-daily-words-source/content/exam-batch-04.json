@@ -1,0 +1,913 @@
+[
+  {
+    "word": "dynamic",
+    "ipa": "/daɪˈnæmɪk/",
+    "pos": "adj.",
+    "meaning": "动态的；有活力的",
+    "root": "dyn = 力",
+    "root_parts": [
+      {"part": "-dynam-", "meaning": "力"},
+      {"part": "-ic", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "dynam（力）+ ic（…的）→ 有力量的、不断变化的 → 动态的。",
+    "phrase": "The city has a dynamic music scene.",
+    "phrase_ipa": "/ðə ˈsɪti hæz ə daɪˈnæmɪk ˈmjuzɪk sin/",
+    "phrase_cn": "这座城市有充满活力的音乐氛围。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "dyn"
+  },
+  {
+    "word": "dynasty",
+    "ipa": "/ˈdaɪnəsti/",
+    "pos": "n.",
+    "meaning": "王朝；朝代",
+    "root": "dyn = 力/统治",
+    "root_parts": [
+      {"part": "-dyn-", "meaning": "力，统治"},
+      {"part": "-asty", "meaning": "名词后缀，表群体"}
+    ],
+    "root_note": "dyn（力、统治）+ asty（名词）→ 靠权力延续的家族统治 → 王朝。",
+    "phrase": "The Ming dynasty ruled China for centuries.",
+    "phrase_ipa": "/ðə mɪŋ ˈdaɪnəsti ruld ˈtʃaɪnə fɚ ˈsɛntʃəriz/",
+    "phrase_cn": "明朝统治中国数百年。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "dyn"
+  },
+  {
+    "word": "dynamo",
+    "ipa": "/ˈdaɪnəmoʊ/",
+    "pos": "n.",
+    "meaning": "发电机；精力充沛的人",
+    "root": "dyn = 力",
+    "root_parts": [
+      {"part": "-dyn-", "meaning": "力"},
+      {"part": "-amo", "meaning": "名词后缀，表装置"}
+    ],
+    "root_note": "dyn（力）+ amo（装置）→ 把力转成电的装置 → 发电机。",
+    "phrase": "The old dynamo still lights the village.",
+    "phrase_ipa": "/ði oʊld ˈdaɪnəmoʊ stɪl laɪts ðə ˈvɪlɪdʒ/",
+    "phrase_cn": "那台旧发电机仍在为村庄供电。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "dyn"
+  },
+  {
+    "word": "dynamite",
+    "ipa": "/ˈdaɪnəmaɪt/",
+    "pos": "n./v.",
+    "meaning": "炸药；炸毁",
+    "root": "dyn = 力",
+    "root_parts": [
+      {"part": "-dyn-", "meaning": "力"},
+      {"part": "-ite", "meaning": "名词后缀，表物质"}
+    ],
+    "root_note": "dyn（力）+ ite（物质）→ 蕴含巨大力量的物质 → 炸药。",
+    "phrase": "Workers used dynamite to clear the rocks.",
+    "phrase_ipa": "/ˈwɝkɚz juzd ˈdaɪnəmaɪt tə klɪr ðə rɑks/",
+    "phrase_cn": "工人们用炸药清理岩石。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "dyn"
+  },
+  {
+    "word": "aerodynamic",
+    "ipa": "/ˌɛroʊdaɪˈnæmɪk/",
+    "pos": "adj.",
+    "meaning": "空气动力学的；流线型的",
+    "root": "dyn = 力",
+    "root_parts": [
+      {"part": "aero-", "meaning": "空气"},
+      {"part": "-dynam-", "meaning": "力"},
+      {"part": "-ic", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "aero（空气）+ dynam（力）+ ic（…的）→ 与空气动力有关的 → 流线型的。",
+    "phrase": "The car's aerodynamic shape saves fuel.",
+    "phrase_ipa": "/ðə kɑrz ˌɛroʊdaɪˈnæmɪk ʃeɪp seɪvz ˈfjuəl/",
+    "phrase_cn": "这辆车流线型的外形节省燃油。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "dyn"
+  },
+  {
+    "word": "labor",
+    "ipa": "/ˈleɪbɚ/",
+    "pos": "n./v.",
+    "meaning": "劳动；劳工；努力",
+    "root": "labor = 劳动",
+    "root_parts": [
+      {"part": "-lab-", "meaning": "劳动，劳作"},
+      {"part": "-or", "meaning": "名词后缀，表行为"}
+    ],
+    "root_note": "lab（劳作）+ or（名词）→ 劳作这件事 → 劳动、劳工。",
+    "phrase": "The factory needs more skilled labor.",
+    "phrase_ipa": "/ðə ˈfæktəri nidz mɔr skɪld ˈleɪbɚ/",
+    "phrase_cn": "这家工厂需要更多熟练劳动力。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "labor"
+  },
+  {
+    "word": "laboratory",
+    "ipa": "/ˈlæbrətɔri/",
+    "pos": "n.",
+    "meaning": "实验室",
+    "root": "labor = 劳动",
+    "root_parts": [
+      {"part": "-labor-", "meaning": "劳动"},
+      {"part": "-atory", "meaning": "名词后缀，表场所"}
+    ],
+    "root_note": "labor（劳动）+ atory（场所）→ 做实验工作的场所 → 实验室。",
+    "phrase": "She works in a research laboratory.",
+    "phrase_ipa": "/ʃi wɝks ɪn ə rɪˈsɝtʃ ˈlæbrətɔri/",
+    "phrase_cn": "她在一间研究实验室工作。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "labor"
+  },
+  {
+    "word": "collaborate",
+    "ipa": "/kəˈlæbəreɪt/",
+    "pos": "v.",
+    "meaning": "合作；协作",
+    "root": "labor = 劳动",
+    "root_parts": [
+      {"part": "col-", "meaning": "一起"},
+      {"part": "-labor-", "meaning": "劳动"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "col（一起）+ labor（劳动）+ ate（动词）→ 一起劳动 → 合作。",
+    "phrase": "Two teams collaborate on the new design.",
+    "phrase_ipa": "/tu timz kəˈlæbəreɪt ɑn ðə nu dɪˈzaɪn/",
+    "phrase_cn": "两个团队合作完成新设计。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "labor"
+  },
+  {
+    "word": "elaborate",
+    "ipa": "/ɪˈlæbəreɪt/",
+    "pos": "v./adj.",
+    "meaning": "详细说明；精心制作的",
+    "root": "labor = 劳动",
+    "root_parts": [
+      {"part": "e-", "meaning": "向外"},
+      {"part": "-labor-", "meaning": "劳动"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "e（向外）+ labor（劳动）+ ate（动词）→ 花力气把细节做出来 → 详细说明。",
+    "phrase": "Could you elaborate on your plan?",
+    "phrase_ipa": "/kʊd ju ɪˈlæbəreɪt ɑn jɔr plæn/",
+    "phrase_cn": "你能详细说明一下你的计划吗？",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "labor"
+  },
+  {
+    "word": "laborious",
+    "ipa": "/ləˈbɔriəs/",
+    "pos": "adj.",
+    "meaning": "费力的；辛勤的",
+    "root": "labor = 劳动",
+    "root_parts": [
+      {"part": "-labor-", "meaning": "劳动"},
+      {"part": "-ious", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "labor（劳动）+ ious（…的）→ 要花大量劳动的 → 费力的。",
+    "phrase": "Copying files by hand is laborious work.",
+    "phrase_ipa": "/ˈkɑpiɪŋ faɪlz baɪ hænd ɪz ləˈbɔriəs wɝk/",
+    "phrase_cn": "手工抄录文件是件费力的活。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "labor"
+  },
+  {
+    "word": "operate",
+    "ipa": "/ˈɑpəreɪt/",
+    "pos": "v.",
+    "meaning": "操作；运转；动手术",
+    "root": "oper = 工作",
+    "root_parts": [
+      {"part": "-oper-", "meaning": "工作，劳作"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "oper（工作）+ ate（动词）→ 使机器工作 → 操作、运转。",
+    "phrase": "Only trained staff can operate this machine.",
+    "phrase_ipa": "/ˈoʊnli treɪnd stæf kæn ˈɑpəreɪt ðɪs məˈʃin/",
+    "phrase_cn": "只有受过培训的员工才能操作这台机器。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "oper"
+  },
+  {
+    "word": "cooperate",
+    "ipa": "/koʊˈɑpəreɪt/",
+    "pos": "v.",
+    "meaning": "合作；配合",
+    "root": "oper = 工作",
+    "root_parts": [
+      {"part": "co-", "meaning": "共同"},
+      {"part": "-oper-", "meaning": "工作"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "co（共同）+ oper（工作）+ ate（动词）→ 一起工作 → 合作。",
+    "phrase": "The two schools cooperate on research projects.",
+    "phrase_ipa": "/ðə tu skulz koʊˈɑpəreɪt ɑn rɪˈsɝtʃ ˈprɑdʒɛkts/",
+    "phrase_cn": "这两所学校在研究项目上合作。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "oper"
+  },
+  {
+    "word": "opera",
+    "ipa": "/ˈɑpərə/",
+    "pos": "n.",
+    "meaning": "歌剧",
+    "root": "oper = 工作/作品",
+    "root_parts": [
+      {"part": "-oper-", "meaning": "工作，作品"},
+      {"part": "-a", "meaning": "名词后缀，表作品"}
+    ],
+    "root_note": "oper（作品）+ a（名词）→ 音乐家写出的作品 → 歌剧。",
+    "phrase": "They went to the opera on Friday.",
+    "phrase_ipa": "/ðeɪ wɛnt tə ði ˈɑpərə ɑn ˈfraɪdi/",
+    "phrase_cn": "他们周五去看了歌剧。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "oper"
+  },
+  {
+    "word": "operation",
+    "ipa": "/ˌɑpəˈreɪʃən/",
+    "pos": "n.",
+    "meaning": "手术；运作；经营",
+    "root": "oper = 工作",
+    "root_parts": [
+      {"part": "-oper-", "meaning": "工作"},
+      {"part": "-ation", "meaning": "名词后缀"}
+    ],
+    "root_note": "oper（工作）+ ation（名词）→ 进行的工作 → 运作、手术。",
+    "phrase": "The new system is now in operation.",
+    "phrase_ipa": "/ðə nu ˈsɪstəm ɪz naʊ ɪn ˌɑpəˈreɪʃən/",
+    "phrase_cn": "新系统现已投入运行。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "oper"
+  },
+  {
+    "word": "operative",
+    "ipa": "/ˈɑpərətɪv/",
+    "pos": "adj.",
+    "meaning": "有效的；起作用的",
+    "root": "oper = 工作",
+    "root_parts": [
+      {"part": "-oper-", "meaning": "工作"},
+      {"part": "-ative", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "oper（工作）+ ative（…的）→ 正在起作用的 → 有效的。",
+    "phrase": "The new rules are now fully operative.",
+    "phrase_ipa": "/ðə nu rulz ɑr naʊ ˈfʊli ˈɑpərətɪv/",
+    "phrase_cn": "新规定现已全面生效。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "oper"
+  },
+  {
+    "word": "machine",
+    "ipa": "/məˈʃin/",
+    "pos": "n.",
+    "meaning": "机器；机械",
+    "root": "mechan = 机器",
+    "root_parts": [
+      {"part": "-machin-", "meaning": "机器"},
+      {"part": "-e", "meaning": "名词词尾"}
+    ],
+    "root_note": "machin（机器）+ e（名词词尾）→ 人造的机械装置 → 机器。",
+    "phrase": "This machine prints two hundred pages hourly.",
+    "phrase_ipa": "/ðɪs məˈʃin prɪnts tu ˈhʌndrəd ˈpeɪdʒɪz ˈaʊɚli/",
+    "phrase_cn": "这台机器每小时打印两百页。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "mechan"
+  },
+  {
+    "word": "mechanic",
+    "ipa": "/məˈkænɪk/",
+    "pos": "n.",
+    "meaning": "机械师；技工",
+    "root": "mechan = 机器",
+    "root_parts": [
+      {"part": "-mechan-", "meaning": "机器"},
+      {"part": "-ic", "meaning": "名词后缀，表人"}
+    ],
+    "root_note": "mechan（机器）+ ic（人）→ 修理机器的人 → 机械师。",
+    "phrase": "A mechanic fixed my car this morning.",
+    "phrase_ipa": "/ə məˈkænɪk fɪkst maɪ kɑr ðɪs ˈmɔrnɪŋ/",
+    "phrase_cn": "一位机械师今天早上修好了我的车。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "mechan"
+  },
+  {
+    "word": "mechanism",
+    "ipa": "/ˈmɛkəˌnɪzəm/",
+    "pos": "n.",
+    "meaning": "机制；机械装置",
+    "root": "mechan = 机器",
+    "root_parts": [
+      {"part": "-mechan-", "meaning": "机器"},
+      {"part": "-ism", "meaning": "名词后缀，表体系"}
+    ],
+    "root_note": "mechan（机器）+ ism（体系）→ 像机器一样运作的体系 → 机制。",
+    "phrase": "The clock's mechanism needs careful oiling.",
+    "phrase_ipa": "/ðə klɑks ˈmɛkəˌnɪzəm nidz ˈkɛrfəl ˈɔɪlɪŋ/",
+    "phrase_cn": "这座钟的机械装置需要仔细上油。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "mechan"
+  },
+  {
+    "word": "mechanize",
+    "ipa": "/ˈmɛkənaɪz/",
+    "pos": "v.",
+    "meaning": "使机械化",
+    "root": "mechan = 机器",
+    "root_parts": [
+      {"part": "-mechan-", "meaning": "机器"},
+      {"part": "-ize", "meaning": "动词后缀，使…化"}
+    ],
+    "root_note": "mechan（机器）+ ize（使…化）→ 使改用机器 → 机械化。",
+    "phrase": "Farmers began to mechanize harvesting last century.",
+    "phrase_ipa": "/ˈfɑrmɚz bɪˈgæn tə ˈmɛkənaɪz ˈhɑrvəstɪŋ læst ˈsɛntʃəri/",
+    "phrase_cn": "农民上个世纪开始使收割机械化。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "mechan"
+  },
+  {
+    "word": "mechanics",
+    "ipa": "/məˈkænɪks/",
+    "pos": "n.",
+    "meaning": "力学；机械学",
+    "root": "mechan = 机器",
+    "root_parts": [
+      {"part": "-mechan-", "meaning": "机器"},
+      {"part": "-ics", "meaning": "名词后缀，表学科"}
+    ],
+    "root_note": "mechan（机器）+ ics（学科）→ 研究机械运动的学科 → 力学。",
+    "phrase": "He teaches classical mechanics at university.",
+    "phrase_ipa": "/hi ˈtitʃɪz ˈklæsɪkəl məˈkænɪks ət ˌjunəˈvɝsəti/",
+    "phrase_cn": "他在大学教经典力学。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "mechan"
+  },
+  {
+    "word": "technique",
+    "ipa": "/tɛkˈnik/",
+    "pos": "n.",
+    "meaning": "技巧；技术",
+    "root": "techn = 技艺",
+    "root_parts": [
+      {"part": "-techn-", "meaning": "技艺"},
+      {"part": "-ique", "meaning": "名词后缀"}
+    ],
+    "root_note": "techn（技艺）+ ique（名词）→ 做事的手艺 → 技巧。",
+    "phrase": "She learned a new painting technique quickly.",
+    "phrase_ipa": "/ʃi lɝnd ə nu ˈpeɪntɪŋ tɛkˈnik ˈkwɪkli/",
+    "phrase_cn": "她很快学会了一种新的绘画技巧。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "techn"
+  },
+  {
+    "word": "technology",
+    "ipa": "/tɛkˈnɑlədʒi/",
+    "pos": "n.",
+    "meaning": "技术；科技",
+    "root": "techn = 技艺",
+    "root_parts": [
+      {"part": "-techn-", "meaning": "技艺"},
+      {"part": "-ology", "meaning": "名词后缀，表学科"}
+    ],
+    "root_note": "techn（技艺）+ ology（学问）→ 关于技艺的学问 → 科技。",
+    "phrase": "Modern technology has changed how we shop.",
+    "phrase_ipa": "/ˈmɑdɚn tɛkˈnɑlədʒi hæz tʃeɪndʒd haʊ wi ʃɑp/",
+    "phrase_cn": "现代科技改变了我们购物的方式。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "techn"
+  },
+  {
+    "word": "technical",
+    "ipa": "/ˈtɛknɪkəl/",
+    "pos": "adj.",
+    "meaning": "技术的；专业的",
+    "root": "techn = 技艺",
+    "root_parts": [
+      {"part": "-techn-", "meaning": "技艺"},
+      {"part": "-ical", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "techn（技艺）+ ical（…的）→ 与技艺有关的 → 技术的。",
+    "phrase": "The manual is full of technical terms.",
+    "phrase_ipa": "/ðə ˈmænjuəl ɪz fʊl əv ˈtɛknɪkəl tɝmz/",
+    "phrase_cn": "这本手册充满了专业术语。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "techn"
+  },
+  {
+    "word": "technician",
+    "ipa": "/tɛkˈnɪʃən/",
+    "pos": "n.",
+    "meaning": "技术员；技师",
+    "root": "techn = 技艺",
+    "root_parts": [
+      {"part": "-techn-", "meaning": "技艺"},
+      {"part": "-ician", "meaning": "名词后缀，表人"}
+    ],
+    "root_note": "techn（技艺）+ ician（人）→ 掌握技术的人 → 技术员。",
+    "phrase": "A lab technician checked the samples twice.",
+    "phrase_ipa": "/ə læb tɛkˈnɪʃən tʃɛkt ðə ˈsæmpəlz twaɪs/",
+    "phrase_cn": "一位实验室技术员把样本检查了两遍。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "techn"
+  },
+  {
+    "word": "polytechnic",
+    "ipa": "/ˌpɑlɪˈtɛknɪk/",
+    "pos": "n./adj.",
+    "meaning": "理工学院；多种工艺的",
+    "root": "techn = 技艺",
+    "root_parts": [
+      {"part": "poly-", "meaning": "多"},
+      {"part": "-techn-", "meaning": "技艺"},
+      {"part": "-ic", "meaning": "名词/形容词后缀"}
+    ],
+    "root_note": "poly（多）+ techn（技艺）+ ic → 教多种技艺的学校 → 理工学院。",
+    "phrase": "He studied design at a polytechnic institute.",
+    "phrase_ipa": "/hi ˈstʌdid dɪˈzaɪn ət ə ˌpɑlɪˈtɛknɪk ˈɪnstɪtut/",
+    "phrase_cn": "他在一所理工学院学习设计。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "techn"
+  },
+  {
+    "word": "artist",
+    "ipa": "/ˈɑrtɪst/",
+    "pos": "n.",
+    "meaning": "艺术家；画家",
+    "root": "art = 技艺",
+    "root_parts": [
+      {"part": "-art-", "meaning": "技艺"},
+      {"part": "-ist", "meaning": "名词后缀，表人"}
+    ],
+    "root_note": "art（技艺）+ ist（人）→ 从事艺术的人 → 艺术家。",
+    "phrase": "The artist painted the harbor at sunrise.",
+    "phrase_ipa": "/ði ˈɑrtɪst ˈpeɪntɪd ðə ˈhɑrbɚ ət ˈsʌnraɪz/",
+    "phrase_cn": "这位艺术家在日出时画了港口。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "art"
+  },
+  {
+    "word": "artistic",
+    "ipa": "/ɑrˈtɪstɪk/",
+    "pos": "adj.",
+    "meaning": "艺术的；有艺术天赋的",
+    "root": "art = 技艺",
+    "root_parts": [
+      {"part": "-art-", "meaning": "技艺"},
+      {"part": "-istic", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "art（技艺）+ istic（…的）→ 有艺术气息的 → 艺术的。",
+    "phrase": "Her artistic talent showed up very early.",
+    "phrase_ipa": "/hɚ ɑrˈtɪstɪk ˈtælənt ʃoʊd ʌp ˈvɛri ˈɝli/",
+    "phrase_cn": "她的艺术天赋很早就显露出来。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "art"
+  },
+  {
+    "word": "artificial",
+    "ipa": "/ˌɑrtəˈfɪʃəl/",
+    "pos": "adj.",
+    "meaning": "人造的；虚假的",
+    "root": "art = 技艺",
+    "root_parts": [
+      {"part": "-art-", "meaning": "技艺"},
+      {"part": "-fic-", "meaning": "做"},
+      {"part": "-ial", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "art（技艺）+ fic（做）+ ial（…的）→ 用技艺做出来的 → 人造的。",
+    "phrase": "Artificial light kept the plants growing.",
+    "phrase_ipa": "/ˌɑrtəˈfɪʃəl laɪt kɛpt ðə plænts ˈgroʊɪŋ/",
+    "phrase_cn": "人造光让植物持续生长。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "art"
+  },
+  {
+    "word": "artifact",
+    "ipa": "/ˈɑrtɪˌfækt/",
+    "pos": "n.",
+    "meaning": "人工制品；文物",
+    "root": "art = 技艺",
+    "root_parts": [
+      {"part": "-art-", "meaning": "技艺"},
+      {"part": "-fact-", "meaning": "做"}
+    ],
+    "root_note": "art（技艺）+ fact（做）→ 用技艺做成的物件 → 人工制品、文物。",
+    "phrase": "The museum displays a bronze artifact.",
+    "phrase_ipa": "/ðə mjuˈziəm dɪˈspleɪz ə brɑnz ˈɑrtɪˌfækt/",
+    "phrase_cn": "博物馆展出一件青铜文物。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "art"
+  },
+  {
+    "word": "artisan",
+    "ipa": "/ˈɑrtəzən/",
+    "pos": "n.",
+    "meaning": "工匠；手艺人",
+    "root": "art = 技艺",
+    "root_parts": [
+      {"part": "-art-", "meaning": "技艺"},
+      {"part": "-isan", "meaning": "名词后缀，表人"}
+    ],
+    "root_note": "art（技艺）+ isan（人）→ 靠手艺吃饭的人 → 工匠。",
+    "phrase": "A local artisan made this wooden bowl.",
+    "phrase_ipa": "/ə ˈloʊkəl ˈɑrtəzən meɪd ðɪs ˈwʊdən boʊl/",
+    "phrase_cn": "一位当地工匠做了这只木碗。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "art"
+  },
+  {
+    "word": "culture",
+    "ipa": "/ˈkʌltʃɚ/",
+    "pos": "n.",
+    "meaning": "文化；培养",
+    "root": "cultur = 耕作/文化",
+    "root_parts": [
+      {"part": "-cultur-", "meaning": "耕作"},
+      {"part": "-e", "meaning": "名词词尾"}
+    ],
+    "root_note": "cultur（耕作）+ e → 耕种心灵的结果 → 文化、培养。",
+    "phrase": "Food is a big part of local culture.",
+    "phrase_ipa": "/fud ɪz ə bɪg pɑrt əv ˈloʊkəl ˈkʌltʃɚ/",
+    "phrase_cn": "食物是当地文化的重要部分。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "cultur"
+  },
+  {
+    "word": "horticulture",
+    "ipa": "/ˈhɔrtɪˌkʌltʃɚ/",
+    "pos": "n.",
+    "meaning": "园艺学；园艺",
+    "root": "cultur = 耕作",
+    "root_parts": [
+      {"part": "horti-", "meaning": "花园"},
+      {"part": "-cultur-", "meaning": "耕作"},
+      {"part": "-e", "meaning": "名词词尾"}
+    ],
+    "root_note": "horti（花园）+ cultur（耕作）→ 在花园里耕作 → 园艺。",
+    "phrase": "She took a course in horticulture last year.",
+    "phrase_ipa": "/ʃi tʊk ə kɔrs ɪn ˈhɔrtɪˌkʌltʃɚ læst jɪr/",
+    "phrase_cn": "她去年修了一门园艺学课程。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "cultur"
+  },
+  {
+    "word": "cultural",
+    "ipa": "/ˈkʌltʃərəl/",
+    "pos": "adj.",
+    "meaning": "文化的",
+    "root": "cultur = 文化",
+    "root_parts": [
+      {"part": "-cultur-", "meaning": "文化"},
+      {"part": "-al", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "cultur（文化）+ al（…的）→ 与文化有关的 → 文化的。",
+    "phrase": "The city hosts a cultural festival each spring.",
+    "phrase_ipa": "/ðə ˈsɪti hoʊsts ə ˈkʌltʃərəl ˈfɛstəvəl itʃ sprɪŋ/",
+    "phrase_cn": "这座城市每年春天举办文化节。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "cultur"
+  },
+  {
+    "word": "cultivate",
+    "ipa": "/ˈkʌltəveɪt/",
+    "pos": "v.",
+    "meaning": "耕作；培养",
+    "root": "cultur = 耕作",
+    "root_parts": [
+      {"part": "-cult-", "meaning": "耕作"},
+      {"part": "-ivate", "meaning": "动词后缀"}
+    ],
+    "root_note": "cult（耕作）+ ivate（动词）→ 翻土照料作物 → 耕作、培养。",
+    "phrase": "Farmers cultivate rice in these wet fields.",
+    "phrase_ipa": "/ˈfɑrmɚz ˈkʌltəveɪt raɪs ɪn ðiz wɛt fildz/",
+    "phrase_cn": "农民在这些水田里种水稻。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "cultur"
+  },
+  {
+    "word": "cultivation",
+    "ipa": "/ˌkʌltəˈveɪʃən/",
+    "pos": "n.",
+    "meaning": "耕作；培养",
+    "root": "cultur = 耕作",
+    "root_parts": [
+      {"part": "-cult-", "meaning": "耕作"},
+      {"part": "-ivation", "meaning": "名词后缀"}
+    ],
+    "root_note": "cult（耕作）+ ivation（名词）→ 翻土照料的行为 → 耕作、培养。",
+    "phrase": "Rice cultivation requires plenty of water.",
+    "phrase_ipa": "/raɪs ˌkʌltəˈveɪʃən rɪˈkwaɪɚz ˈplɛnti əv ˈwɔtɚ/",
+    "phrase_cn": "水稻种植需要大量水。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "cultur"
+  },
+  {
+    "word": "agriculture",
+    "ipa": "/ˈæɡrɪˌkʌltʃɚ/",
+    "pos": "n.",
+    "meaning": "农业；农学",
+    "root": "agri = 田地",
+    "root_parts": [
+      {"part": "agri-", "meaning": "田地"},
+      {"part": "-cultur-", "meaning": "耕作"},
+      {"part": "-e", "meaning": "名词词尾"}
+    ],
+    "root_note": "agri（田地）+ cultur（耕作）→ 在田地里耕作 → 农业。",
+    "phrase": "Agriculture employs many people in this region.",
+    "phrase_ipa": "/ˈæɡrɪˌkʌltʃɚ ɪmˈplɔɪz ˈmɛni ˈpipəl ɪn ðɪs ˈridʒən/",
+    "phrase_cn": "农业在这个地区雇佣了许多人。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "agri"
+  },
+  {
+    "word": "agrarian",
+    "ipa": "/əˈgrɛriən/",
+    "pos": "adj.",
+    "meaning": "土地的；农业的",
+    "root": "agri = 田地",
+    "root_parts": [
+      {"part": "agr-", "meaning": "田地"},
+      {"part": "-arian", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "agr（田地）+ arian（…的）→ 与田地有关的 → 农业的。",
+    "phrase": "The country has an agrarian economy.",
+    "phrase_ipa": "/ðə ˈkʌntri hæz ən əˈgrɛriən ɪˈkɑnəmi/",
+    "phrase_cn": "这个国家是农业经济。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "agri"
+  },
+  {
+    "word": "agribusiness",
+    "ipa": "/ˈæɡrəˌbɪznəs/",
+    "pos": "n.",
+    "meaning": "农业综合企业",
+    "root": "agri = 田地",
+    "root_parts": [
+      {"part": "agri-", "meaning": "田地"},
+      {"part": "-business", "meaning": "商业"}
+    ],
+    "root_note": "agri（田地）+ business（商业）→ 以农田为基础的商业 → 农业企业。",
+    "phrase": "Agribusiness now controls most food production.",
+    "phrase_ipa": "/ˈæɡrəˌbɪznəs naʊ kənˈtroʊlz moʊst fud prəˈdʌkʃən/",
+    "phrase_cn": "农业综合企业如今控制着大部分粮食生产。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "agri"
+  },
+  {
+    "word": "agrochemical",
+    "ipa": "/ˌæɡroʊˈkɛmɪkəl/",
+    "pos": "n.",
+    "meaning": "农用化学品；农药化肥",
+    "root": "agri = 田地",
+    "root_parts": [
+      {"part": "agro-", "meaning": "田地"},
+      {"part": "-chem-", "meaning": "化学"},
+      {"part": "-ical", "meaning": "名词/形容词后缀"}
+    ],
+    "root_note": "agro（田地）+ chem（化学）+ ical → 用在田里的化学品 → 农药化肥。",
+    "phrase": "The farm cut its agrochemical use sharply.",
+    "phrase_ipa": "/ðə fɑrm kʌt ɪts ˌæɡroʊˈkɛmɪkəl jus ˈʃɑrpli/",
+    "phrase_cn": "这家农场大幅削减了农用化学品的使用。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "agri"
+  },
+  {
+    "word": "agronomy",
+    "ipa": "/əˈgrɑnəmi/",
+    "pos": "n.",
+    "meaning": "农学；农艺学",
+    "root": "agri = 田地",
+    "root_parts": [
+      {"part": "agro-", "meaning": "田地"},
+      {"part": "-nomy", "meaning": "名词后缀，表法则/学科"}
+    ],
+    "root_note": "agro（田地）+ nomy（法则、学科）→ 研究田地耕作的学问 → 农学。",
+    "phrase": "He studied agronomy before joining the farm.",
+    "phrase_ipa": "/hi ˈstʌdid əˈgrɑnəmi bɪˈfɔr ˈdʒɔɪnɪŋ ðə fɑrm/",
+    "phrase_cn": "他在加入农场前学过农学。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "agri"
+  },
+  {
+    "word": "numerical",
+    "ipa": "/nuˈmɛrɪkəl/",
+    "pos": "adj.",
+    "meaning": "数字的；数值的",
+    "root": "numer = 数",
+    "root_parts": [
+      {"part": "-numer-", "meaning": "数"},
+      {"part": "-ical", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "numer（数）+ ical（…的）→ 与数字有关的 → 数值的。",
+    "phrase": "Please rank the results in numerical order.",
+    "phrase_ipa": "/pliz ræŋk ðə rɪˈzʌlts ɪn nuˈmɛrɪkəl ˈɔrdɚ/",
+    "phrase_cn": "请按数字顺序排列结果。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "numer"
+  },
+  {
+    "word": "numerous",
+    "ipa": "/ˈnumərəs/",
+    "pos": "adj.",
+    "meaning": "众多的；许多的",
+    "root": "numer = 数",
+    "root_parts": [
+      {"part": "-numer-", "meaning": "数"},
+      {"part": "-ous", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "numer（数）+ ous（…的）→ 数目很多的 → 众多的。",
+    "phrase": "Numerous studies support this simple conclusion.",
+    "phrase_ipa": "/ˈnumərəs ˈstʌdiz səˈpɔrt ðɪs ˈsɪmpəl kənˈkluʒən/",
+    "phrase_cn": "众多研究支持这个简单的结论。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "numer"
+  },
+  {
+    "word": "enumerate",
+    "ipa": "/ɪˈnuməreɪt/",
+    "pos": "v.",
+    "meaning": "列举；数清",
+    "root": "numer = 数",
+    "root_parts": [
+      {"part": "e-", "meaning": "向外"},
+      {"part": "-numer-", "meaning": "数"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "e（向外）+ numer（数）+ ate（动词）→ 一个个数出来 → 列举。",
+    "phrase": "She enumerated the reasons for the delay.",
+    "phrase_ipa": "/ʃi ɪˈnuməreɪtɪd ðə ˈrizənz fɚ ðə dɪˈleɪ/",
+    "phrase_cn": "她列举了延误的原因。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "numer"
+  },
+  {
+    "word": "innumerable",
+    "ipa": "/ɪˈnumərəbəl/",
+    "pos": "adj.",
+    "meaning": "数不清的；无数的",
+    "root": "numer = 数",
+    "root_parts": [
+      {"part": "in-", "meaning": "不"},
+      {"part": "-numer-", "meaning": "数"},
+      {"part": "-able", "meaning": "能…的"}
+    ],
+    "root_note": "in（不）+ numer（数）+ able（能…的）→ 数不过来的 → 无数的。",
+    "phrase": "Innumerable stars filled the winter sky.",
+    "phrase_ipa": "/ɪˈnumərəbəl stɑrz fɪld ðə ˈwɪntɚ skaɪ/",
+    "phrase_cn": "无数的星星布满冬日的天空。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "numer"
+  },
+  {
+    "word": "numerology",
+    "ipa": "/ˌnuməˈrɑlədʒi/",
+    "pos": "n.",
+    "meaning": "数字命理学",
+    "root": "numer = 数",
+    "root_parts": [
+      {"part": "-numer-", "meaning": "数"},
+      {"part": "-ology", "meaning": "名词后缀，表学科"}
+    ],
+    "root_note": "numer（数）+ ology（学问）→ 用数字推算命运的学问 → 数字命理学。",
+    "phrase": "She reads numerology for fun, not seriously.",
+    "phrase_ipa": "/ʃi ridz ˌnuməˈrɑlədʒi fɚ fʌn nɑt ˈsɪriəsli/",
+    "phrase_cn": "她研究数字命理学只是好玩，并不当真。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "numer"
+  },
+  {
+    "word": "flower",
+    "ipa": "/ˈflaʊɚ/",
+    "pos": "n./v.",
+    "meaning": "花；开花",
+    "root": "flor = 花",
+    "root_parts": [
+      {"part": "-flour-", "meaning": "花（flor 的变体）"},
+      {"part": "-er", "meaning": "名词后缀"}
+    ],
+    "root_note": "flour（花，flor 变体）+ er（名词）→ 开出的花 → 花。",
+    "phrase": "A single flower grew beside the door.",
+    "phrase_ipa": "/ə ˈsɪŋgəl ˈflaʊɚ gru bɪˈsaɪd ðə dɔr/",
+    "phrase_cn": "门旁长出了一朵花。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "flor"
+  },
+  {
+    "word": "floral",
+    "ipa": "/ˈflɔrəl/",
+    "pos": "adj.",
+    "meaning": "花的；花卉的",
+    "root": "flor = 花",
+    "root_parts": [
+      {"part": "-flor-", "meaning": "花"},
+      {"part": "-al", "meaning": "形容词后缀，…的"}
+    ],
+    "root_note": "flor（花）+ al（…的）→ 与花有关的 → 花卉的。",
+    "phrase": "She wore a dress with a floral pattern.",
+    "phrase_ipa": "/ʃi wɔr ə drɛs wɪð ə ˈflɔrəl ˈpætɚn/",
+    "phrase_cn": "她穿了一条带花卉图案的连衣裙。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "flor"
+  },
+  {
+    "word": "florist",
+    "ipa": "/ˈflɔrɪst/",
+    "pos": "n.",
+    "meaning": "花商；花店",
+    "root": "flor = 花",
+    "root_parts": [
+      {"part": "-flor-", "meaning": "花"},
+      {"part": "-ist", "meaning": "名词后缀，表人"}
+    ],
+    "root_note": "flor（花）+ ist（人）→ 卖花的人 → 花商。",
+    "phrase": "The florist wrapped the roses in paper.",
+    "phrase_ipa": "/ðə ˈflɔrɪst ræpt ðə ˈroʊzɪz ɪn ˈpeɪpɚ/",
+    "phrase_cn": "花商把玫瑰用纸包了起来。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "flor"
+  },
+  {
+    "word": "flourish",
+    "ipa": "/ˈflɝɪʃ/",
+    "pos": "v.",
+    "meaning": "繁荣；茁壮成长",
+    "root": "flor = 花",
+    "root_parts": [
+      {"part": "-flor-", "meaning": "花"},
+      {"part": "-ish", "meaning": "动词后缀"}
+    ],
+    "root_note": "flor（花）+ ish（动词）→ 像花一样盛开 → 繁荣、兴旺。",
+    "phrase": "Small shops flourish in this busy district.",
+    "phrase_ipa": "/smɔl ʃɑps ˈflɝɪʃ ɪn ðɪs ˈbɪzi ˈdɪstrɪkt/",
+    "phrase_cn": "小店铺在这个繁忙的街区生意兴旺。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "flor"
+  },
+  {
+    "word": "flora",
+    "ipa": "/ˈflɔrə/",
+    "pos": "n.",
+    "meaning": "植物群；花卉",
+    "root": "flor = 花",
+    "root_parts": [
+      {"part": "-flor-", "meaning": "花"},
+      {"part": "-a", "meaning": "名词后缀，表集合"}
+    ],
+    "root_note": "flor（花）+ a（集合名词）→ 某一地区的全部花草 → 植物群。",
+    "phrase": "The island's flora includes many rare plants.",
+    "phrase_ipa": "/ði ˈaɪləndz ˈflɔrə ɪnˈkludz ˈmɛni rɛr plænts/",
+    "phrase_cn": "这座岛的植物群包含许多稀有植物。",
+    "level": "雅思",
+    "exam": "雅思",
+    "root_family": "flor"
+  }
+]
