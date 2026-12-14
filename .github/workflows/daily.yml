@@ -1,0 +1,99 @@
+name: Daily English Words
+
+on:
+  schedule:
+    # 00:00 UTC = 08:00 Asia/Shanghai
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+    inputs:
+      start_date:
+        description: "可选：重新生成一年的起始日 YYYY-MM-DD；留空则只构建当天"
+        required: false
+        default: ""
+      days:
+        description: "生成天数（start_date 非空时生效）"
+        required: false
+        default: "365"
+      send_push:
+        description: "本次手动运行是否立即推送微信（true/false）"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-words-pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build full year (manual)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.start_date != '' }}
+        env:
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+          EXAM_MODE: ${{ vars.EXAM_MODE || 'mix' }}
+          REVIEW_INTERVALS: ${{ vars.REVIEW_INTERVALS || '1,2,4,7,15' }}
+          START_DATE: ${{ vars.START_DATE || '' }}
+        run: |
+          python scripts/build_year.py \
+            --start "${{ inputs.start_date }}" \
+            --days "${{ inputs.days || '365' }}" \
+            --site-url "$SITE_URL"
+
+      - name: Build today's page
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.start_date == '' }}
+        env:
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+          EXAM_MODE: ${{ vars.EXAM_MODE || 'mix' }}
+          REVIEW_INTERVALS: ${{ vars.REVIEW_INTERVALS || '1,2,4,7,15' }}
+          START_DATE: ${{ vars.START_DATE || '' }}
+        run: python scripts/build.py
+
+      - name: Commit page and archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public data/today.json data/archive data/settings.json
+          if git diff --cached --quiet; then
+            echo "No page changes to commit."
+          else
+            git commit -m "chore: daily words $(TZ=Asia/Shanghai date +%F)"
+            git push
+          fi
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Deploy Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Push to WeChat
+        if: ${{ github.event_name == 'schedule' || inputs.send_push == 'true' }}
+        env:
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+          PUSH_CHANNEL: ${{ vars.PUSH_CHANNEL || 'serverchan' }}
+          SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
+        run: python scripts/push.py
