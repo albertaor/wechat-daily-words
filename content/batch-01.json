@@ -1,0 +1,489 @@
+[
+  {
+    "word": "inspect",
+    "ipa": "/ɪnˈspekt/",
+    "pos": "v.",
+    "meaning": "检查；视察",
+    "root": "spect = 看",
+    "root_parts": [
+      {"part": "in-", "meaning": "向内"},
+      {"part": "-spect-", "meaning": "看"}
+    ],
+    "root_note": "in（向内）+ spect（看）→ 往里面仔细看 → 检查、视察。",
+    "phrase": "The police came to inspect the damaged building.",
+    "phrase_ipa": "/ðə pəˈlis keɪm tə ɪnˈspekt ðə ˈdæmɪdʒd ˈbɪldɪŋ/",
+    "phrase_cn": "警察来检查受损的建筑物。",
+    "level": "CET6"
+  },
+  {
+    "word": "respect",
+    "ipa": "/rɪˈspekt/",
+    "pos": "n./v.",
+    "meaning": "尊重；尊敬",
+    "root": "spect = 看",
+    "root_parts": [
+      {"part": "re-", "meaning": "回"},
+      {"part": "-spect-", "meaning": "看"}
+    ],
+    "root_note": "re（回）+ spect（看）→ 回头再看 → 看重、尊重。",
+    "phrase": "We should respect other people's opinions.",
+    "phrase_ipa": "/wi ʃʊd rɪˈspekt ˈʌðər ˈpipəlz əˈpɪnjənz/",
+    "phrase_cn": "我们应该尊重别人的意见。",
+    "level": "CET4"
+  },
+  {
+    "word": "spectator",
+    "ipa": "/ˈspekteɪtər/",
+    "pos": "n.",
+    "meaning": "观众；旁观者",
+    "root": "spect = 看",
+    "root_parts": [
+      {"part": "-spect-", "meaning": "看"},
+      {"part": "-ator", "meaning": "做…的人"}
+    ],
+    "root_note": "spect（看）+ ator（人）→ 在旁观看的人 → 观众。",
+    "phrase": "A spectator shouted loudly from the back row.",
+    "phrase_ipa": "/ə ˈspekteɪtər ˈʃaʊtɪd ˈlaʊdli frəm ðə bæk roʊ/",
+    "phrase_cn": "一位观众在后排大声喊叫。",
+    "level": "CET6"
+  },
+  {
+    "word": "visible",
+    "ipa": "/ˈvɪzəbəl/",
+    "pos": "adj.",
+    "meaning": "看得见的；明显的",
+    "root": "vis = 看",
+    "root_parts": [
+      {"part": "-vis-", "meaning": "看"},
+      {"part": "-ible", "meaning": "可…的"}
+    ],
+    "root_note": "vis（看）+ ible（可…的）→ 可以被看到的 → 看得见的。",
+    "phrase": "The mountain is clearly visible from my window.",
+    "phrase_ipa": "/ðə ˈmaʊntən ɪz ˈklɪrli ˈvɪzəbəl frəm maɪ ˈwɪndoʊ/",
+    "phrase_cn": "从我的窗户能清楚地看见那座山。",
+    "level": "CET4"
+  },
+  {
+    "word": "video",
+    "ipa": "/ˈvɪdioʊ/",
+    "pos": "n.",
+    "meaning": "视频；录像",
+    "root": "vid = 看",
+    "root_parts": [
+      {"part": "-vid-", "meaning": "看"},
+      {"part": "-eo", "meaning": "名词后缀"}
+    ],
+    "root_note": "vid（看）+ eo → 可以看的东西 → 视频、录像。",
+    "phrase": "She posted a short video of her cat.",
+    "phrase_ipa": "/ʃi ˈpoʊstɪd ə ʃɔrt ˈvɪdioʊ əv hər kæt/",
+    "phrase_cn": "她发布了一段她猫咪的短视频。",
+    "level": "CET4"
+  },
+  {
+    "word": "evidence",
+    "ipa": "/ˈɛvɪdəns/",
+    "pos": "n.",
+    "meaning": "证据；迹象",
+    "root": "vid = 看",
+    "root_parts": [
+      {"part": "e-", "meaning": "向外"},
+      {"part": "-vid-", "meaning": "看"},
+      {"part": "-ence", "meaning": "名词后缀"}
+    ],
+    "root_note": "e（向外）+ vid（看）+ ence → 摆出来让人看的东西 → 证据。",
+    "phrase": "There is no evidence to support that claim.",
+    "phrase_ipa": "/ðər ɪz noʊ ˈɛvɪdəns tə səˈpɔrt ðæt kleɪm/",
+    "phrase_cn": "没有证据支持那个说法。",
+    "level": "CET4"
+  },
+  {
+    "word": "audience",
+    "ipa": "/ˈɔdiəns/",
+    "pos": "n.",
+    "meaning": "观众；听众",
+    "root": "aud = 听",
+    "root_parts": [
+      {"part": "-aud-", "meaning": "听"},
+      {"part": "-ience", "meaning": "名词后缀"}
+    ],
+    "root_note": "aud（听）+ ience（人）→ 听的人 → 听众、观众。",
+    "phrase": "The audience clapped for a long time.",
+    "phrase_ipa": "/ði ˈɔdiəns klæpt fər ə lɔŋ taɪm/",
+    "phrase_cn": "观众鼓掌了很久。",
+    "level": "CET4"
+  },
+  {
+    "word": "audio",
+    "ipa": "/ˈɔdioʊ/",
+    "pos": "n./adj.",
+    "meaning": "音频；声音的",
+    "root": "aud = 听",
+    "root_parts": [
+      {"part": "-aud-", "meaning": "听"},
+      {"part": "-io", "meaning": "名词后缀"}
+    ],
+    "root_note": "aud（听）+ io → 供人听的东西 → 音频、声音的。",
+    "phrase": "The audio quality of this recording is poor.",
+    "phrase_ipa": "/ði ˈɔdioʊ ˈkwɑləti əv ðɪs rɪˈkɔrdɪŋ ɪz pʊr/",
+    "phrase_cn": "这段录音的音质很差。",
+    "level": "CET4"
+  },
+  {
+    "word": "audit",
+    "ipa": "/ˈɔdɪt/",
+    "pos": "v./n.",
+    "meaning": "审计；查账",
+    "root": "aud = 听",
+    "root_parts": [
+      {"part": "-aud-", "meaning": "听"},
+      {"part": "-it", "meaning": "动词后缀"}
+    ],
+    "root_note": "aud（听）+ it → 听人报账并核对 → 审计、查账。",
+    "phrase": "An outside firm will audit our accounts.",
+    "phrase_ipa": "/ən ˈaʊtsaɪd fɜrm wɪl ˈɔdɪt ˈaʊər əˈkaʊnts/",
+    "phrase_cn": "一家外部公司将审计我们的账目。",
+    "level": "考研"
+  },
+  {
+    "word": "dictate",
+    "ipa": "/ˈdɪkteɪt/",
+    "pos": "v.",
+    "meaning": "口述；命令",
+    "root": "dict = 说",
+    "root_parts": [
+      {"part": "-dict-", "meaning": "说"},
+      {"part": "-ate", "meaning": "动词后缀"}
+    ],
+    "root_note": "dict（说）+ ate（动词）→ 说给人记下来 → 口述、命令。",
+    "phrase": "He dictated a letter to his assistant.",
+    "phrase_ipa": "/hi ˈdɪkteɪtɪd ə ˈlɛtər tə hɪz əˈsɪstənt/",
+    "phrase_cn": "他向助手口述了一封信。",
+    "level": "考研"
+  },
+  {
+    "word": "dictionary",
+    "ipa": "/ˈdɪkʃəneri/",
+    "pos": "n.",
+    "meaning": "词典；字典",
+    "root": "dict = 说",
+    "root_parts": [
+      {"part": "-dict-", "meaning": "说"},
+      {"part": "-ion", "meaning": "名词后缀"},
+      {"part": "-ary", "meaning": "…的东西"}
+    ],
+    "root_note": "dict（说）+ ion + ary（物）→ 收录各种说法的书 → 词典。",
+    "phrase": "Look up the word in your dictionary.",
+    "phrase_ipa": "/lʊk ʌp ðə wɜrd ɪn jər ˈdɪkʃəneri/",
+    "phrase_cn": "在你的词典里查一下这个词。",
+    "level": "CET4"
+  },
+  {
+    "word": "verdict",
+    "ipa": "/ˈvɜrdɪkt/",
+    "pos": "n.",
+    "meaning": "裁决；判决",
+    "root": "ver = 真；dict = 说",
+    "root_parts": [
+      {"part": "ver-", "meaning": "真实"},
+      {"part": "-dict-", "meaning": "说"}
+    ],
+    "root_note": "ver（真）+ dict（说）→ 说出真实结论 → 裁决、判决。",
+    "phrase": "The jury reached a verdict after two days.",
+    "phrase_ipa": "/ðə ˈdʒʊri ritʃt ə ˈvɜrdɪkt ˈæftər tu deɪz/",
+    "phrase_cn": "陪审团两天后作出了裁决。",
+    "level": "考研"
+  },
+  {
+    "word": "eloquent",
+    "ipa": "/ˈɛləkwənt/",
+    "pos": "adj.",
+    "meaning": "雄辩的；有说服力的",
+    "root": "loqu = 说",
+    "root_parts": [
+      {"part": "e-", "meaning": "向外"},
+      {"part": "-loqu-", "meaning": "说"},
+      {"part": "-ent", "meaning": "形容词后缀"}
+    ],
+    "root_note": "e（向外）+ loqu（说）+ ent → 话说得流畅有力 → 雄辩的。",
+    "phrase": "She gave an eloquent speech about peace.",
+    "phrase_ipa": "/ʃi geɪv ən ˈɛləkwənt spitʃ əˈbaʊt pis/",
+    "phrase_cn": "她做了一场关于和平的雄辩演讲。",
+    "level": "考研"
+  },
+  {
+    "word": "colloquial",
+    "ipa": "/kəˈloʊkwiəl/",
+    "pos": "adj.",
+    "meaning": "口语的；俗语的",
+    "root": "loqu = 说",
+    "root_parts": [
+      {"part": "col-", "meaning": "一起"},
+      {"part": "-loqu-", "meaning": "说"},
+      {"part": "-ial", "meaning": "形容词后缀"}
+    ],
+    "root_note": "col（一起）+ loqu（说）+ ial → 日常一起说话用的 → 口语的。",
+    "phrase": "This word is too colloquial for a formal essay.",
+    "phrase_ipa": "/ðɪs wɜrd ɪz tu kəˈloʊkwiəl fər ə ˈfɔrməl ˈɛseɪ/",
+    "phrase_cn": "这个词太口语化，不适合正式论文。",
+    "level": "雅思"
+  },
+  {
+    "word": "soliloquy",
+    "ipa": "/səˈlɪləkwi/",
+    "pos": "n.",
+    "meaning": "独白",
+    "root": "loqu = 说",
+    "root_parts": [
+      {"part": "sol-", "meaning": "独自"},
+      {"part": "-loqu-", "meaning": "说"},
+      {"part": "-y", "meaning": "名词后缀"}
+    ],
+    "root_note": "sol（独自）+ loqu（说）+ y → 一个人自说自话 → 独白。",
+    "phrase": "The actor delivered a famous soliloquy on stage.",
+    "phrase_ipa": "/ði ˈæktər dɪˈlɪvərd ə ˈfeɪməs səˈlɪləkwi ɑn steɪdʒ/",
+    "phrase_cn": "那位演员在舞台上表演了一段著名的独白。",
+    "level": "雅思"
+  },
+  {
+    "word": "describe",
+    "ipa": "/dɪˈskraɪb/",
+    "pos": "v.",
+    "meaning": "描述；描写",
+    "root": "scrib = 写",
+    "root_parts": [
+      {"part": "de-", "meaning": "向下"},
+      {"part": "-scrib-", "meaning": "写"}
+    ],
+    "root_note": "de（向下）+ scrib（写）→ 一笔笔写下来 → 描述、描写。",
+    "phrase": "Can you describe the man you saw?",
+    "phrase_ipa": "/kæn ju dɪˈskraɪb ðə mæn ju sɔ/",
+    "phrase_cn": "你能描述一下你看到的那个人吗？",
+    "level": "CET4"
+  },
+  {
+    "word": "prescribe",
+    "ipa": "/prɪˈskraɪb/",
+    "pos": "v.",
+    "meaning": "开处方；规定",
+    "root": "scrib = 写",
+    "root_parts": [
+      {"part": "pre-", "meaning": "预先"},
+      {"part": "-scrib-", "meaning": "写"}
+    ],
+    "root_note": "pre（预先）+ scrib（写）→ 事先写好 → 开处方、规定。",
+    "phrase": "The doctor prescribed some pills for my cough.",
+    "phrase_ipa": "/ðə ˈdɑktər prɪˈskraɪbd səm pɪlz fər maɪ kɔf/",
+    "phrase_cn": "医生给我开了一些治咳嗽的药片。",
+    "level": "CET6"
+  },
+  {
+    "word": "transcript",
+    "ipa": "/ˈtrænskrɪpt/",
+    "pos": "n.",
+    "meaning": "成绩单；文字稿",
+    "root": "script = 写",
+    "root_parts": [
+      {"part": "trans-", "meaning": "转移"},
+      {"part": "-script-", "meaning": "写"}
+    ],
+    "root_note": "trans（转移）+ script（写）→ 抄写过来的东西 → 文字稿、成绩单。",
+    "phrase": "Please send me a transcript of the lecture.",
+    "phrase_ipa": "/pliz sɛnd mi ə ˈtrænskrɪpt əv ðə ˈlɛktʃər/",
+    "phrase_cn": "请把讲座的文字稿发给我。",
+    "level": "雅思"
+  },
+  {
+    "word": "paragraph",
+    "ipa": "/ˈpærəgræf/",
+    "pos": "n.",
+    "meaning": "段落",
+    "root": "graph = 写",
+    "root_parts": [
+      {"part": "para-", "meaning": "旁边"},
+      {"part": "-graph", "meaning": "写"}
+    ],
+    "root_note": "para（旁边）+ graph（写）→ 在旁标记分隔 → 段落。",
+    "phrase": "Read the first paragraph of the article.",
+    "phrase_ipa": "/rid ðə fɜrst ˈpærəgræf əv ði ˈɑrtɪkəl/",
+    "phrase_cn": "读一下这篇文章的第一段。",
+    "level": "CET4"
+  },
+  {
+    "word": "photograph",
+    "ipa": "/ˈfoʊtəgræf/",
+    "pos": "n.",
+    "meaning": "照片",
+    "root": "photo = 光；graph = 记录",
+    "root_parts": [
+      {"part": "photo-", "meaning": "光"},
+      {"part": "-graph", "meaning": "写/记录"}
+    ],
+    "root_note": "photo（光）+ graph（记录）→ 用光记录下的图像 → 照片。",
+    "phrase": "He showed me a photograph of his family.",
+    "phrase_ipa": "/hi ʃoʊd mi ə ˈfoʊtəgræf əv hɪz ˈfæməli/",
+    "phrase_cn": "他给我看了一张他家人的照片。",
+    "level": "CET4"
+  },
+  {
+    "word": "graphic",
+    "ipa": "/ˈgræfɪk/",
+    "pos": "adj.",
+    "meaning": "图表的；生动的",
+    "root": "graph = 写",
+    "root_parts": [
+      {"part": "-graph-", "meaning": "写/画"},
+      {"part": "-ic", "meaning": "形容词后缀"}
+    ],
+    "root_note": "graph（画）+ ic → 用图画出来的 → 图表的、生动的。",
+    "phrase": "The report includes a graphic showing sales growth.",
+    "phrase_ipa": "/ðə rɪˈpɔrt ɪnˈkludz ə ˈgræfɪk ˈʃoʊɪŋ seɪlz groʊθ/",
+    "phrase_cn": "报告里有一张显示销售增长的图表。",
+    "level": "考研"
+  },
+  {
+    "word": "telephone",
+    "ipa": "/ˈtɛləfoʊn/",
+    "pos": "n.",
+    "meaning": "电话",
+    "root": "phon = 声音",
+    "root_parts": [
+      {"part": "tele-", "meaning": "远"},
+      {"part": "-phone", "meaning": "声音"}
+    ],
+    "root_note": "tele（远）+ phone（声音）→ 让远处的声音传来 → 电话。",
+    "phrase": "I talked to my mother on the telephone.",
+    "phrase_ipa": "/aɪ tɔkt tə maɪ ˈmʌðər ɑn ðə ˈtɛləfoʊn/",
+    "phrase_cn": "我和妈妈通了电话。",
+    "level": "CET4"
+  },
+  {
+    "word": "microphone",
+    "ipa": "/ˈmaɪkrəfoʊn/",
+    "pos": "n.",
+    "meaning": "麦克风；话筒",
+    "root": "phon = 声音",
+    "root_parts": [
+      {"part": "micro-", "meaning": "小"},
+      {"part": "-phone", "meaning": "声音"}
+    ],
+    "root_note": "micro（小）+ phone（声音）→ 放大细小声音的设备 → 话筒。",
+    "phrase": "Please speak into the microphone when you ask.",
+    "phrase_ipa": "/pliz spik ˈɪntu ðə ˈmaɪkrəfoʊn wɛn ju æsk/",
+    "phrase_cn": "提问时请对着麦克风说话。",
+    "level": "CET4"
+  },
+  {
+    "word": "symphony",
+    "ipa": "/ˈsɪmfəni/",
+    "pos": "n.",
+    "meaning": "交响乐；交响曲",
+    "root": "phon = 声音",
+    "root_parts": [
+      {"part": "sym-", "meaning": "一起"},
+      {"part": "-phon-", "meaning": "声音"},
+      {"part": "-y", "meaning": "名词后缀"}
+    ],
+    "root_note": "sym（一起）+ phon（声音）+ y → 许多声音合在一起 → 交响乐。",
+    "phrase": "The orchestra played a symphony by Beethoven.",
+    "phrase_ipa": "/ði ˈɔrkɪstrə pleɪd ə ˈsɪmfəni baɪ ˈbeɪtoʊvən/",
+    "phrase_cn": "管弦乐队演奏了一首贝多芬的交响曲。",
+    "level": "考研"
+  },
+  {
+    "word": "logic",
+    "ipa": "/ˈlɑdʒɪk/",
+    "pos": "n.",
+    "meaning": "逻辑；道理",
+    "root": "log = 言语/理性",
+    "root_parts": [
+      {"part": "-log-", "meaning": "言语/理性"},
+      {"part": "-ic", "meaning": "名词后缀"}
+    ],
+    "root_note": "log（理性）+ ic → 说话讲理的规则 → 逻辑、道理。",
+    "phrase": "There is no logic in his argument.",
+    "phrase_ipa": "/ðɛr ɪz noʊ ˈlɑdʒɪk ɪn hɪz ˈɑrgjəmənt/",
+    "phrase_cn": "他的论点毫无逻辑。",
+    "level": "CET4"
+  },
+  {
+    "word": "logistics",
+    "ipa": "/ləˈdʒɪstɪks/",
+    "pos": "n.",
+    "meaning": "物流；后勤",
+    "root": "log = 计算",
+    "root_parts": [
+      {"part": "-log-", "meaning": "计算/理性"},
+      {"part": "-istics", "meaning": "学问；事务"}
+    ],
+    "root_note": "log（计算）+ istics（学问）→ 计算安排的学问 → 后勤、物流。",
+    "phrase": "The company handles the logistics of the tour.",
+    "phrase_ipa": "/ðə ˈkʌmpəni ˈhændəlz ðə ləˈdʒɪstɪks əv ðə tʊr/",
+    "phrase_cn": "这家公司负责这次巡演的后勤。",
+    "level": "雅思"
+  },
+  {
+    "word": "analogy",
+    "ipa": "/əˈnælədʒi/",
+    "pos": "n.",
+    "meaning": "类比；相似",
+    "root": "log = 比例",
+    "root_parts": [
+      {"part": "ana-", "meaning": "按照"},
+      {"part": "-log-", "meaning": "比例/理性"},
+      {"part": "-y", "meaning": "名词后缀"}
+    ],
+    "root_note": "ana（按照）+ log（比例）+ y → 按比例对应 → 类比。",
+    "phrase": "He explained the idea by analogy with water.",
+    "phrase_ipa": "/hi ɪkˈspleɪnd ði aɪˈdɪə baɪ əˈnælədʒi wɪð ˈwɔtər/",
+    "phrase_cn": "他用水作类比来解释这个想法。",
+    "level": "考研"
+  },
+  {
+    "word": "literature",
+    "ipa": "/ˈlɪtərətʃər/",
+    "pos": "n.",
+    "meaning": "文学；文献",
+    "root": "liter = 文字",
+    "root_parts": [
+      {"part": "-liter-", "meaning": "文字"},
+      {"part": "-ature", "meaning": "名词后缀"}
+    ],
+    "root_note": "liter（文字）+ ature（事物）→ 用文字写成的东西 → 文学。",
+    "phrase": "She studies English literature at university.",
+    "phrase_ipa": "/ʃi ˈstʌdiz ˈɪŋglɪʃ ˈlɪtərətʃər æt ˌjunəˈvɜrsəti/",
+    "phrase_cn": "她在大学学习英国文学。",
+    "level": "CET4"
+  },
+  {
+    "word": "literal",
+    "ipa": "/ˈlɪtərəl/",
+    "pos": "adj.",
+    "meaning": "字面的；逐字的",
+    "root": "liter = 文字",
+    "root_parts": [
+      {"part": "-liter-", "meaning": "文字"},
+      {"part": "-al", "meaning": "形容词后缀"}
+    ],
+    "root_note": "liter（文字）+ al → 只按文字本身来的 → 字面的。",
+    "phrase": "I took his words in a literal sense.",
+    "phrase_ipa": "/aɪ tʊk hɪz wɜrdz ɪn ə ˈlɪtərəl sɛns/",
+    "phrase_cn": "我按字面意思理解他的话。",
+    "level": "考研"
+  },
+  {
+    "word": "literacy",
+    "ipa": "/ˈlɪtərəsi/",
+    "pos": "n.",
+    "meaning": "读写能力",
+    "root": "liter = 文字",
+    "root_parts": [
+      {"part": "-liter-", "meaning": "文字"},
+      {"part": "-acy", "meaning": "名词后缀"}
+    ],
+    "root_note": "liter（文字）+ acy（状态）→ 掌握文字的状态 → 读写能力。",
+    "phrase": "The program aims to improve adult literacy.",
+    "phrase_ipa": "/ðə ˈproʊgræm eɪmz tə ɪmˈpruv ˈædʌlt ˈlɪtərəsi/",
+    "phrase_cn": "该项目旨在提高成年人的读写能力。",
+    "level": "雅思"
+  }
+]
