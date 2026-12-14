@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#f4efe6">
 <meta name="color-scheme" content="light">
 <title>晨间三十词 · 2月8日</title>
@@ -746,7 +747,7 @@
 </head>
 <body data-date="2027-02-08" data-count="30">
 <noscript><div class="noscript">开启 JavaScript 后，点击单词或例句旁的小喇叭即可播放发音。</div></noscript>
-<audio id="player" preload="none"></audio>
+<audio id="player" preload="none" referrerpolicy="no-referrer"></audio>
 <div class="page">
   <header class="masthead">
     <a class="brand" href="../"><span>MORNING WORDS</span><span class="brand-dot" aria-hidden="true"></span></a>
@@ -1931,6 +1932,7 @@
   var date = body.getAttribute("data-date");
   var total = parseInt(body.getAttribute("data-count"), 10) || 10;
   var audio = document.getElementById("player");
+  if ("referrerPolicy" in audio) audio.referrerPolicy = "no-referrer";
   var playAllBtn = document.getElementById("play-all");
   var playAllLabel = document.getElementById("play-all-label");
   var progressText = document.getElementById("progress-text");
@@ -2072,10 +2074,38 @@
       var sources = urls(text, kind);
       var sourceIndex = 0;
 
+      function speakByWords() {
+        var words = String(text).match(/[A-Za-z']+/g) || [];
+        var wordIndex = 0;
+
+        function nextWord() {
+          if (state.settled) return;
+          if (wordIndex >= words.length) {
+            speakFallback(text, finish);
+            return;
+          }
+          var word = words[wordIndex++];
+          audio.onended = nextWord;
+          audio.onerror = nextWord;
+          audio.src = "https://dict.youdao.com/dictvoice?audio=" + encodeURIComponent(word) + "&type=2";
+          try { audio.load(); } catch (e) {}
+          var promise = audio.play();
+          if (promise && typeof promise.catch === "function") {
+            promise.catch(nextWord);
+          }
+        }
+
+        nextWord();
+      }
+
       function tryNext() {
         if (state.settled) return;
         if (sourceIndex >= sources.length) {
-          speakFallback(text, finish);
+          if (kind === "phrase") {
+            speakByWords();
+          } else {
+            speakFallback(text, finish);
+          }
           return;
         }
         var source = sources[sourceIndex++];
