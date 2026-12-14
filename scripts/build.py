@@ -505,7 +505,7 @@ def render_archive_index() -> None:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f4efe6">
-<title>往期词单 · 晨间十词</title>
+<title>往期词单 · 晨间三十词</title>
 <style>
   :root{{--paper:#f4efe6;--card:#fffdf8;--ink:#173d33;--muted:#6f7f74;--line:#e7ddcf;--green:#1f5d4a;--amber:#c98a2e;--serif:"Iowan Old Style","Palatino Linotype","Book Antiqua",Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}}
   *{{box-sizing:border-box}} body{{margin:0;background:radial-gradient(1000px 500px at 100% 0,#f9e7cf 0,transparent 55%),var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}}
@@ -555,7 +555,7 @@ def render_page(
     date_week = f"{day.month}月{day.day}日 · {WEEKDAYS[day.weekday()]}"
     date_en = f"{MONTHS_EN[day.month - 1]} {day.day:02d} · {WEEKDAYS[day.weekday()]}"
     root_count = len({_root_key(w) for w in words})
-    title = f"晨间十词 · {day.month}月{day.day}日"
+    title = f"晨间三十词 · {day.month}月{day.day}日"
     desc = f"{date_week}，{len(words)} 个新词 + {len(reviews)} 个艾宾浩斯复习词。拆开记，记得住。"
     home = "../" if archive_page else "./"
     archive_href = "../archive/" if archive_page else "archive/"

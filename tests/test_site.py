@@ -107,12 +107,13 @@ class PushTests(unittest.TestCase):
 
     def test_message_shape(self) -> None:
         message = push.make_messages(self.payload, "https://example.com/words/")
-        self.assertEqual(message["title"], f"{self.payload['date_cn']} · 晨间十词")
+        self.assertEqual(message["title"], f"{self.payload['date_cn']} · 晨间三十词")
         self.assertEqual(message["page_url"], f"https://example.com/words/archive/{self.payload['date']}.html")
         self.assertEqual(message["html"].count("<tr>"), 30)
         for i, word in enumerate(self.payload["words"], 1):
             self.assertIn(f"{i}. **{word['word']}**", message["markdown"])
         self.assertIn("开始今日学习", message["html"])
+        self.assertLess(message["markdown"].index("开始今日学习"), message["markdown"].index("1. **"))
         self.assertIn("每天 08:00", message["text"])
         if self.payload.get("reviews"):
             self.assertIn("今日复习", message["markdown"])

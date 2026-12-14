@@ -1,4 +1,4 @@
-# 晨间十词 · WeChat Daily Words
+# 晨间三十词 · WeChat Daily Words
 
 每天 **08:00** 自动生成并推送 30 个新英语单词 + 20 个艾宾浩斯复习词到微信。完整词条包含：
 
@@ -79,6 +79,8 @@ Server酱会把消息推到你的个人微信（通过它的服务号）。免�
    | `REVIEW_INTERVALS` | `1,2,4,7,15`（可选） |
 
    > `SITE_URL` 必须和实际 Pages 地址完全一致，并且以 `/` 结尾。如果仓库名是 `你的用户名.github.io`，地址就是 `https://你的用户名.github.io/`。
+   >
+   > 不要填 `https://github.com/你的用户名/仓库名/`；那是仓库地址。填成仓库地址后，推送里的链接会打开 GitHub 仓库，而不是 H5 页面。
 
    **Secrets**：
 
@@ -88,7 +90,7 @@ Server酱会把消息推到你的个人微信（通过它的服务号）。免�
 
 5. 打开 **Actions → Daily English Words → Run workflow**：
    - 只想构建当天：`start_date` 留空，`send_push` 填 `true` 可立即测试推送。
-   - 想一次生成一年：`start_date` 填 `2026-12-13`，`days` 填 `365`，`send_push` 填 `false`。
+   - 想一次生成一年：`start_date` 填 `2026-12-14`，`days` 填 `365`，`send_push` 填 `false`。
 6. 等 1–2 分钟，检查 Pages 页面；如果 `send_push=true`，微信会收到推送。
 
 ### 2.4 重新生成一年并自动更新日期
@@ -97,7 +99,7 @@ Server酱会把消息推到你的个人微信（通过它的服务号）。免�
 
 ```json
 {
-  "start_date": "2026-12-13",
+  "start_date": "2026-12-14",
   "exam_mode": "mix",
   "review_intervals": "1,2,4,7,15",
   "words_per_day": 30,
@@ -108,7 +110,7 @@ Server酱会把消息推到你的个人微信（通过它的服务号）。免�
 重新生成一年：
 
 1. Actions → Daily English Words → Run workflow
-2. `start_date` 填新的起始日，例如 `2026-12-13`
+2. `start_date` 填新的起始日，例如 `2026-12-14`
 3. `days` 填 `365`
 4. `send_push` 填 `false`（避免手动生成时立刻发一条）
 5. 运行
@@ -146,7 +148,7 @@ python scripts/build.py --site-url http://localhost:8000/
 生成：
 
 - `public/index.html`
-- `public/archive/2026-12-13.html`
+- `public/archive/2026-12-14.html`
 - `data/today.json`
 
 ### 3.2 在电脑/手机浏览器里看
@@ -168,7 +170,7 @@ python scripts/push.py --dry-run
 ### 3.4 生成指定日期
 
 ```powershell
-python scripts/build.py --date 2026-12-13 --site-url http://localhost:8000/
+python scripts/build.py --date 2026-12-14 --site-url http://localhost:8000/
 ```
 
 同一天多次生成，词单是固定的（按日期确定性排期），不会每次刷新都换词。
@@ -368,7 +370,7 @@ python scripts/build_bank.py
 
 ```powershell
 $env:WORDS_PER_DAY="30"
-$env:START_DATE="2026-12-13"
+$env:START_DATE="2026-12-14"
 $env:REVIEW_LIMIT="20"
 python scripts/build.py
 ```

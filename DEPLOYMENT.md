@@ -1,4 +1,4 @@
-# 晨间十词 · 部署方案
+# 晨间三十词 · 部署方案
 
 > 适用版本：当前项目（**仅 Server酱、仅美式发音、8535 个考试词 + 30 新/20 复习**）
 >
@@ -149,6 +149,8 @@ https://alice.github.io/
 | `SERVERCHAN_SENDKEY` | Server酱 SendKey | 是 |
 
 > `SITE_URL` 填错是最常见的 404 原因。先在浏览器打开一次 Pages 地址，确认能访问，再回来填。
+>
+> 特别注意：不要填 GitHub 仓库地址 `https://github.com/用户名/仓库名/`，要填 GitHub Pages 地址 `https://用户名.github.io/仓库名/`。填错后推送链接会跳到仓库，而不是 H5。
 
 `EXAM_MODE` 控制词库范围：
 
@@ -164,7 +166,7 @@ https://alice.github.io/
 1. 打开仓库 **Actions**。
 2. 左侧选择 **Daily English Words**。
 3. 点 **Run workflow**，填写：
-   - `start_date`：首测留空；重新生成一年填 `2026-12-13`
+   - `start_date`：首测留空；重新生成一年填 `2026-12-14`
    - `days`：`365`
    - `send_push`：首测填 `true`，重新生成一年填 `false`
 4. 点 **Run workflow**。
@@ -206,7 +208,7 @@ https://alice.github.io/
 工作流支持手动传入新的起始日：
 
 1. Actions → Daily English Words → Run workflow
-2. `start_date` 填新起始日，例如 `2026-12-13`
+2. `start_date` 填新起始日，例如 `2026-12-14`
 3. `days` 填 `365`
 4. `send_push` 填 `false`
 5. 运行
@@ -214,14 +216,14 @@ https://alice.github.io/
 工作流会调用：
 
 ```powershell
-python scripts/build_year.py --start 2026-12-13 --days 365
+python scripts/build_year.py --start 2026-12-14 --days 365
 ```
 
 并更新 `data/settings.json`：
 
 ```json
 {
-  "start_date": "2026-12-13",
+  "start_date": "2026-12-14",
   "exam_mode": "mix",
   "review_intervals": "1,2,4,7,15",
   "words_per_day": 30,
@@ -271,7 +273,7 @@ data/settings.json
 提交信息类似：
 
 ```text
-chore: daily words 2026-12-13
+chore: daily words 2026-12-14
 ```
 
 如果仓库开了分支保护：
@@ -466,7 +468,7 @@ sudo timedatectl set-timezone Asia/Shanghai
 3. 重新生成页面：
 
    ```powershell
-   python scripts/build.py --date 2026-12-13 --site-url https://你的站点/
+   python scripts/build.py --date 2026-12-14 --site-url https://你的站点/
    ```
 
 4. 跑测试：
@@ -487,7 +489,7 @@ python scripts/build_bank.py
 
 ```powershell
 $env:WORDS_PER_DAY="30"
-$env:START_DATE="2026-12-13"
+$env:START_DATE="2026-12-14"
 $env:REVIEW_LIMIT="20"
 python scripts/build.py
 ```
@@ -502,6 +504,7 @@ python scripts/build.py
 |---|---|---|
 | 页面 404 | Pages Source 是否为 GitHub Actions | Settings → Pages 改为 GitHub Actions，重新部署 |
 | 推送链接 404 | `SITE_URL` 是否完全正确、以 `/` 结尾 | 改成实际 Pages 地址，重跑 workflow |
+| 推送链接打开的是 GitHub 仓库 | `SITE_URL` 填成了 `github.com/用户名/仓库名/` | 改成 `https://用户名.github.io/仓库名/`，重跑 workflow |
 | 微信没收到 | 是否关注“Server酱” | 关注公众号；看 Server酱推送日志 |
 | Server酱返回 `code` 非 0 | SendKey 错误/失效、额度或频率限制 | 重新复制 SendKey；免费会员每天 5 条，日推 1 条够用 |
 | Server酱返回 429 | 24 小时请求过多 | 停止调用，24 小时后恢复；检查是否有重试循环 |
@@ -595,7 +598,7 @@ git revert <commit>
 
 ```powershell
 cd D:\DSH-Project\wechat-daily-words
-python scripts/build.py --date 2026-12-13 --site-url https://你的站点/
+python scripts/build.py --date 2026-12-14 --site-url https://你的站点/
 ```
 
 ### 本地预览

@@ -65,7 +65,7 @@ https://morning-words.pages.dev/
 ```powershell
 cd D:\DSH-Project\wechat-daily-words
 python scripts/build_year.py `
-  --start 2026-12-13 `
+  --start 2026-12-14 `
   --days 365 `
   --site-url https://morning-words.pages.dev/
 ```
@@ -76,11 +76,11 @@ python scripts/build_year.py `
 public/
 ├─ index.html                     首页（起始日）
 ├─ archive/
-│  ├─ 2026-12-13.html
+│  ├─ 2026-12-14.html
 │  ├─ 2026-12-15.html
 │  └─ ...
 └─ data/
-   ├─ 2026-12-13.json              Worker 每天读取这个文件
+   ├─ 2026-12-14.json              Worker 每天读取这个文件
    ├─ 2026-12-15.json
    └─ ...
 ```
@@ -148,7 +148,7 @@ Worker 会：
 浏览器打开：
 
 ```text
-https://morning-words.pages.dev/data/2026-12-13.json
+https://morning-words.pages.dev/data/2026-12-14.json
 ```
 
 应看到 30 个新词、20 个复习词和内容状态。
@@ -205,7 +205,7 @@ npx wrangler secret put SERVERCHAN_SENDKEY
 ### 词库更新后
 
 ```powershell
-python scripts/build_year.py --start 2026-12-13 --days 365 --site-url https://morning-words.pages.dev/
+python scripts/build_year.py --start 2026-12-14 --days 365 --site-url https://morning-words.pages.dev/
 npx wrangler pages deploy .\public --project-name morning-words --commit-dirty=true
 ```
 
@@ -218,7 +218,7 @@ npx wrangler pages deploy .\public --project-name morning-words --commit-dirty=t
 ```powershell
 python scripts/build_year.py `
   --exam kaoyan `
-  --start 2026-12-13 `
+  --start 2026-12-14 `
   --days 365 `
   --site-url https://morning-words.pages.dev/
 ```
@@ -230,7 +230,7 @@ python scripts/build_year.py `
 ```powershell
 python scripts/build_year.py `
   --review-intervals 1,3,7,14 `
-  --start 2026-12-13 `
+  --start 2026-12-14 `
   --days 365 `
   --site-url https://morning-words.pages.dev/
 ```

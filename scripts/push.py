@@ -70,7 +70,7 @@ def make_messages(payload: dict, site_url: str) -> dict:
     reviews = payload.get("reviews", [])
     review_count = int(payload.get("review_count", len(reviews)))
     page_url = f"{site_url}archive/{date}.html"
-    title = f"{date_cn} · 晨间十词"
+    title = f"{date_cn} · 晨间三十词"
 
     rows = []
     md_rows = []
@@ -125,28 +125,36 @@ def make_messages(payload: dict, site_url: str) -> dict:
         review_md = f"\n\n### 今日复习（{review_count}）\n\n{review_words}{review_ellipsis}"
         review_text = f"\n\n今日复习：{review_count} 个到期词\n{review_words}{review_ellipsis}"
 
+    button_style = (
+        "display:block;text-align:center;background:#1f5d4a;color:#fffdf8;"
+        "text-decoration:none;padding:13px 18px;border-radius:999px;font-size:14px;"
+        "font-weight:600;letter-spacing:.5px;"
+    )
     html_body = f"""<div style="max-width:560px;margin:0 auto;padding:4px 2px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;color:#173d33;line-height:1.65;">
   <div style="font-size:10px;letter-spacing:2px;color:#c98a2e;font-weight:700;">MORNING WORDS · DAY {issue:03d}</div>
-  <div style="font-family:Georgia,'Times New Roman',serif;font-size:27px;line-height:1.2;margin:7px 0 2px;color:#173d33;">晨间十词<span style="color:#df6b4f;">。</span></div>
+  <div style="font-family:Georgia,'Times New Roman',serif;font-size:27px;line-height:1.2;margin:7px 0 2px;color:#173d33;">晨间三十词<span style="color:#df6b4f;">。</span></div>
   <div style="font-size:12px;color:#7b8d82;margin-bottom:14px;">{date_cn} · {weekday} · {exam_label} · {len(words)} 个新词{review_head}</div>
+  <a href="{html.escape(page_url)}" style="{button_style}margin-bottom:14px;">▶ 开始今日学习 →</a>
   <div style="font-size:13px;color:#4e6257;margin-bottom:6px;">今天把单词拆开看。点开页面，点小喇叭听单词和例句的美式发音。</div>
   <table style="width:100%;border-collapse:collapse;margin:4px 0 16px;">{''.join(rows)}</table>
 {review_html}
-  <a href="{html.escape(page_url)}" style="display:block;text-align:center;background:#1f5d4a;color:#fffdf8;text-decoration:none;padding:13px 18px;border-radius:999px;font-size:14px;font-weight:600;letter-spacing:.5px;">开始今日学习 →</a>
+  <a href="{html.escape(page_url)}" style="{button_style}">再次打开今日词单 →</a>
   <div style="text-align:center;font-size:11px;color:#93a198;margin-top:12px;">每天 08:00 自动推送 · 词根记忆法</div>
 </div>"""
 
     markdown = (
-        f"### {date_cn} · 晨间十词\n\n"
+        f"### {date_cn} · 晨间三十词\n\n"
         f"> {weekday} · {exam_label} · {len(words)} 个新词{review_head}\n\n"
+        f"[**▶ 开始今日学习 →**]({page_url})\n\n"
         + "\n".join(md_rows)
         + review_md
-        + f"\n\n[开始今日学习 →]({page_url})\n\n"
+        + f"\n\n[再次打开今日词单 →]({page_url})\n\n"
         "每天 08:00 自动推送 · 词根记忆法"
     )
 
     text = (
-        f"{date_cn} · 晨间十词\n{weekday} · {exam_label} · {len(words)} 个新词{review_head}\n\n"
+        f"{date_cn} · 晨间三十词\n{weekday} · {exam_label} · {len(words)} 个新词{review_head}\n\n"
+        f"开始学习：{page_url}\n\n"
         + "\n".join(
             f"{i:02d}. {w.get('word')} {w.get('ipa')} {w.get('pos')} {w.get('meaning')}"
             + (f"\n    词根：{w.get('root')}" if w.get("root") else "")
