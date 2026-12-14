@@ -1,0 +1,1323 @@
+{
+  "date": "2027-10-04",
+  "issue": 294,
+  "date_cn": "10月4日",
+  "weekday": "周一",
+  "site_url": "https://github.com/albertaor/wechat-daily-words/",
+  "exam_mode": "mix",
+  "exam_label": "考研 / 雅思 / 托福",
+  "review_count": 20,
+  "words": [
+    {
+      "word": "precise",
+      "ipa": "/prɪˈsaɪs/",
+      "pos": "adj.",
+      "meaning": "精确的；准确的",
+      "root": "cis = 切",
+      "root_parts": [
+        {
+          "part": "pre-",
+          "meaning": "预先，在前"
+        },
+        {
+          "part": "-cis-",
+          "meaning": "切，割"
+        }
+      ],
+      "root_note": "pre（预先）+ cis（切）→ 提前切得整整齐齐 → 精确的。",
+      "phrase": "Give me the precise time of arrival.",
+      "phrase_ipa": "/ɡɪv mi ðə prɪˈsaɪs taɪm əv ɚˈaɪvəl/",
+      "phrase_cn": "告诉我准确的到达时间。",
+      "level": "CET6",
+      "root_family": "cid/cis",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "novel",
+      "ipa": "/ˈnɑvəl/",
+      "pos": "n./adj.",
+      "meaning": "小说；新颖的",
+      "root": "nov = 新",
+      "root_parts": [
+        {
+          "part": "-nov-",
+          "meaning": "新"
+        },
+        {
+          "part": "-el",
+          "meaning": "名词后缀，物"
+        }
+      ],
+      "root_note": "nov（新）+ el（物）→ 新写出来的故事 → 小说；新的 → 新颖的。",
+      "phrase": "Her first novel became a bestseller.",
+      "phrase_ipa": "/hɚ fɝst ˈnɑvəl bɪˈkeɪm ə ˈbɛstˈsɛlɚ/",
+      "phrase_cn": "她的第一部小说成了畅销书。",
+      "level": "考研",
+      "root_family": "nov",
+      "exam_tags": [
+        "考研",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "consume",
+      "ipa": "/kənˈsum/",
+      "pos": "v.",
+      "meaning": "消耗；消费",
+      "root": "sum/sumpt = 拿取",
+      "root_parts": [
+        {
+          "part": "con-",
+          "meaning": "完全"
+        },
+        {
+          "part": "-sum-",
+          "meaning": "拿取"
+        },
+        {
+          "part": "-e",
+          "meaning": "动词词尾"
+        }
+      ],
+      "root_note": "con（完全）+ sum（拿取）+ e → 全部拿走用光 → 消耗。",
+      "phrase": "These old cars consume too much fuel.",
+      "phrase_ipa": "/ðiz oʊld kɑrz kənˈsum tu mʌtʃ ˈfjuəl/",
+      "phrase_cn": "这些旧车太费油了。",
+      "level": "CET6",
+      "root_family": "sum/sumpt",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "intervene",
+      "ipa": "/ˌɪntɚˈvin/",
+      "pos": "v.",
+      "meaning": "介入；调停",
+      "root": "inter = 之间；ven = 来",
+      "root_parts": [
+        {
+          "part": "inter-",
+          "meaning": "在……之间"
+        },
+        {
+          "part": "-ven-",
+          "meaning": "来（come）"
+        },
+        {
+          "part": "-e",
+          "meaning": "动词词尾"
+        }
+      ],
+      "root_note": "inter（之间）+ ven（来）→ 来到双方中间 → 介入、调停。",
+      "phrase": "The teacher had to intervene in the argument.",
+      "phrase_ipa": "/ðə ˈtitʃɚ hæd tə ˌɪntɚˈvin ɪn ði ˈɑrɡjəmənt/",
+      "phrase_cn": "老师不得不介入那场争论。",
+      "level": "考研",
+      "root_family": "inter",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "雅思"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "unanimous",
+      "ipa": "/juˈnænəməs/",
+      "pos": "adj.",
+      "meaning": "一致同意的",
+      "root": "anim = 精神；un = 一",
+      "root_parts": [
+        {
+          "part": "un-",
+          "meaning": "一"
+        },
+        {
+          "part": "-anim-",
+          "meaning": "心；精神"
+        },
+        {
+          "part": "-ous",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "un（一）+ anim（心、精神）+ ous（…的）→ 众人一条心 → 一致同意的。",
+      "phrase": "The board reached a unanimous decision.",
+      "phrase_ipa": "/ðə bɔrd ritʃt ə juˈnænəməs dɪˈsɪʒən/",
+      "phrase_cn": "董事会作出了一致决定。",
+      "level": "考研",
+      "root_family": "anim",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "托福",
+        "雅思"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "sophistry",
+      "ipa": "/ˈsɑfɪstri/",
+      "pos": "n.",
+      "meaning": "诡辩；诡辩术",
+      "root": "soph = 智慧",
+      "root_parts": [
+        {
+          "part": "soph-",
+          "meaning": "智慧"
+        },
+        {
+          "part": "-ist-",
+          "meaning": "人"
+        },
+        {
+          "part": "-ry",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "soph（智慧）+ ist（人）+ ry → 智者式的巧辩 → 诡辩。",
+      "phrase": "His argument is pure sophistry.",
+      "phrase_ipa": "/hɪz ˈɑrɡjəmənt ɪz pjʊr ˈsɑfɪstri/",
+      "phrase_cn": "他的论点纯属诡辩。",
+      "level": "考研",
+      "root_family": "soph",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "eloquent",
+      "ipa": "/ˈɛləkwənt/",
+      "pos": "adj.",
+      "meaning": "雄辩的；有说服力的",
+      "root": "loqu = 说",
+      "root_parts": [
+        {
+          "part": "e-",
+          "meaning": "向外"
+        },
+        {
+          "part": "-loqu-",
+          "meaning": "说"
+        },
+        {
+          "part": "-ent",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "e（向外）+ loqu（说）+ ent → 话说得流畅有力 → 雄辩的。",
+      "phrase": "She gave an eloquent speech about peace.",
+      "phrase_ipa": "/ʃi ɡeɪv ən ˈɛləkwənt spitʃ əˈbaʊt pis/",
+      "phrase_cn": "她做了一场关于和平的雄辩演讲。",
+      "level": "考研",
+      "root_family": "loqu/locut",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "semicolon",
+      "ipa": "/ˌsɛmiˈkoʊlən/",
+      "pos": "n.",
+      "meaning": "分号",
+      "root": "semi = 半；colon = 冒号",
+      "root_parts": [
+        {
+          "part": "semi-",
+          "meaning": "一半"
+        },
+        {
+          "part": "-colon-",
+          "meaning": "冒号"
+        }
+      ],
+      "root_note": "semi（半）+ colon（冒号）→ 比冒号停得短一半的标点 → 分号。",
+      "phrase": "Use a semicolon to join two clauses.",
+      "phrase_ipa": "/ˈjuz ə ˌsɛmiˈkoʊlən tə ˈdʒɔɪn ˈtu ˈklɔzɪz/",
+      "phrase_cn": "用分号连接两个分句。",
+      "level": "考研",
+      "root_family": "semi",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "supervise",
+      "ipa": "/ˈsupɚˌvaɪz/",
+      "pos": "v.",
+      "meaning": "监督；管理",
+      "root": "super = 在上；vis = 看",
+      "root_parts": [
+        {
+          "part": "super-",
+          "meaning": "在上面"
+        },
+        {
+          "part": "-vis-",
+          "meaning": "看"
+        },
+        {
+          "part": "-e",
+          "meaning": "动词后缀"
+        }
+      ],
+      "root_note": "super（在上）+ vis（看）+ e → 从上面看着 → 监督。",
+      "phrase": "A senior teacher will supervise the new staff.",
+      "phrase_ipa": "/ə ˈsinjɚ ˈtitʃɚ wɪl ˈsupɚˌvaɪz ðə nu stæf/",
+      "phrase_cn": "一位资深教师将指导新员工。",
+      "level": "CET6",
+      "root_family": "super",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "parallel",
+      "ipa": "/ˈpɛrəˌlɛl/",
+      "pos": "adj.",
+      "meaning": "平行的；类似的",
+      "root": "para = 旁边；allel = 彼此",
+      "root_parts": [
+        {
+          "part": "para-",
+          "meaning": "在旁边"
+        },
+        {
+          "part": "-allel-",
+          "meaning": "彼此、相互"
+        }
+      ],
+      "root_note": "para（旁边）+ allel（彼此）→ 彼此并排着走 → 平行的。",
+      "phrase": "The road runs parallel to the river.",
+      "phrase_ipa": "/ðə roʊd rʌnz ˈpɛrəˌlɛl tə ðə ˈrɪvɚ/",
+      "phrase_cn": "这条路与河平行。",
+      "level": "CET6",
+      "root_family": "para",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "benevolent",
+      "ipa": "/bəˈnɛvələnt/",
+      "pos": "adj.",
+      "meaning": "仁慈的；乐善好施的",
+      "root": "bene = 好；vol = 意愿",
+      "root_parts": [
+        {
+          "part": "bene-",
+          "meaning": "好"
+        },
+        {
+          "part": "-vol-",
+          "meaning": "意愿"
+        },
+        {
+          "part": "-ent",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "bene（好）+ vol（意愿）+ ent → 怀着好意愿的 → 仁慈的。",
+      "phrase": "A benevolent old man donated the land.",
+      "phrase_ipa": "/ə bəˈnɛvələnt oʊld mæn ˈdoʊˌneɪtəd ðə lænd/",
+      "phrase_cn": "一位仁慈的老人捐出了这块地。",
+      "level": "CET6",
+      "root_family": "bene",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "bellicose",
+      "ipa": "/ˈbɛləˌkoʊs/",
+      "pos": "adj.",
+      "meaning": "好战的；好争吵的",
+      "root": "bell = 战争",
+      "root_parts": [
+        {
+          "part": "-bell-",
+          "meaning": "战争"
+        },
+        {
+          "part": "-ic-",
+          "meaning": "形容词词干"
+        },
+        {
+          "part": "-ose",
+          "meaning": "形容词后缀，多…的"
+        }
+      ],
+      "root_note": "bell（战争）+ ose（多…的）→ 满是战争气的 → 好战的。",
+      "phrase": "The senator was known for his bellicose speeches.",
+      "phrase_ipa": "/ðə ˈsɛnətɚ wɑz noʊn fɚ hɪz ˈbɛləˌkoʊs ˈspitʃəz/",
+      "phrase_cn": "这位参议员以好战的演讲著称。",
+      "level": "雅思",
+      "root_family": "bell",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "lunar",
+      "ipa": "/ˈlunɚ/",
+      "pos": "adj.",
+      "meaning": "月亮的；阴历的",
+      "root": "lun = 月亮",
+      "root_parts": [
+        {
+          "part": "lun-",
+          "meaning": "月亮"
+        },
+        {
+          "part": "-ar",
+          "meaning": "形容词后缀，…的"
+        }
+      ],
+      "root_note": "lun（月亮）+ ar（…的）→ 月亮的，用于阴历。",
+      "phrase": "They celebrate the lunar new year together.",
+      "phrase_ipa": "/ðeɪ ˈsɛləˌbreɪt ðə ˈlunɚ nu jɪr təˈɡɛðɚ/",
+      "phrase_cn": "他们一起庆祝农历新年。",
+      "level": "CET6",
+      "root_family": "lun",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "macroeconomic",
+      "ipa": "/ˌmækroʊɛkəˈnɑmɪk/",
+      "pos": "adj.",
+      "meaning": "宏观经济的",
+      "root": "macro = 大；econom = 经济",
+      "root_parts": [
+        {
+          "part": "macro-",
+          "meaning": "大"
+        },
+        {
+          "part": "-econom-",
+          "meaning": "经济"
+        },
+        {
+          "part": "-ic",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "macro（大）+ econom（经济）+ ic → 着眼整体的 → 宏观经济的。",
+      "phrase": "The report analyzes the country's macroeconomic trends.",
+      "phrase_ipa": "/ðə riˈpɔrt ˈænəˌlaɪzɪz ðə ˈkʌntriz ˌmækroʊɛkəˈnɑmɪk trɛndz/",
+      "phrase_cn": "这份报告分析了该国的宏观经济趋势。",
+      "level": "考研",
+      "root_family": "macro",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "infidelity",
+      "ipa": "/ˌɪnfɪˈdɛlɪti/",
+      "pos": "n.",
+      "meaning": "不忠；不贞",
+      "root": "fid = 信任",
+      "root_parts": [
+        {
+          "part": "in-",
+          "meaning": "不"
+        },
+        {
+          "part": "-fid-",
+          "meaning": "信任"
+        },
+        {
+          "part": "-elity",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "in（不）+ fid（信任）+ elity → 不守信任 → 不忠。",
+      "phrase": "Her husband suspected infidelity for years.",
+      "phrase_ipa": "/hɚ ˈhʌzbənd səˈspɛktəd ˌɪnfɪˈdɛlɪti fɚ jɪrz/",
+      "phrase_cn": "她丈夫多年来一直怀疑她不忠。",
+      "level": "雅思",
+      "root_family": "fid",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "sociable",
+      "ipa": "/ˈsoʊʃəbəl/",
+      "pos": "adj.",
+      "meaning": "好交际的；合群的",
+      "root": "soci = 同伴",
+      "root_parts": [
+        {
+          "part": "-soci-",
+          "meaning": "同伴"
+        },
+        {
+          "part": "-able",
+          "meaning": "能…的"
+        }
+      ],
+      "root_note": "soci（同伴）+ able（能…的）→ 能和人来往的 → 好交际的。",
+      "phrase": "My neighbor is a sociable old man.",
+      "phrase_ipa": "/maɪ ˈneɪbɚ ɪz ə ˈsoʊʃəbəl oʊld mæn/",
+      "phrase_cn": "我的邻居是个爱交际的老人。",
+      "level": "托福",
+      "root_family": "soci",
+      "exam_tags": [
+        "托福",
+        "考研",
+        "雅思"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "elaborate",
+      "ipa": "/ɪˈlæbrət/",
+      "pos": "v./adj.",
+      "meaning": "详细说明；精心制作的",
+      "root": "labor = 劳动",
+      "root_parts": [
+        {
+          "part": "e-",
+          "meaning": "向外"
+        },
+        {
+          "part": "-labor-",
+          "meaning": "劳动"
+        },
+        {
+          "part": "-ate",
+          "meaning": "动词后缀"
+        }
+      ],
+      "root_note": "e（向外）+ labor（劳动）+ ate（动词）→ 花力气把细节做出来 → 详细说明。",
+      "phrase": "Could you elaborate on your plan?",
+      "phrase_ipa": "/kʊd ju ɪˈlæbrət ɑn jɔr plæn/",
+      "phrase_cn": "你能详细说明一下你的计划吗？",
+      "level": "雅思",
+      "root_family": "labor",
+      "exam_tags": [
+        "雅思",
+        "考研",
+        "CET6",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "manacle",
+      "ipa": "/ˈmænəkəl/",
+      "pos": "n./v.",
+      "meaning": "手铐；束缚",
+      "root": "man = 手；acle = 物",
+      "root_parts": [
+        {
+          "part": "-man-",
+          "meaning": "手，=manu-"
+        },
+        {
+          "part": "-acle",
+          "meaning": "名词后缀，物"
+        }
+      ],
+      "root_note": "man（手）+ acle（东西）→ 套在手上的东西 → 手铐；引申为束缚。",
+      "phrase": "The guard locked a manacle around his wrist.",
+      "phrase_ipa": "/ðə ɡɑrd lɑkt ə ˈmænəkəl əˈraʊnd hɪz rɪst/",
+      "phrase_cn": "看守把一副手铐锁在他的手腕上。",
+      "level": "考研",
+      "root_family": "manu",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "militant",
+      "ipa": "/ˈmɪlətənt/",
+      "pos": "adj./n.",
+      "meaning": "激进的；好斗的；激进分子",
+      "root": "milit = 士兵；ant = …的",
+      "root_parts": [
+        {
+          "part": "-milit-",
+          "meaning": "士兵，打仗"
+        },
+        {
+          "part": "-ant",
+          "meaning": "形容词后缀，…的"
+        }
+      ],
+      "root_note": "milit（士兵）+ ant（…的）→ 像士兵一样强硬的 → 好斗的、激进的。",
+      "phrase": "Militant groups rejected the peace plan.",
+      "phrase_ipa": "/ˈmɪlətənt ɡrups rɪˈdʒɛktɪd ðə pis plæn/",
+      "phrase_cn": "激进组织拒绝了和平方案。",
+      "level": "考研",
+      "root_family": "milit",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "托福",
+        "雅思"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "judgment",
+      "ipa": "/ˈdʒʌdʒmənt/",
+      "pos": "n.",
+      "meaning": "判断力；判决",
+      "root": "jud = 判断",
+      "root_parts": [
+        {
+          "part": "-judg-",
+          "meaning": "判断"
+        },
+        {
+          "part": "-ment",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "judg（判断）+ ment（名词）→ 作出判断的结果 → 判断力、判决。",
+      "phrase": "Good judgment comes from long experience.",
+      "phrase_ipa": "/ɡʊd ˈdʒʌdʒmənt kʌmz frəm lɔŋ ɪkˈspɪriəns/",
+      "phrase_cn": "良好的判断力来自长期的经验。",
+      "level": "雅思",
+      "root_family": "jur/jud",
+      "exam_tags": [
+        "雅思",
+        "考研"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "literal",
+      "ipa": "/ˈlɪtɚəl/",
+      "pos": "adj.",
+      "meaning": "字面的；逐字的",
+      "root": "liter = 文字",
+      "root_parts": [
+        {
+          "part": "-liter-",
+          "meaning": "文字"
+        },
+        {
+          "part": "-al",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "liter（文字）+ al → 只按文字本身来的 → 字面的。",
+      "phrase": "I took his words in a literal sense.",
+      "phrase_ipa": "/aɪ tʊk hɪz wɝdz ɪn ə ˈlɪtɚəl sɛns/",
+      "phrase_cn": "我按字面意思理解他的话。",
+      "level": "考研",
+      "root_family": "liter",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "雅思"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "hypothermia",
+      "ipa": "/ˌhaɪpəˈθɝmiə/",
+      "pos": "n.",
+      "meaning": "低体温症；失温",
+      "root": "hypo = 不足；therm = 热",
+      "root_parts": [
+        {
+          "part": "hypo-",
+          "meaning": "不足、在下"
+        },
+        {
+          "part": "-therm-",
+          "meaning": "热"
+        },
+        {
+          "part": "-ia",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "hypo（不足）+ therm（热）+ ia → 身体热量低于正常 → 低体温症。",
+      "phrase": "Hikers can die of hypothermia in the snow.",
+      "phrase_ipa": "/ˈhaɪkɚz kən daɪ əv ˌhaɪpəˈθɝmiə ɪn ðə snoʊ/",
+      "phrase_cn": "徒步者可能死于雪中的失温。",
+      "level": "雅思",
+      "root_family": "hypo",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "malicious",
+      "ipa": "/məˈlɪʃəs/",
+      "pos": "adj.",
+      "meaning": "恶意的；心怀不轨的",
+      "root": "mal = 坏",
+      "root_parts": [
+        {
+          "part": "mal-",
+          "meaning": "坏"
+        },
+        {
+          "part": "-ous",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "mal（坏）+ ous（…的）→ 带着坏心眼的 → 恶意的。",
+      "phrase": "He spread malicious rumors about his rival.",
+      "phrase_ipa": "/hi sprɛd məˈlɪʃəs ˈrumɚz əˈbaʊt hɪz ˈraɪvəl/",
+      "phrase_cn": "他散布关于对手的恶意谣言。",
+      "level": "CET6",
+      "root_family": "mal",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "retrograde",
+      "ipa": "/ˈrɛtrəˌɡreɪd/",
+      "pos": "adj.",
+      "meaning": "倒退的；退步的",
+      "root": "retro = 后；grad = 走",
+      "root_parts": [
+        {
+          "part": "retro-",
+          "meaning": "向后"
+        },
+        {
+          "part": "-grad-",
+          "meaning": "走、步"
+        },
+        {
+          "part": "-e",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "retro（向后）+ grad（走）+ e → 往回走 → 倒退的、退步的。",
+      "phrase": "The policy was seen as a retrograde step.",
+      "phrase_ipa": "/ðə ˈpɑləsi wɑz sin əz ə ˈrɛtrəˌɡreɪd stɛp/",
+      "phrase_cn": "这项政策被视为一种倒退。",
+      "level": "雅思",
+      "root_family": "retro",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "monopoly",
+      "ipa": "/məˈnɑpəli/",
+      "pos": "n.",
+      "meaning": "垄断；专营权",
+      "root": "mono = 单一；poly = 卖",
+      "root_parts": [
+        {
+          "part": "mono-",
+          "meaning": "单一"
+        },
+        {
+          "part": "-poly-",
+          "meaning": "卖、出售"
+        },
+        {
+          "part": "-y",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "mono（单一）+ poly（卖）→ 只有一家在卖 → 垄断。",
+      "phrase": "The company has a monopoly on local water.",
+      "phrase_ipa": "/ðə ˈkʌmpəni hæz ə məˈnɑpəli ɑn ˈloʊkəl ˈwɔtɚ/",
+      "phrase_cn": "这家公司垄断了当地供水。",
+      "level": "CET6",
+      "root_family": "mono",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "pedestrian",
+      "ipa": "/pəˈdɛstriən/",
+      "pos": "n.",
+      "meaning": "行人",
+      "root": "ped = 脚",
+      "root_parts": [
+        {
+          "part": "-ped-",
+          "meaning": "脚"
+        },
+        {
+          "part": "-estr-",
+          "meaning": "行走"
+        },
+        {
+          "part": "-ian",
+          "meaning": "人"
+        }
+      ],
+      "root_note": "ped（脚）+ estr（走）+ ian（人）→ 用脚走路的人 → 行人。",
+      "phrase": "A pedestrian was crossing the busy street.",
+      "phrase_ipa": "/ə pəˈdɛstriən wɑz ˈkrɔsɪŋ ðə ˈbɪzi strit/",
+      "phrase_cn": "一名行人正穿过繁忙的街道。",
+      "level": "CET6",
+      "root_family": "ped/pod",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "omnipotence",
+      "ipa": "/ɑmˈnɪpətəns/",
+      "pos": "n.",
+      "meaning": "全能；无限权力",
+      "root": "omni- = 全部；pot = 能力",
+      "root_parts": [
+        {
+          "part": "omni-",
+          "meaning": "全部"
+        },
+        {
+          "part": "-pot-",
+          "meaning": "能力"
+        },
+        {
+          "part": "-ence",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "omni（全部）+ pot（能力）+ ence → 什么都能 → 全能。",
+      "phrase": "The novel explores the limits of omnipotence.",
+      "phrase_ipa": "/ðə ˈnɑvəl ɪkˈsplɔrz ðə ˈlɪməts əv ɑmˈnɪpətəns/",
+      "phrase_cn": "这部小说探讨了全能的界限。",
+      "level": "雅思",
+      "root_family": "pot",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "antibiotic",
+      "ipa": "/ˌæntibiˈɑtɪk/",
+      "pos": "n.",
+      "meaning": "抗生素",
+      "root": "anti = 反对；bio = 生命",
+      "root_parts": [
+        {
+          "part": "anti-",
+          "meaning": "反对、抗"
+        },
+        {
+          "part": "-bio-",
+          "meaning": "生命"
+        },
+        {
+          "part": "-tic",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "anti（抗）+ bio（生命）+ tic → 抗住细菌生命的药 → 抗生素。",
+      "phrase": "The doctor prescribed an antibiotic for the infection.",
+      "phrase_ipa": "/ðə ˈdɑktɚ priˈskraɪbd ən ˌæntibiˈɑtɪk fɚ ði ɪnˈfɛkʃən/",
+      "phrase_cn": "医生为这次感染开了抗生素。",
+      "level": "CET6",
+      "root_family": "anti",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "extort",
+      "ipa": "/ɛkˈstɔrt/",
+      "pos": "v.",
+      "meaning": "敲诈；勒索",
+      "root": "tort = 扭曲",
+      "root_parts": [
+        {
+          "part": "ex-",
+          "meaning": "向外"
+        },
+        {
+          "part": "-tort-",
+          "meaning": "扭曲"
+        }
+      ],
+      "root_note": "ex（向外）+ tort（扭）→ 硬把别人的东西扭出来 → 勒索。",
+      "phrase": "He tried to extort money from his boss.",
+      "phrase_ipa": "/hi traɪd tə ɛkˈstɔrt ˈmʌni frəm hɪz bɑs/",
+      "phrase_cn": "他试图向老板勒索钱财。",
+      "level": "考研",
+      "root_family": "tort",
+      "exam_tags": [
+        "考研",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "montage",
+      "ipa": "/mɑnˈtɑʒ/",
+      "pos": "n.",
+      "meaning": "蒙太奇；剪辑组合",
+      "root": "mont = 上升",
+      "root_parts": [
+        {
+          "part": "-mont-",
+          "meaning": "上升（monter）"
+        },
+        {
+          "part": "-age",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "mont（上升）+ age（名词后缀）→ 把画面一层层叠上去 → 蒙太奇。",
+      "phrase": "The film opens with a quick montage of city life.",
+      "phrase_ipa": "/ðə fɪlm ˈoʊpənz wɪð ə kwɪk mɑnˈtɑʒ əv ˈsɪti laɪf/",
+      "phrase_cn": "影片以一段城市生活的快速蒙太奇开场。",
+      "level": "托福",
+      "root_family": "mont",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "full"
+    }
+  ],
+  "reviews": [
+    {
+      "word": "vomit",
+      "ipa": "/'vɑmɪt/",
+      "pos": "n.",
+      "meaning": "呕吐， 恶心； 喷出；呕吐，呕吐物；催吐剂",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:vomit",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "causal",
+      "ipa": "/'kɔzl/",
+      "pos": "n.",
+      "meaning": "原因的， 因果关系的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:causal",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "astound",
+      "ipa": "/ə'staʊnd/",
+      "pos": "n.",
+      "meaning": "震惊",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:astound",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "insidious",
+      "ipa": "/ɪn'sɪdɪəs/",
+      "pos": "n.",
+      "meaning": "潜伏的， 隐伏的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:insidious",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "jeopardise",
+      "ipa": "/'dʒepədaiz/",
+      "pos": "n.",
+      "meaning": "危害， 使受危困",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:jeopardise",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "sucker",
+      "ipa": "/'sʌkɚ/",
+      "pos": "n.",
+      "meaning": "吸盘； 吸根， 根出条",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:sucker",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "courtship",
+      "ipa": "/'kɔ:tʃip/",
+      "pos": "n.",
+      "meaning": "求爱或追求； 求爱期， 追求期",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:courtship",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "flu",
+      "ipa": "/flu/",
+      "pos": "n.",
+      "meaning": "流行性感冒",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:flu",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "luxurious",
+      "ipa": "/lʌɡ'ʒʊrɪəs/",
+      "pos": "n.",
+      "meaning": "奢侈的， 奢华的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:luxurious",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "incidental",
+      "ipa": "/'ɪnsə'dɛntl/",
+      "pos": "n.",
+      "meaning": "偶然的； 附带发生的， 伴随而来的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:incidental",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "pulverise",
+      "ipa": "/'pʌlvəraiz/",
+      "pos": "n.",
+      "meaning": "碾磨成粉， 粉碎",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:pulverise",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "ardent",
+      "ipa": "/'ɑrdnt/",
+      "pos": "n.",
+      "meaning": "热心的， 热情洋溢的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:ardent",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "devastating",
+      "ipa": "/'devəsteitiŋ/",
+      "pos": "n.",
+      "meaning": "毁灭性的； 强有力的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:devastating",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "renewal",
+      "ipa": "/rɪ'nuəl/",
+      "pos": "n.",
+      "meaning": "更新， 恢复； 重新开始； 重建； 复兴； 续期； 重申",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:renewal",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "kerosene",
+      "ipa": "/'kɛrəsin/",
+      "pos": "n.",
+      "meaning": "煤油， 火油",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:kerosene",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "blurt",
+      "ipa": "/blɝt/",
+      "pos": "n.",
+      "meaning": "脱口而出",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:blurt",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "charisma",
+      "ipa": "/kə'rɪzmə/",
+      "pos": "n.",
+      "meaning": "超凡魅力； 感召力； 号召力",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:charisma",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "inviolable",
+      "ipa": "/ɪn'vaɪələbl/",
+      "pos": "n.",
+      "meaning": "不可侵犯的， 不容亵渎的， 不容破坏的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:inviolable",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "oasis",
+      "ipa": "/o'esɪs/",
+      "pos": "n.",
+      "meaning": "绿洲； 避风港",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:oasis",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "preliterate",
+      "ipa": "/pri'lɪtərɪt/",
+      "pos": "n.",
+      "meaning": "文字出现以前的， 没有文字的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:preliterate",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    }
+  ]
+}

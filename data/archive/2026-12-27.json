@@ -1,0 +1,1536 @@
+{
+  "date": "2026-12-27",
+  "issue": 13,
+  "date_cn": "12月27日",
+  "weekday": "周日",
+  "site_url": "https://github.com/albertaor/wechat-daily-words/",
+  "exam_mode": "mix",
+  "exam_label": "考研 / 雅思 / 托福",
+  "review_count": 20,
+  "words": [
+    {
+      "word": "semifinal",
+      "ipa": "/ˌsɛmiˈfaɪnəl/",
+      "pos": "n.",
+      "meaning": "半决赛",
+      "root": "semi = 半；fin = 结束",
+      "root_parts": [
+        {
+          "part": "semi-",
+          "meaning": "一半"
+        },
+        {
+          "part": "-fin-",
+          "meaning": "结束、界限"
+        },
+        {
+          "part": "-al",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "semi（半）+ fin（结束）+ al → 决赛之前那一轮 → 半决赛。",
+      "phrase": "Our team lost in the semifinal last night.",
+      "phrase_ipa": "/ˈaʊɚ tim lɔst ɪn ðə ˌsɛmiˈfaɪnəl læst naɪt/",
+      "phrase_cn": "我们队昨晚在半决赛中输了。",
+      "level": "CET6",
+      "root_family": "semi",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "parasite",
+      "ipa": "/ˈpɛrəˌsaɪt/",
+      "pos": "n.",
+      "meaning": "寄生虫；依附他人者",
+      "root": "para = 旁边；sit = 食物",
+      "root_parts": [
+        {
+          "part": "para-",
+          "meaning": "在旁边"
+        },
+        {
+          "part": "-sit-",
+          "meaning": "食物、谷粒"
+        },
+        {
+          "part": "-e",
+          "meaning": "名词词尾"
+        }
+      ],
+      "root_note": "para（旁边）+ site（食物）→ 在别人饭桌旁蹭吃的 → 寄生虫。",
+      "phrase": "The tick is a parasite that feeds on blood.",
+      "phrase_ipa": "/ðə tɪk ɪz ə ˈpɛrəˌsaɪt ðæt fidz ɑn blʌd/",
+      "phrase_cn": "蜱虫是一种吸血的寄生虫。",
+      "level": "考研",
+      "root_family": "para",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "bellicosity",
+      "ipa": "/ˌbɛləˈkɑsəti/",
+      "pos": "n.",
+      "meaning": "好战；好斗",
+      "root": "bell = 战争；osity = 性质",
+      "root_parts": [
+        {
+          "part": "-bell-",
+          "meaning": "战争"
+        },
+        {
+          "part": "-ic-",
+          "meaning": "形容词词干"
+        },
+        {
+          "part": "-osity",
+          "meaning": "名词后缀，性质"
+        }
+      ],
+      "root_note": "bell（战争）+ ic + osity（性质）→ 满身战争气息的性质 → 好战。",
+      "phrase": "The speech was full of bellicosity and threat.",
+      "phrase_ipa": "/ðə spitʃ wʌz fʊl əv ˌbɛləˈkɑsəti ænd θrɛt/",
+      "phrase_cn": "那篇演讲充满好战与威胁。",
+      "level": "考研",
+      "root_family": "bell",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "lunatic",
+      "ipa": "/ˈlunəˌtɪk/",
+      "pos": "n.",
+      "meaning": "疯子；行为癫狂的人",
+      "root": "lun = 月亮",
+      "root_parts": [
+        {
+          "part": "lun-",
+          "meaning": "月亮"
+        },
+        {
+          "part": "-atic",
+          "meaning": "后缀，…的／…的人"
+        }
+      ],
+      "root_note": "lun（月亮）+ atic（…的人）→ 月圆令人发狂 → 疯子。",
+      "phrase": "He drove like a lunatic through traffic.",
+      "phrase_ipa": "/hi droʊv laɪk ə ˈlunəˌtɪk θru ˈtræfɪk/",
+      "phrase_cn": "他在车流中像个疯子一样开车。",
+      "level": "CET6",
+      "root_family": "lun",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "macroscopic",
+      "ipa": "/ˌmækrəˈskɑpɪk/",
+      "pos": "adj.",
+      "meaning": "宏观的；肉眼可见的",
+      "root": "macro = 大；scop = 看",
+      "root_parts": [
+        {
+          "part": "macro-",
+          "meaning": "大"
+        },
+        {
+          "part": "-scop-",
+          "meaning": "看"
+        },
+        {
+          "part": "-ic",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "macro（大）+ scop（看）+ ic → 看大范围的 → 宏观的。",
+      "phrase": "The defect is visible at a macroscopic level.",
+      "phrase_ipa": "/ðə ˈdifɛkt ɪz ˈvɪzəbəl æt ə ˌmækrəˈskɑpɪk ˈlɛvəl/",
+      "phrase_cn": "这个缺陷在宏观层面就可以看见。",
+      "level": "雅思",
+      "root_family": "macro",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "social",
+      "ipa": "/ˈsoʊʃəl/",
+      "pos": "adj.",
+      "meaning": "社会的；社交的",
+      "root": "soci = 同伴/社会",
+      "root_parts": [
+        {
+          "part": "-soci-",
+          "meaning": "同伴；社会"
+        },
+        {
+          "part": "-al",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "soci（同伴）+ al（…的）→ 与同伴相处有关的 → 社会的、社交的。",
+      "phrase": "Social media changes how we share news.",
+      "phrase_ipa": "/ˈsoʊʃəl ˈmidiə ˈtʃeɪndʒəz haʊ wi ʃɛr nuz/",
+      "phrase_cn": "社交媒体改变了我们分享新闻的方式。",
+      "level": "托福",
+      "root_family": "soci",
+      "exam_tags": [
+        "托福",
+        "考研"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "labor",
+      "ipa": "/ˈleɪbɚ/",
+      "pos": "n./v.",
+      "meaning": "劳动；劳工；努力",
+      "root": "labor = 劳动",
+      "root_parts": [
+        {
+          "part": "-lab-",
+          "meaning": "劳动，劳作"
+        },
+        {
+          "part": "-or",
+          "meaning": "名词后缀，表行为"
+        }
+      ],
+      "root_note": "lab（劳作）+ or（名词）→ 劳作这件事 → 劳动、劳工。",
+      "phrase": "The factory needs more skilled labor.",
+      "phrase_ipa": "/ðə ˈfæktɚi nidz mɔr skɪld ˈleɪbɚ/",
+      "phrase_cn": "这家工厂需要更多熟练劳动力。",
+      "level": "雅思",
+      "root_family": "labor",
+      "exam_tags": [
+        "雅思",
+        "考研"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "maneuver",
+      "ipa": "/məˈnuvɚ/",
+      "pos": "v.",
+      "meaning": "巧妙移动；操纵",
+      "root": "manu = 手；oper = 操作",
+      "root_parts": [
+        {
+          "part": "man-",
+          "meaning": "手"
+        },
+        {
+          "part": "-euver-",
+          "meaning": "操作，劳作"
+        }
+      ],
+      "root_note": "man（手）+ euver（操作）→ 用手操作 → 巧妙移动、操纵。",
+      "phrase": "The driver maneuvered the truck into the narrow lane.",
+      "phrase_ipa": "/ðə ˈdraɪvɚ məˈnuvɚd ðə trʌk ɪnˈtu ðə ˈnɛroʊ leɪn/",
+      "phrase_cn": "司机把卡车巧妙地开进了狭窄的车道。",
+      "level": "雅思",
+      "root_family": "manu",
+      "exam_tags": [
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "militarism",
+      "ipa": "/ˈmɪlətɚˌɪzəm/",
+      "pos": "n.",
+      "meaning": "军国主义；尚武精神",
+      "root": "milit = 士兵；ism = 主义",
+      "root_parts": [
+        {
+          "part": "-milit-",
+          "meaning": "士兵，打仗"
+        },
+        {
+          "part": "-ary",
+          "meaning": "形容词后缀"
+        },
+        {
+          "part": "-ism",
+          "meaning": "名词后缀，主义"
+        }
+      ],
+      "root_note": "milit（士兵）+ ary + ism（主义）→ 崇尚武力与军队的主义 → 军国主义。",
+      "phrase": "The book warns against the rise of militarism.",
+      "phrase_ipa": "/ðə bʊk wɔrnz əˈɡɛnst ðə raɪz əv ˈmɪlətɚˌɪzəm/",
+      "phrase_cn": "这本书警告军国主义的抬头。",
+      "level": "考研",
+      "root_family": "milit",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "judicial",
+      "ipa": "/dʒuˈdɪʃəl/",
+      "pos": "adj.",
+      "meaning": "司法的；法庭的",
+      "root": "jud = 判断；jur = 法律",
+      "root_parts": [
+        {
+          "part": "-jud-",
+          "meaning": "判断"
+        },
+        {
+          "part": "-icial",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "jud（判断）+ icial（…的）→ 与法官判断有关的 → 司法的。",
+      "phrase": "The case is under judicial review.",
+      "phrase_ipa": "/ðə keɪs ɪz ˈʌndɚ dʒuˈdɪʃəl riˈvju/",
+      "phrase_cn": "此案正在接受司法审查。",
+      "level": "雅思",
+      "root_family": "jur/jud",
+      "exam_tags": [
+        "雅思",
+        "考研"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "hypothesis",
+      "ipa": "/haɪˈpɑθəsəs/",
+      "pos": "n.",
+      "meaning": "假设；假说",
+      "root": "hypo = 在下；thes = 放置",
+      "root_parts": [
+        {
+          "part": "hypo-",
+          "meaning": "在下面"
+        },
+        {
+          "part": "-thes-",
+          "meaning": "放置"
+        },
+        {
+          "part": "-is",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "hypo（在下）+ thesis（放置）→ 先放在下面当垫底的说法 → 假设。",
+      "phrase": "We tested the hypothesis in the lab.",
+      "phrase_ipa": "/wi ˈtɛstəd ðə haɪˈpɑθəsəs ɪn ðə læb/",
+      "phrase_cn": "我们在实验室里验证了这个假设。",
+      "level": "CET6",
+      "root_family": "hypo",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "malnutrition",
+      "ipa": "/ˌmælnuˈtrɪʃən/",
+      "pos": "n.",
+      "meaning": "营养不良",
+      "root": "mal = 坏；nutri = 营养",
+      "root_parts": [
+        {
+          "part": "mal-",
+          "meaning": "不良"
+        },
+        {
+          "part": "-nutri-",
+          "meaning": "营养"
+        },
+        {
+          "part": "-tion",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "mal（不良）+ nutri（营养）+ tion → 营养状况不佳 → 营养不良。",
+      "phrase": "Many children suffer from malnutrition there.",
+      "phrase_ipa": "/ˈmɛni ˈtʃɪldrən ˈsʌfɚ frəm ˌmælnuˈtrɪʃən ðɛr/",
+      "phrase_cn": "那里许多儿童营养不良。",
+      "level": "雅思",
+      "root_family": "mal",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "retrospect",
+      "ipa": "/ˈrɛtrəˌspɛkt/",
+      "pos": "n.",
+      "meaning": "回顾；回想",
+      "root": "retro = 后；spect = 看",
+      "root_parts": [
+        {
+          "part": "retro-",
+          "meaning": "向后"
+        },
+        {
+          "part": "-spect-",
+          "meaning": "看"
+        }
+      ],
+      "root_note": "retro（向后）+ spect（看）→ 回头往后看 → 回顾。",
+      "phrase": "In retrospect, that decision was a mistake.",
+      "phrase_ipa": "/ɪn ˈrɛtrəˌspɛkt ðæt dɪˈsɪʒən wɑz ə mɪˈsteɪk/",
+      "phrase_cn": "回想起来，那个决定是个错误。",
+      "level": "CET6",
+      "root_family": "retro",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "monotonous",
+      "ipa": "/məˈnɑtənəs/",
+      "pos": "adj.",
+      "meaning": "单调的；乏味的",
+      "root": "mono = 单一；ton = 音调",
+      "root_parts": [
+        {
+          "part": "mono-",
+          "meaning": "单一"
+        },
+        {
+          "part": "-ton-",
+          "meaning": "音调"
+        },
+        {
+          "part": "-ous",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "mono（单一）+ ton（音调）+ ous → 只有一个调子 → 单调乏味的。",
+      "phrase": "The work was dull and monotonous.",
+      "phrase_ipa": "/ðə wɝk wɑz dʌl ənd məˈnɑtənəs/",
+      "phrase_cn": "这活儿又枯燥又单调。",
+      "level": "CET6",
+      "root_family": "mono",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "tripod",
+      "ipa": "/ˈtraɪpɑd/",
+      "pos": "n.",
+      "meaning": "三脚架",
+      "root": "ped/pod = 脚；tri = 三",
+      "root_parts": [
+        {
+          "part": "tri-",
+          "meaning": "三"
+        },
+        {
+          "part": "-pod-",
+          "meaning": "脚"
+        }
+      ],
+      "root_note": "tri（三）+ pod（脚）→ 有三只脚的支架 → 三脚架。",
+      "phrase": "He set the camera on a tripod.",
+      "phrase_ipa": "/hi sɛt ðə ˈkæmɚə ɑn ə ˈtraɪpɑd/",
+      "phrase_cn": "他把相机架在三脚架上。",
+      "level": "雅思",
+      "root_family": "ped/pod",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "potency",
+      "ipa": "/ˈpoʊtənsi/",
+      "pos": "n.",
+      "meaning": "效力；影响力",
+      "root": "pot = 能力",
+      "root_parts": [
+        {
+          "part": "-pot-",
+          "meaning": "能力"
+        },
+        {
+          "part": "-ency",
+          "meaning": "名词后缀，表性质"
+        }
+      ],
+      "root_note": "pot（能力）+ ency（性质）→ 所具有的力量 → 效力、影响力。",
+      "phrase": "The drug's potency varies by dose.",
+      "phrase_ipa": "/ðə drʌɡz ˈpoʊtənsi ˈvɛriz baɪ doʊs/",
+      "phrase_cn": "这种药的效力随剂量而变化。",
+      "level": "雅思",
+      "root_family": "pot",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "antisocial",
+      "ipa": "/ˌæntɪˈsoʊʃəl/",
+      "pos": "adj.",
+      "meaning": "不爱交际的；反社会的",
+      "root": "anti = 反对；soci = 同伴",
+      "root_parts": [
+        {
+          "part": "anti-",
+          "meaning": "反对、违背"
+        },
+        {
+          "part": "-soci-",
+          "meaning": "同伴、社会"
+        },
+        {
+          "part": "-al",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "anti（反对）+ soci（同伴）+ al → 逆着人群来的 → 不爱交际的。",
+      "phrase": "Staring at your phone all day is antisocial.",
+      "phrase_ipa": "/ˈstɛrɪŋ ət jɔr foʊn ɔl deɪ ɪz ˌæntɪˈsoʊʃəl/",
+      "phrase_cn": "整天盯着手机是不合群的。",
+      "level": "CET6",
+      "root_family": "anti",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "retort",
+      "ipa": "/ˈritɔrt/",
+      "pos": "v./n.",
+      "meaning": "反驳；回嘴",
+      "root": "tort = 扭曲",
+      "root_parts": [
+        {
+          "part": "re-",
+          "meaning": "回"
+        },
+        {
+          "part": "-tort-",
+          "meaning": "扭曲"
+        }
+      ],
+      "root_note": "re（回）+ tort（扭）→ 把话扭回去顶对方 → 反驳。",
+      "phrase": "She retorted that the plan was unfair.",
+      "phrase_ipa": "/ʃi riˈtɔrtɪd ðæt ðə plæn wɑz ənˈfɛr/",
+      "phrase_cn": "她反驳说这个计划不公平。",
+      "level": "考研",
+      "root_family": "tort",
+      "exam_tags": [
+        "考研",
+        "CET6"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "mountain",
+      "ipa": "/ˈmaʊntən/",
+      "pos": "n.",
+      "meaning": "山；高山",
+      "root": "mont = 山",
+      "root_parts": [
+        {
+          "part": "-mount-",
+          "meaning": "山（源自 mont-）"
+        },
+        {
+          "part": "-ain",
+          "meaning": "名词词尾"
+        }
+      ],
+      "root_note": "mount（山，源自拉丁 mont-）+ ain → 高耸的山体 → 山、高山。",
+      "phrase": "We climbed the mountain before sunrise.",
+      "phrase_ipa": "/wi klaɪmd ðə ˈmaʊntən bɪˈfɔr ˈsʌnraɪz/",
+      "phrase_cn": "我们在日出前爬上了那座山。",
+      "level": "托福",
+      "root_family": "mont",
+      "exam_tags": [
+        "托福",
+        "考研"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "clamor",
+      "ipa": "/ˈklæmɚ/",
+      "pos": "n.",
+      "meaning": "喧闹；强烈的呼声",
+      "root": "clam = 喊",
+      "root_parts": [
+        {
+          "part": "-clam-",
+          "meaning": "喊，叫"
+        },
+        {
+          "part": "-or",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "clam（喊）+ or → 一片喊声 → 喧闹、强烈的呼声。",
+      "phrase": "A clamor of voices filled the hall.",
+      "phrase_ipa": "/ə ˈklæmɚ əv ˈvɔɪsəz fɪld ðə hɔl/",
+      "phrase_cn": "一片喧哗声充满了大厅。",
+      "level": "考研",
+      "root_family": "clam/claim",
+      "exam_tags": [
+        "考研",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "invoke",
+      "ipa": "/ɪnˈvoʊk/",
+      "pos": "v.",
+      "meaning": "援引；祈求",
+      "root": "voc = 叫",
+      "root_parts": [
+        {
+          "part": "in-",
+          "meaning": "向，朝向"
+        },
+        {
+          "part": "-vok-",
+          "meaning": "叫，呼喊"
+        },
+        {
+          "part": "-e",
+          "meaning": "动词词尾"
+        }
+      ],
+      "root_note": "in（向）+ vok（叫）→ 向神灵或条文呼喊求助 → 祈求、援引。",
+      "phrase": "The lawyer invoked an old law.",
+      "phrase_ipa": "/ðə ˈlɔjɚ ɪnˈvoʊkt ən oʊld lɔ/",
+      "phrase_cn": "律师援引了一条古老的法律。",
+      "level": "考研",
+      "root_family": "voc/vok",
+      "exam_tags": [
+        "考研",
+        "雅思"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "carnival",
+      "ipa": "/ˈkɑrnəvəl/",
+      "pos": "n.",
+      "meaning": "狂欢节；嘉年华",
+      "root": "carn = 肉",
+      "root_parts": [
+        {
+          "part": "carn-",
+          "meaning": "肉"
+        },
+        {
+          "part": "-i-",
+          "meaning": "连接元音"
+        },
+        {
+          "part": "-val",
+          "meaning": "拿走（=levare）"
+        }
+      ],
+      "root_note": "carn（肉）+ val（拿走）→ 斋期前把肉撤走的日子 → 狂欢节。",
+      "phrase": "The whole town dances during the summer carnival.",
+      "phrase_ipa": "/ðə hoʊl taʊn ˈdænsəz ˈdʊrɪŋ ðə ˈsʌmɚ ˈkɑrnəvəl/",
+      "phrase_cn": "整个小镇在夏季狂欢节期间跳舞。",
+      "level": "托福",
+      "root_family": "carn",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "civilian",
+      "ipa": "/səˈvɪljən/",
+      "pos": "n.",
+      "meaning": "平民；非军人",
+      "root": "civ = 公民",
+      "root_parts": [
+        {
+          "part": "-civ-",
+          "meaning": "公民"
+        },
+        {
+          "part": "-il-",
+          "meaning": "形容词词干"
+        },
+        {
+          "part": "-ian",
+          "meaning": "…的人"
+        }
+      ],
+      "root_note": "civ（公民）+ il + ian（人）→ 只过日子的公民 → 平民。",
+      "phrase": "The soldiers helped the civilians leave safely.",
+      "phrase_ipa": "/ðə ˈsoʊldʒɚz hɛlpt ðə səˈvɪljənz liv ˈseɪfli/",
+      "phrase_cn": "士兵帮助平民安全撤离。",
+      "level": "托福",
+      "root_family": "civ",
+      "exam_tags": [
+        "托福",
+        "考研"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "mechanics",
+      "ipa": "/məˈkænɪks/",
+      "pos": "n.",
+      "meaning": "力学；机械学",
+      "root": "mechan = 机器",
+      "root_parts": [
+        {
+          "part": "-mechan-",
+          "meaning": "机器"
+        },
+        {
+          "part": "-ics",
+          "meaning": "名词后缀，表学科"
+        }
+      ],
+      "root_note": "mechan（机器）+ ics（学科）→ 研究机械运动的学科 → 力学。",
+      "phrase": "He teaches classical mechanics at university.",
+      "phrase_ipa": "/hi ˈtitʃəz ˈklæsɪkəl məˈkænɪks ət ˌjunəˈvɝsəti/",
+      "phrase_cn": "他在大学教经典力学。",
+      "level": "雅思",
+      "root_family": "mechan",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "impulse",
+      "ipa": "/ˈɪmpəls/",
+      "pos": "n.",
+      "meaning": "冲动；推动力",
+      "root": "puls = 推",
+      "root_parts": [
+        {
+          "part": "im-",
+          "meaning": "=in-，向内"
+        },
+        {
+          "part": "-puls-",
+          "meaning": "推"
+        }
+      ],
+      "root_note": "im（向内）+ puls（推）→ 内心被推着动 → 冲动。",
+      "phrase": "She bought the dress on impulse.",
+      "phrase_ipa": "/ʃi bɑt ðə drɛs ɑn ˈɪmpəls/",
+      "phrase_cn": "她一时冲动买下了那条裙子。",
+      "level": "CET6",
+      "root_family": "pel/puls",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "nocturne",
+      "ipa": "/ˈnɑktɝn/",
+      "pos": "n.",
+      "meaning": "夜曲",
+      "root": "noct = 夜",
+      "root_parts": [
+        {
+          "part": "noct-",
+          "meaning": "夜"
+        },
+        {
+          "part": "-urn-",
+          "meaning": "词干，表时间"
+        },
+        {
+          "part": "-e",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "noct（夜）+ urne → 为夜晚而作的乐曲 → 夜曲。",
+      "phrase": "She played a gentle nocturne on the piano.",
+      "phrase_ipa": "/ʃi pleɪd ə ˈdʒɛntəl ˈnɑktɝn ɑn ðə piˈænoʊ/",
+      "phrase_cn": "她在钢琴上弹了一首轻柔的夜曲。",
+      "level": "雅思",
+      "root_family": "noct/nox",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "implicit",
+      "ipa": "/ɪmˈplɪsət/",
+      "pos": "adj.",
+      "meaning": "含蓄的；隐含的",
+      "root": "plic = 折叠",
+      "root_parts": [
+        {
+          "part": "im-",
+          "meaning": "向内"
+        },
+        {
+          "part": "-plic-",
+          "meaning": "折叠"
+        },
+        {
+          "part": "-it",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "im（向内）+ plic（折叠）+ it → 折在里面没有明说 → 含蓄的。",
+      "phrase": "There was an implicit threat in his voice.",
+      "phrase_ipa": "/ðɛr wɑz ən ɪmˈplɪsət θrɛt ɪn hɪz vɔɪs/",
+      "phrase_cn": "他的语气里带着隐含的威胁。",
+      "level": "考研",
+      "root_family": "plic",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "anthropomorphic",
+      "ipa": "/ˌænθrəpəˈmɔrfɪk/",
+      "pos": "adj.",
+      "meaning": "拟人化的",
+      "root": "anthrop = 人；morph = 形态",
+      "root_parts": [
+        {
+          "part": "-anthrop-",
+          "meaning": "人"
+        },
+        {
+          "part": "-o-",
+          "meaning": "连接元音"
+        },
+        {
+          "part": "-morph-",
+          "meaning": "形态"
+        },
+        {
+          "part": "-ic",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "anthrop（人）+ morph（形态）+ ic → 具有人的形态的 → 拟人化的。",
+      "phrase": "The story gives animals anthropomorphic feelings and voices.",
+      "phrase_ipa": "/ðə ˈstɔri ɡɪvz ˈænəməlz ˌænθrəpəˈmɔrfɪk ˈfilɪŋz ənd ˈvɔɪsəz/",
+      "phrase_cn": "这个故事赋予动物拟人化的情感和声音。",
+      "level": "托福",
+      "root_family": "anthrop",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "ovulate",
+      "ipa": "/ˈɑvjəˌleɪt/",
+      "pos": "v.",
+      "meaning": "排卵",
+      "root": "ov = 蛋",
+      "root_parts": [
+        {
+          "part": "-ov-",
+          "meaning": "蛋"
+        },
+        {
+          "part": "-ul-",
+          "meaning": "小"
+        },
+        {
+          "part": "-ate",
+          "meaning": "动词后缀"
+        }
+      ],
+      "root_note": "ov（蛋）+ ul（小）+ ate（动词）→ 排出小小的卵子 → 排卵。",
+      "phrase": "Most birds ovulate only in warm seasons.",
+      "phrase_ipa": "/moʊst bɝdz ˈɑvjəˌleɪt ˈoʊnli ɪn wɔrm ˈsizənz/",
+      "phrase_cn": "大多数鸟类只在温暖季节排卵。",
+      "level": "托福",
+      "root_family": "ov",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "full"
+    },
+    {
+      "word": "dynamo",
+      "ipa": "/ˈdaɪnəˌmoʊ/",
+      "pos": "n.",
+      "meaning": "发电机；精力充沛的人",
+      "root": "dyn = 力",
+      "root_parts": [
+        {
+          "part": "-dyn-",
+          "meaning": "力"
+        },
+        {
+          "part": "-amo",
+          "meaning": "名词后缀，表装置"
+        }
+      ],
+      "root_note": "dyn（力）+ amo（装置）→ 把力转成电的装置 → 发电机。",
+      "phrase": "The old dynamo still lights the village.",
+      "phrase_ipa": "/ði oʊld ˈdaɪnəˌmoʊ stɪl laɪts ðə ˈvɪlədʒ/",
+      "phrase_cn": "那台旧发电机仍在为村庄供电。",
+      "level": "雅思",
+      "root_family": "dyn",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "full"
+    }
+  ],
+  "reviews": [
+    {
+      "word": "graphic",
+      "ipa": "/ˈɡræfɪk/",
+      "pos": "adj.",
+      "meaning": "图表的；生动的",
+      "root": "graph = 写",
+      "root_parts": [
+        {
+          "part": "-graph-",
+          "meaning": "写/画"
+        },
+        {
+          "part": "-ic",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "graph（画）+ ic → 用图画出来的 → 图表的、生动的。",
+      "phrase": "The report includes a graphic showing sales growth.",
+      "phrase_ipa": "/ðə riˈpɔrt ɪnˈkludz ə ˈɡræfɪk ˈʃoʊɪŋ seɪlz ɡroʊθ/",
+      "phrase_cn": "报告里有一张显示销售增长的图表。",
+      "level": "考研",
+      "root_family": "graph",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "雅思"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "carnage",
+      "ipa": "/ˈkɑrnɪdʒ/",
+      "pos": "n.",
+      "meaning": "大屠杀；大量流血",
+      "root": "carn = 肉",
+      "root_parts": [
+        {
+          "part": "carn-",
+          "meaning": "肉"
+        },
+        {
+          "part": "-age",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "carn（肉）+ age（名词后缀）→ 遍地是肉的场面 → 大屠杀。",
+      "phrase": "The battlefield was a scene of terrible carnage.",
+      "phrase_ipa": "/ðə ˈbætəlˌfild wɑz ə sin əv ˈtɛrəbəl ˈkɑrnɪdʒ/",
+      "phrase_cn": "战场是一片惨烈屠杀的景象。",
+      "level": "托福",
+      "root_family": "carn",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "circumference",
+      "ipa": "/sɚˈkʌmfrəns/",
+      "pos": "n.",
+      "meaning": "圆周；周长",
+      "root": "circum = 周围；fer = 带",
+      "root_parts": [
+        {
+          "part": "circum-",
+          "meaning": "周围"
+        },
+        {
+          "part": "-fer-",
+          "meaning": "带、携"
+        },
+        {
+          "part": "-ence",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "circum（周围）+ fer（带）+ ence → 绕一圈带到起点的那条线 → 圆周、周长。",
+      "phrase": "The circumference of the circle is twelve inches.",
+      "phrase_ipa": "/ðə sɚˈkʌmfrəns əv ðə ˈsɝkəl ɪz twɛlv ˈɪntʃəz/",
+      "phrase_cn": "这个圆的周长是十二英寸。",
+      "level": "雅思",
+      "root_family": "circum",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "inject",
+      "ipa": "/ɪnˈdʒɛkt/",
+      "pos": "v.",
+      "meaning": "注射；注入",
+      "root": "ject = 扔",
+      "root_parts": [
+        {
+          "part": "in-",
+          "meaning": "向内"
+        },
+        {
+          "part": "-ject-",
+          "meaning": "扔"
+        }
+      ],
+      "root_note": "in（向内）+ ject（扔）→ 把药液扔进体内 → 注射、注入。",
+      "phrase": "The nurse injected him in the arm.",
+      "phrase_ipa": "/ðə nɝs ɪnˈdʒɛktəd hɪm ɪn ði ɑrm/",
+      "phrase_cn": "护士在他手臂上打了一针。",
+      "level": "CET6",
+      "root_family": "ject",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "civic",
+      "ipa": "/ˈsɪvɪk/",
+      "pos": "adj.",
+      "meaning": "公民的；城市的",
+      "root": "civ = 公民",
+      "root_parts": [
+        {
+          "part": "-civ-",
+          "meaning": "公民"
+        },
+        {
+          "part": "-ic",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "civ（公民）+ ic（…的）→ 公民应有的 → 公民的、市民的。",
+      "phrase": "Voting is a basic civic duty.",
+      "phrase_ipa": "/ˈvoʊtɪŋ ɪz ə ˈbeɪsɪk ˈsɪvɪk ˈduti/",
+      "phrase_cn": "投票是一项基本的公民义务。",
+      "level": "托福",
+      "root_family": "civ",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "posterior",
+      "ipa": "/ˌpɔˈstɪrjɚ/",
+      "pos": "adj.",
+      "meaning": "后部的；在后的",
+      "root": "post = 后",
+      "root_parts": [
+        {
+          "part": "post-",
+          "meaning": "在后"
+        },
+        {
+          "part": "-erior",
+          "meaning": "比较级后缀，更…的"
+        }
+      ],
+      "root_note": "post（在后）+ erior（更…的）→ 位置更靠后的 → 后部的。",
+      "phrase": "The posterior part of the skull is thicker.",
+      "phrase_ipa": "/ðə ˌpɔˈstɪrjɚ pɑrt əv ðə skʌl ɪz ˈθɪkɚ/",
+      "phrase_cn": "头骨的后部更厚。",
+      "level": "考研",
+      "root_family": "post",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "machine",
+      "ipa": "/məˈʃin/",
+      "pos": "n.",
+      "meaning": "机器；机械",
+      "root": "mechan = 机器",
+      "root_parts": [
+        {
+          "part": "-machin-",
+          "meaning": "机器"
+        },
+        {
+          "part": "-e",
+          "meaning": "名词词尾"
+        }
+      ],
+      "root_note": "machin（机器）+ e（名词词尾）→ 人造的机械装置 → 机器。",
+      "phrase": "This machine prints two hundred pages hourly.",
+      "phrase_ipa": "/ðɪs məˈʃin prɪnts tu ˈhʌndrəd ˈpeɪdʒəz ˈaʊrli/",
+      "phrase_cn": "这台机器每小时打印两百页。",
+      "level": "雅思",
+      "root_family": "mechan",
+      "exam_tags": [
+        "雅思",
+        "考研"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "compel",
+      "ipa": "/kəmˈpɛl/",
+      "pos": "v.",
+      "meaning": "强迫；迫使",
+      "root": "pel = 推",
+      "root_parts": [
+        {
+          "part": "com-",
+          "meaning": "加强、一起"
+        },
+        {
+          "part": "-pel-",
+          "meaning": "推"
+        }
+      ],
+      "root_note": "com（加强）+ pel（推）→ 用力推着人走 → 强迫。",
+      "phrase": "Bad weather compelled us to stay home.",
+      "phrase_ipa": "/bæd ˈwɛðɚ kəmˈpɛld ʌs tə steɪ hoʊm/",
+      "phrase_cn": "恶劣的天气迫使我们待在家里。",
+      "level": "CET6",
+      "root_family": "pel/puls",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "equinox",
+      "ipa": "/ˈikwəˌnɑks/",
+      "pos": "n.",
+      "meaning": "春分或秋分；昼夜平分点",
+      "root": "equ = 相等；nox = 夜",
+      "root_parts": [
+        {
+          "part": "equi-",
+          "meaning": "相等"
+        },
+        {
+          "part": "-nox",
+          "meaning": "夜"
+        }
+      ],
+      "root_note": "equi（相等）+ nox（夜）→ 昼夜等长的日子 → 二分点。",
+      "phrase": "Days and nights are equal at the equinox.",
+      "phrase_ipa": "/deɪz ənd naɪts ɑr ˈikwəl ət ði ˈikwəˌnɑks/",
+      "phrase_cn": "在二分点时，昼夜时间相等。",
+      "level": "雅思",
+      "root_family": "noct/nox",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "duplicate",
+      "ipa": "/ˈdupləkət/",
+      "pos": "v.",
+      "meaning": "复制；重复",
+      "root": "plic = 折叠",
+      "root_parts": [
+        {
+          "part": "du-",
+          "meaning": "二、两"
+        },
+        {
+          "part": "-plic-",
+          "meaning": "折叠"
+        },
+        {
+          "part": "-ate",
+          "meaning": "动词后缀"
+        }
+      ],
+      "root_note": "du（二）+ plic（折叠）+ ate（动词）→ 折成一模一样的两份 → 复制。",
+      "phrase": "Do not duplicate this key without permission.",
+      "phrase_ipa": "/du nɑt ˈdupləkət ðɪs ki wɪˈθaʊt pɚˈmɪʃən/",
+      "phrase_cn": "未经允许不要复制这把钥匙。",
+      "level": "考研",
+      "root_family": "plic",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "托福",
+        "雅思"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "omnipresent",
+      "ipa": "/ˌɑmnɪˈprɛzənt/",
+      "pos": "adj.",
+      "meaning": "无处不在的",
+      "root": "omni = 全部；pres = 在场",
+      "root_parts": [
+        {
+          "part": "omni-",
+          "meaning": "全部"
+        },
+        {
+          "part": "-pres-",
+          "meaning": "在场、存在"
+        },
+        {
+          "part": "-ent",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "omni（全部）+ pres（在场）+ ent → 到处都在场 → 无处不在的。",
+      "phrase": "Smartphones are omnipresent in modern life.",
+      "phrase_ipa": "/ˈsmɑːrtfoʊnz ər ˌɑːmnɪˈpreznt ɪn ˈmɑːdərn ˈlaɪf/",
+      "phrase_cn": "智能手机在现代生活中无处不在。",
+      "level": "雅思",
+      "root_family": "omni",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "anthropoid",
+      "ipa": "/ˈænθrəˌpɔɪd/",
+      "pos": "adj.",
+      "meaning": "类人猿的；似人的",
+      "root": "anthrop = 人",
+      "root_parts": [
+        {
+          "part": "-anthrop-",
+          "meaning": "人"
+        },
+        {
+          "part": "-oid",
+          "meaning": "像……的"
+        }
+      ],
+      "root_note": "anthrop（人）+ oid（像……的）→ 长得像人的 → 类人猿的。",
+      "phrase": "Gorillas are large anthropoid apes.",
+      "phrase_ipa": "/ɡəˈrɪləz ɑr lɑrdʒ ˈænθrəˌpɔɪd eɪps/",
+      "phrase_cn": "大猩猩是大型类人猿。",
+      "level": "托福",
+      "root_family": "anthrop",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "ovary",
+      "ipa": "/ˈoʊvɚi/",
+      "pos": "n.",
+      "meaning": "卵巢",
+      "root": "ov = 蛋",
+      "root_parts": [
+        {
+          "part": "-ov-",
+          "meaning": "蛋"
+        },
+        {
+          "part": "-ary",
+          "meaning": "名词后缀，场所、器官"
+        }
+      ],
+      "root_note": "ov（蛋）+ ary（器官）→ 产生卵子的器官 → 卵巢。",
+      "phrase": "The ovary releases an egg each month.",
+      "phrase_ipa": "/ði ˈoʊvɚi rɪˈlisɪz ən ɛɡ itʃ mʌnθ/",
+      "phrase_cn": "卵巢每月释放一颗卵子。",
+      "level": "托福",
+      "root_family": "ov",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "dynamic",
+      "ipa": "/daɪˈnæmɪk/",
+      "pos": "adj.",
+      "meaning": "动态的；有活力的",
+      "root": "dyn = 力",
+      "root_parts": [
+        {
+          "part": "-dynam-",
+          "meaning": "力"
+        },
+        {
+          "part": "-ic",
+          "meaning": "形容词后缀，…的"
+        }
+      ],
+      "root_note": "dynam（力）+ ic（…的）→ 有力量的、不断变化的 → 动态的。",
+      "phrase": "The city has a dynamic music scene.",
+      "phrase_ipa": "/ðə ˈsɪti hæz ə daɪˈnæmɪk ˈmjuzɪk sin/",
+      "phrase_cn": "这座城市有充满活力的音乐氛围。",
+      "level": "雅思",
+      "root_family": "dyn",
+      "exam_tags": [
+        "雅思",
+        "考研",
+        "CET6"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "maritime",
+      "ipa": "/ˈmɛrəˌtaɪm/",
+      "pos": "adj.",
+      "meaning": "海上的；航海的",
+      "root": "mar = 海",
+      "root_parts": [
+        {
+          "part": "mar-",
+          "meaning": "海"
+        },
+        {
+          "part": "-itim-",
+          "meaning": "形容词词干，…的"
+        },
+        {
+          "part": "-e",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "mar（海）+ itim（…的）→ 属于海的 → 海上的、航海的。",
+      "phrase": "The city has a long maritime history.",
+      "phrase_ipa": "/ðə ˈsɪti hæz ə lɔŋ ˈmɛrəˌtaɪm ˈhɪstɚi/",
+      "phrase_cn": "这座城市有悠久的航海历史。",
+      "level": "考研",
+      "root_family": "mar",
+      "exam_tags": [
+        "考研",
+        "托福",
+        "雅思"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "miniature",
+      "ipa": "/ˈmɪniəˌtʃʊr/",
+      "pos": "adj./n.",
+      "meaning": "微型的；缩影",
+      "root": "min = 小",
+      "root_parts": [
+        {
+          "part": "-min-",
+          "meaning": "小"
+        },
+        {
+          "part": "-iature",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "min（小）+ iature → 缩小了的东西 → 微型画、缩影。",
+      "phrase": "She collects miniature furniture for her dollhouse.",
+      "phrase_ipa": "/ʃi kəˈlɛkts ˈmɪniəˌtʃʊr ˈfɝnɪtʃɚ fɚ hɚ ˈdɑlhaʊs/",
+      "phrase_cn": "她为自己的玩具屋收集微型家具。",
+      "level": "雅思",
+      "root_family": "min",
+      "exam_tags": [
+        "雅思",
+        "托福",
+        "考研",
+        "CET6"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "spectator",
+      "ipa": "/ˈspɛkteɪtɚ/",
+      "pos": "n.",
+      "meaning": "观众；旁观者",
+      "root": "spect = 看",
+      "root_parts": [
+        {
+          "part": "-spect-",
+          "meaning": "看"
+        },
+        {
+          "part": "-ator",
+          "meaning": "做…的人"
+        }
+      ],
+      "root_note": "spect（看）+ ator（人）→ 在旁观看的人 → 观众。",
+      "phrase": "A spectator shouted loudly from the back row.",
+      "phrase_ipa": "/ə ˈspɛkteɪtɚ ˈʃaʊtəd ˈlaʊdli frəm ðə bæk roʊ/",
+      "phrase_cn": "一位观众在后排大声喊叫。",
+      "level": "CET6",
+      "root_family": "spect",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "sequence",
+      "ipa": "/ˈsikwəns/",
+      "pos": "n.",
+      "meaning": "顺序；一系列",
+      "root": "sequ = 跟随",
+      "root_parts": [
+        {
+          "part": "sequ-",
+          "meaning": "跟随"
+        },
+        {
+          "part": "-ence",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "sequ（跟随）+ ence（名词）→ 一个跟着一个排下去 → 顺序。",
+      "phrase": "Follow the steps in the correct sequence.",
+      "phrase_ipa": "/ˈfɑloʊ ðə stɛps ɪn ðə kɚˈɛkt ˈsikwəns/",
+      "phrase_cn": "请按正确的顺序执行这些步骤。",
+      "level": "CET6",
+      "root_family": "sequ/secut",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福",
+        "CET6"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "imply",
+      "ipa": "/ɪmˈplaɪ/",
+      "pos": "v.",
+      "meaning": "暗示；意味着",
+      "root": "ply = 折叠",
+      "root_parts": [
+        {
+          "part": "im-",
+          "meaning": "向内"
+        },
+        {
+          "part": "-ply-",
+          "meaning": "折叠"
+        }
+      ],
+      "root_note": "im（向内）+ ply（折叠）→ 话里有话折在里面 → 暗示。",
+      "phrase": "Her silence seemed to imply consent.",
+      "phrase_ipa": "/hɚ ˈsaɪləns simd tə ɪmˈplaɪ kənˈsɛnt/",
+      "phrase_cn": "她的沉默似乎暗示同意。",
+      "level": "考研",
+      "root_family": "ply",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    },
+    {
+      "word": "cardiology",
+      "ipa": "/ˌkɑrdiˈɑlədʒi/",
+      "pos": "n.",
+      "meaning": "心脏病学；心血管科",
+      "root": "cardi = 心",
+      "root_parts": [
+        {
+          "part": "cardi-",
+          "meaning": "心"
+        },
+        {
+          "part": "-logy",
+          "meaning": "学科"
+        }
+      ],
+      "root_note": "cardi（心）+ logy（学科）→ 研究心脏的学科 → 心脏病学。",
+      "phrase": "He specializes in cardiology at the clinic.",
+      "phrase_ipa": "/hi ˈspɛʃəˌlaɪzəz ɪn ˌkɑrdiˈɑlədʒi ət ðə ˈklɪnɪk/",
+      "phrase_cn": "他在诊所专攻心脏病学。",
+      "level": "雅思",
+      "root_family": "cardi",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 7
+    }
+  ]
+}
