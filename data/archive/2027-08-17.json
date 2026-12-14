@@ -1,6 +1,6 @@
 {
   "date": "2027-08-17",
-  "issue": 246,
+  "issue": 247,
   "date_cn": "8月17日",
   "weekday": "周二",
   "site_url": "https://github.com/albertaor/wechat-daily-words/",
@@ -9,28 +9,10 @@
   "review_count": 20,
   "words": [
     {
-      "word": "unsanitary",
-      "ipa": "/ʌn'sænətɛri/",
+      "word": "chilly",
+      "ipa": "/'tʃɪli/",
       "pos": "n.",
-      "meaning": "不卫生的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "雅思",
-      "root_family": "base:unsanitary",
-      "exam_tags": [
-        "雅思"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "inflate",
-      "ipa": "/ɪn'flet/",
-      "pos": "n.",
-      "meaning": "充气， 膨胀； 鼓吹， 吹捧； 涨价",
+      "meaning": "寒冷的； 冷淡的， 不友好的",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -38,91 +20,17 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "托福",
-      "root_family": "base:inflate",
-      "exam_tags": [
-        "托福",
-        "雅思"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "solar-powered",
-      "ipa": "/'səulə,pauəd/",
-      "pos": "n.",
-      "meaning": "由太阳能驱动的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "雅思",
-      "root_family": "base:solar-powered",
-      "exam_tags": [
-        "雅思"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "inheritance",
-      "ipa": "/ɪn'hɛrɪtəns/",
-      "pos": "n.",
-      "meaning": "遗产， 继承物； 继承； 遗传",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:inheritance",
-      "exam_tags": [
-        "托福",
-        "雅思"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "speckle",
-      "ipa": "/'spɛkl/",
-      "pos": "n.",
-      "meaning": "弄上斑点；点缀；斑点； 色斑",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:speckle",
+      "root_family": "base:chilly",
       "exam_tags": [
         "托福"
       ],
       "content_status": "basic"
     },
     {
-      "word": "psychological",
-      "ipa": "/,saɪkə'lɑdʒɪkl/",
-      "pos": "adj.",
-      "meaning": "心理的 (adj.)",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "CET6",
-      "root_family": "base:psychological",
-      "exam_tags": [
-        "CET6"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "monumental",
-      "ipa": "/,mɑnju'mɛntl/",
+      "word": "gravitational",
+      "ipa": "/,ɡrævɪ'teʃənl/",
       "pos": "n.",
-      "meaning": "纪念碑的； 不朽的",
+      "meaning": "重力的， 万有引力的",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -130,72 +38,17 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "托福",
-      "root_family": "base:monumental",
+      "root_family": "base:gravitational",
       "exam_tags": [
-        "托福",
-        "雅思"
+        "托福"
       ],
       "content_status": "basic"
     },
     {
-      "word": "unblemished",
-      "ipa": "/ʌn'blɛmɪʃt/",
+      "word": "smirk",
+      "ipa": "/smɝk/",
       "pos": "n.",
-      "meaning": "无瑕疵的， 完好的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "雅思",
-      "root_family": "base:unblemished",
-      "exam_tags": [
-        "雅思"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "modesty",
-      "ipa": "/'mɑdəsti/",
-      "pos": "n.",
-      "meaning": "谦虚 (n.)",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "CET6",
-      "root_family": "base:modesty",
-      "exam_tags": [
-        "CET6"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "discerning",
-      "ipa": "/dɪ'sɝnɪŋ/",
-      "pos": "n.",
-      "meaning": "有识别力的， 眼光敏锐的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "雅思",
-      "root_family": "base:discerning",
-      "exam_tags": [
-        "雅思"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "exhort",
-      "ipa": "/ɪɡ'zɔrt/",
-      "pos": "n.",
-      "meaning": "劝告， 规劝， 告诫",
+      "meaning": "假笑， 得意地笑",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -203,17 +56,53 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "托福",
-      "root_family": "base:exhort",
+      "root_family": "base:smirk",
       "exam_tags": [
         "托福"
       ],
       "content_status": "basic"
     },
     {
-      "word": "premature",
-      "ipa": "/,primə'tʃʊr/",
-      "pos": "adj.",
-      "meaning": "比预期时间早的； 不成熟的， 仓促的 (adj.)",
+      "word": "absorption",
+      "ipa": "/əbˈsɔrpʃən, -ˈzɔrp-/",
+      "pos": "n.",
+      "meaning": "吸收； 全神贯注， 专心致志",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:absorption",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "audacious",
+      "ipa": "/ɔ'deʃəs/",
+      "pos": "n.",
+      "meaning": "大胆的； 有冒险精神的； 鲁莽的； 厚颜无耻的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:audacious",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "paralysis",
+      "ipa": "/pə'ræləsɪs/",
+      "pos": "n.",
+      "meaning": "麻痹， 瘫痪， 中风； 无能， 无力 (n.)",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -221,26 +110,7 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "CET6",
-      "root_family": "base:premature",
-      "exam_tags": [
-        "CET6",
-        "托福"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "brood",
-      "ipa": "/brud/",
-      "pos": "vi.",
-      "meaning": "沉思，考虑；孵蛋 (vi.)；一窝； 全体孩子 (n.)",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "CET6",
-      "root_family": "base:brood",
+      "root_family": "base:paralysis",
       "exam_tags": [
         "CET6",
         "雅思"
@@ -248,10 +118,10 @@
       "content_status": "basic"
     },
     {
-      "word": "diversify",
-      "ipa": "/daɪˈvɜrsəˌfaɪ/",
+      "word": "suborn",
+      "ipa": "/sə'bɔrn/",
       "pos": "n.",
-      "meaning": "多样化， 不同",
+      "meaning": "收买， 买通， 唆使",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -259,36 +129,17 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "托福",
-      "root_family": "base:diversify",
-      "exam_tags": [
-        "托福",
-        "雅思"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "ambush",
-      "ipa": "/'æmbʊʃ/",
-      "pos": "n.",
-      "meaning": "埋伏， 伏击",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:ambush",
+      "root_family": "base:suborn",
       "exam_tags": [
         "托福"
       ],
       "content_status": "basic"
     },
     {
-      "word": "burgeon",
-      "ipa": "/'bɝdʒən/",
+      "word": "preoccupation",
+      "ipa": "/prɪ,ɑkju'peʃən/",
       "pos": "n.",
-      "meaning": "迅速成长， 发展",
+      "meaning": "主要考虑因素； 全神贯注",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -296,7 +147,133 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "托福",
-      "root_family": "base:burgeon",
+      "root_family": "base:preoccupation",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "molecular",
+      "ipa": "/mə'lɛkjəlɚ/",
+      "pos": "n.",
+      "meaning": "分子的； 摩尔的； 由分子组成的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:molecular",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "kiln",
+      "ipa": "/kɪln/",
+      "pos": "n.",
+      "meaning": "窑， 炉",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:kiln",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "seasoning",
+      "ipa": "/'sizənɪŋ/",
+      "pos": "n.",
+      "meaning": "调味品， 调料",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:seasoning",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "obligate",
+      "ipa": "/'ɑblɪ,ɡeɪt/",
+      "pos": "n.",
+      "meaning": "使负义务， 强迫",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:obligate",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "sluggish",
+      "ipa": "/'slʌɡɪʃ/",
+      "pos": "n.",
+      "meaning": "行动迟缓的； 不活泼的； 无精打采的， 怠惰的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:sluggish",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "labyrinth",
+      "ipa": "/'læbərɪnθ/",
+      "pos": "n.",
+      "meaning": "迷宫； 错综复杂的事件",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:labyrinth",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "smear",
+      "ipa": "/smɪr/",
+      "pos": "n.",
+      "meaning": "胡乱涂抹；弄脏；诽谤，诋毁；污迹， 污斑； 诽谤， 诋毁； 涂片",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:smear",
       "exam_tags": [
         "托福",
         "雅思"
@@ -304,10 +281,10 @@
       "content_status": "basic"
     },
     {
-      "word": "aggravation",
-      "ipa": "/,ægrə'veʃən/",
+      "word": "narrator",
+      "ipa": "/næ'retɚ/",
       "pos": "n.",
-      "meaning": "加重； 恶化； 愤怒， 恼怒",
+      "meaning": "讲述者， 叙述者",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -315,17 +292,17 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "雅思",
-      "root_family": "base:aggravation",
+      "root_family": "base:narrator",
       "exam_tags": [
         "雅思"
       ],
       "content_status": "basic"
     },
     {
-      "word": "spatial",
-      "ipa": "/'speʃl/",
+      "word": "embellish",
+      "ipa": "/im'beliʃ/",
       "pos": "n.",
-      "meaning": "空间的",
+      "meaning": "装饰； 对…添枝加叶， 渲染",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -333,53 +310,17 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "托福",
-      "root_family": "base:spatial",
+      "root_family": "base:embellish",
       "exam_tags": [
         "托福"
       ],
       "content_status": "basic"
     },
     {
-      "word": "glaze",
-      "ipa": "/ɡlez/",
+      "word": "mite",
+      "ipa": "/maɪt/",
       "pos": "n.",
-      "meaning": "上釉； 给…装玻璃；釉料；糖浆",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:glaze",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "stylized",
-      "ipa": "/'stailaizd/",
-      "pos": "n.",
-      "meaning": "非写实的； 程式化的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:stylized",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "supersede",
-      "ipa": "/,supɚ'sid/",
-      "pos": "n.",
-      "meaning": "代替， 取代",
+      "meaning": "极小量； 螨虫",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -387,17 +328,35 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "雅思",
-      "root_family": "base:supersede",
+      "root_family": "base:mite",
       "exam_tags": [
         "雅思"
       ],
       "content_status": "basic"
     },
     {
-      "word": "vibrant",
-      "ipa": "/'vaɪbrənt/",
+      "word": "tutorial",
+      "ipa": "/tu'tɔrɪəl/",
       "pos": "n.",
-      "meaning": "振动的； 活泼的， 充满生气的",
+      "meaning": "大学导师的辅导课；",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:tutorial",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "corona",
+      "ipa": "/kə'ronə/",
+      "pos": "n.",
+      "meaning": "日冕， 日华； 光环",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -405,7 +364,79 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "托福",
-      "root_family": "base:vibrant",
+      "root_family": "base:corona",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "delirium",
+      "ipa": "/dɪ'lɪrɪəm/",
+      "pos": "n.",
+      "meaning": "精神错乱， 神志失常",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:delirium",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "collateral",
+      "ipa": "/kə'lætərəl/",
+      "pos": "n.",
+      "meaning": "并行的； 间接的， 附带的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:collateral",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "treatise",
+      "ipa": "/'tritɪs/",
+      "pos": "n.",
+      "meaning": "论文； 专著",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:treatise",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "censor",
+      "ipa": "/'sɛnsɚ/",
+      "pos": "n.",
+      "meaning": "审查员；审查， 检查",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:censor",
       "exam_tags": [
         "托福",
         "雅思"
@@ -413,47 +444,46 @@
       "content_status": "basic"
     },
     {
-      "word": "renown",
-      "ipa": "/rɪ'naʊn/",
+      "word": "alight",
+      "ipa": "/ə'laɪt/",
       "pos": "n.",
-      "meaning": "名望， 声誉",
+      "meaning": "燃烧的；〔鸟或虫等〕飞落",
       "root": "",
       "root_parts": [],
       "root_note": "",
       "phrase": "",
       "phrase_ipa": "",
       "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:renown",
+      "level": "雅思",
+      "root_family": "base:alight",
       "exam_tags": [
-        "托福"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "foil",
-      "ipa": "/fɔɪl/",
-      "pos": "n.",
-      "meaning": "箔，金属薄片；陪衬，衬托 (n.)；挫败， 使受挫折 (vt.)",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "CET6",
-      "root_family": "base:foil",
-      "exam_tags": [
-        "CET6",
         "雅思"
       ],
       "content_status": "basic"
     },
     {
-      "word": "rejuvenate",
-      "ipa": "/rɪ'dʒuvənet/",
+      "word": "slouch",
+      "ipa": "/slaʊtʃ/",
       "pos": "n.",
-      "meaning": "使年轻； 使恢复活力",
+      "meaning": "懒散地站； 低头垂肩地站",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:slouch",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "virtuous",
+      "ipa": "/'vɝtʃuəs/",
+      "pos": "n.",
+      "meaning": "有道德的， 品行端正的， 品德高的； 〈贬〉自命清高的， 自以为是的",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -461,17 +491,54 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "托福",
-      "root_family": "base:rejuvenate",
+      "root_family": "base:virtuous",
+      "exam_tags": [
+        "托福",
+        "雅思"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "disruptive",
+      "ipa": "/dɪs'rʌptɪv/",
+      "pos": "n.",
+      "meaning": "制造混乱的； 分裂性的； 破坏性的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:disruptive",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic"
+    },
+    {
+      "word": "sequoia",
+      "ipa": "/sɪ'kwɔɪə/",
+      "pos": "n.",
+      "meaning": "美洲杉， 红杉",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:sequoia",
       "exam_tags": [
         "托福"
       ],
       "content_status": "basic"
     },
     {
-      "word": "photodissociation",
-      "ipa": "/,fotodɪ,sosi'eʃɪn/",
+      "word": "giraffe",
+      "ipa": "/dʒəˈræf/",
       "pos": "n.",
-      "meaning": "光解",
+      "meaning": "长颈鹿",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -479,79 +546,7 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "托福",
-      "root_family": "base:photodissociation",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "mound",
-      "ipa": "/maʊnd/",
-      "pos": "n.",
-      "meaning": "土墩， 土丘； 堆， 垛",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:mound",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "cipher",
-      "ipa": "/'saɪfɚ/",
-      "pos": "n.",
-      "meaning": "密码， 暗号",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:cipher",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "dent",
-      "ipa": "/dɛnt/",
-      "pos": "n.",
-      "meaning": "使凹下；挫伤，损害；缺口， 凹痕",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:dent",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "basic"
-    },
-    {
-      "word": "entrench",
-      "ipa": "/ɪn'trɛntʃ/",
-      "pos": "n.",
-      "meaning": "使根深蒂固， 牢固确立",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:entrench",
+      "root_family": "base:giraffe",
       "exam_tags": [
         "托福"
       ],
@@ -560,10 +555,10 @@
   ],
   "reviews": [
     {
-      "word": "insecure",
-      "ipa": "/,ɪnsɪ'kjʊr/",
+      "word": "unaware",
+      "ipa": "/,ʌnə'wɛr/",
       "pos": "n.",
-      "meaning": "不安全的， 不可靠的",
+      "meaning": "未意识到的",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -571,7 +566,7 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "雅思",
-      "root_family": "base:insecure",
+      "root_family": "base:unaware",
       "exam_tags": [
         "雅思"
       ],
@@ -579,68 +574,10 @@
       "review_interval": 15
     },
     {
-      "word": "creation",
-      "ipa": "/krɪ'eʃən/",
+      "word": "newsletter",
+      "ipa": "/'nuzlɛtɚ/",
       "pos": "n.",
-      "meaning": "创造， 创建； 创造的作品， 产物； 宇宙， 天地万物 (n.)",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "CET6",
-      "root_family": "base:creation",
-      "exam_tags": [
-        "CET6",
-        "雅思"
-      ],
-      "content_status": "basic",
-      "review_interval": 15
-    },
-    {
-      "word": "wheelchair",
-      "ipa": "/'wiltʃɛr/",
-      "pos": "n.",
-      "meaning": "轮椅",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "雅思",
-      "root_family": "base:wheelchair",
-      "exam_tags": [
-        "雅思"
-      ],
-      "content_status": "basic",
-      "review_interval": 15
-    },
-    {
-      "word": "disappointing",
-      "ipa": "/,dɪsə'pɔɪntɪŋ/",
-      "pos": "n.",
-      "meaning": "令人失望的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "雅思",
-      "root_family": "base:disappointing",
-      "exam_tags": [
-        "雅思"
-      ],
-      "content_status": "basic",
-      "review_interval": 15
-    },
-    {
-      "word": "unconsolidated",
-      "ipa": "/'ʌnkən'sɔlideitid/",
-      "pos": "n.",
-      "meaning": "松散的， 疏松的",
+      "meaning": "时事通讯",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -648,159 +585,7 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "托福",
-      "root_family": "base:unconsolidated",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "basic",
-      "review_interval": 15
-    },
-    {
-      "word": "crowded",
-      "ipa": "/'kraʊdɪd/",
-      "pos": "n.",
-      "meaning": "拥挤的； 塞满的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "雅思",
-      "root_family": "base:crowded",
-      "exam_tags": [
-        "雅思"
-      ],
-      "content_status": "basic",
-      "review_interval": 15
-    },
-    {
-      "word": "offense",
-      "ipa": "/ə'fɛns/",
-      "pos": "n.",
-      "meaning": "犯规， 违法行为； 冒犯， 得罪 (n.)",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "CET6",
-      "root_family": "base:offense",
-      "exam_tags": [
-        "CET6"
-      ],
-      "content_status": "basic",
-      "review_interval": 15
-    },
-    {
-      "word": "sled",
-      "ipa": "/slɛd/",
-      "pos": "n.",
-      "meaning": "乘雪橇， 用雪橇运；雪橇；摘棉机",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:sled",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "basic",
-      "review_interval": 15
-    },
-    {
-      "word": "abridge",
-      "ipa": "/ə'brɪdʒ/",
-      "pos": "n.",
-      "meaning": "缩短， 删节， 节略， 精简",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:abridge",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "basic",
-      "review_interval": 15
-    },
-    {
-      "word": "reef",
-      "ipa": "/rif/",
-      "pos": "n.",
-      "meaning": "礁， 暗礁",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:reef",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "basic",
-      "review_interval": 15
-    },
-    {
-      "word": "restriction",
-      "ipa": "/rɪ'strɪkʃən/",
-      "pos": "n.",
-      "meaning": "限制， 约束",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "雅思",
-      "root_family": "base:restriction",
-      "exam_tags": [
-        "雅思"
-      ],
-      "content_status": "basic",
-      "review_interval": 15
-    },
-    {
-      "word": "hitch",
-      "ipa": "/hɪtʃ/",
-      "pos": "n.",
-      "meaning": "搭便车；提起，拉起；拴住；故障， 障碍",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:hitch",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "basic",
-      "review_interval": 15
-    },
-    {
-      "word": "coral",
-      "ipa": "/'kɔrəl/",
-      "pos": "n.",
-      "meaning": "珊瑚色的， 红色的；珊瑚",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:coral",
+      "root_family": "base:newsletter",
       "exam_tags": [
         "托福",
         "雅思"
@@ -809,29 +594,10 @@
       "review_interval": 15
     },
     {
-      "word": "populace",
-      "ipa": "/'pɑpjələs/",
+      "word": "pendant",
+      "ipa": "/'pɛndənt/",
       "pos": "n.",
-      "meaning": "人口， 全体居民； 平民， 大众",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "雅思",
-      "root_family": "base:populace",
-      "exam_tags": [
-        "雅思"
-      ],
-      "content_status": "basic",
-      "review_interval": 15
-    },
-    {
-      "word": "scuba",
-      "ipa": "/'skjʊbə/",
-      "pos": "n.",
-      "meaning": "水中呼吸器， 水肺",
+      "meaning": "垂饰， 下垂物",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -839,7 +605,7 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "托福",
-      "root_family": "base:scuba",
+      "root_family": "base:pendant",
       "exam_tags": [
         "托福"
       ],
@@ -847,10 +613,10 @@
       "review_interval": 15
     },
     {
-      "word": "gorilla",
-      "ipa": "/ɡə'rɪlə/",
+      "word": "scroll",
+      "ipa": "/skrol/",
       "pos": "n.",
-      "meaning": "大猩猩",
+      "meaning": "卷轴； 纸卷， 画卷； 名册",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -858,7 +624,140 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "托福",
-      "root_family": "base:gorilla",
+      "root_family": "base:scroll",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "utensil",
+      "ipa": "/jʊ'tɛnsl/",
+      "pos": "n.",
+      "meaning": "用具； 器皿",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:utensil",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "mediocre",
+      "ipa": "/,midɪ'okɚ/",
+      "pos": "n.",
+      "meaning": "平庸的， 平凡的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:mediocre",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "forgo",
+      "ipa": "/fɔr'ɡo/",
+      "pos": "n.",
+      "meaning": "放弃， 抛弃； 作罢",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:forgo",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "plow",
+      "ipa": "/plaʊ/",
+      "pos": "n.",
+      "meaning": "耕田， 犁田， 耕作；犁",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:plow",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "crippling",
+      "ipa": "/'krɪplɪŋ/",
+      "pos": "n.",
+      "meaning": "令人震惊的； 严重损害身体的； 极其有害的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:crippling",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "endeavour",
+      "ipa": "/ɪndɛvəʳ/",
+      "pos": "n.",
+      "meaning": "努力， 尽力； 尝试",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:endeavour",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "venomous",
+      "ipa": "/'vɛnəməs/",
+      "pos": "n.",
+      "meaning": "有毒的， 分泌毒液的； 恶意的， 狠毒的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:venomous",
       "exam_tags": [
         "托福",
         "雅思"
@@ -867,10 +766,10 @@
       "review_interval": 15
     },
     {
-      "word": "generative",
-      "ipa": "/'dʒɛnərətɪv/",
+      "word": "cavort",
+      "ipa": "/kəˈvɔrt/",
       "pos": "n.",
-      "meaning": "生殖的， 生产的； 有生产能力的",
+      "meaning": "欢跃， 跳跃； 嬉戏",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -878,7 +777,7 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "雅思",
-      "root_family": "base:generative",
+      "root_family": "base:cavort",
       "exam_tags": [
         "雅思"
       ],
@@ -886,10 +785,10 @@
       "review_interval": 15
     },
     {
-      "word": "obituary",
-      "ipa": "/o'bɪtʃuɛri/",
+      "word": "odorous",
+      "ipa": "/'odərəs/",
       "pos": "n.",
-      "meaning": "讣闻， 讣告",
+      "meaning": "有气味的， 难闻的； 香的， 芬芳的",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -897,7 +796,7 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "托福",
-      "root_family": "base:obituary",
+      "root_family": "base:odorous",
       "exam_tags": [
         "托福"
       ],
@@ -905,29 +804,10 @@
       "review_interval": 15
     },
     {
-      "word": "vogue",
-      "ipa": "/voɡ/",
-      "pos": "n.",
-      "meaning": "流行的， 时髦的；时尚，风气，流行",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "",
-      "phrase_ipa": "",
-      "phrase_cn": "",
-      "level": "托福",
-      "root_family": "base:vogue",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "basic",
-      "review_interval": 15
-    },
-    {
-      "word": "intensify",
-      "ipa": "/ɪn'tɛnsɪfaɪ/",
-      "pos": "v.",
-      "meaning": "增强， 加剧 (v.)",
+      "word": "afflict",
+      "ipa": "/ə'flɪkt/",
+      "pos": "vt.",
+      "meaning": "使苦恼， 折磨 (vt.)",
       "root": "",
       "root_parts": [],
       "root_note": "",
@@ -935,10 +815,126 @@
       "phrase_ipa": "",
       "phrase_cn": "",
       "level": "CET6",
-      "root_family": "base:intensify",
+      "root_family": "base:afflict",
       "exam_tags": [
         "CET6",
+        "托福",
         "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "explorer",
+      "ipa": "/ɪk'splɔrɚ/",
+      "pos": "n.",
+      "meaning": "勘探者， 探险者",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:explorer",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "synthetic",
+      "ipa": "/sɪn'θɛtɪk/",
+      "pos": "n.",
+      "meaning": "合成的，综合的；人造的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:synthetic",
+      "exam_tags": [
+        "托福",
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "lasting",
+      "ipa": "/'læstɪŋ/",
+      "pos": "n.",
+      "meaning": "持久的， 永久的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:lasting",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "rationality",
+      "ipa": "/,ræʃən'æləti/",
+      "pos": "n.",
+      "meaning": "理性； 合理性",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:rationality",
+      "exam_tags": [
+        "托福"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "necessarily",
+      "ipa": "/,nɛsə'sɛrəli/",
+      "pos": "n.",
+      "meaning": "必要地； 必然地",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "雅思",
+      "root_family": "base:necessarily",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "basic",
+      "review_interval": 15
+    },
+    {
+      "word": "syntactic",
+      "ipa": "/sɪn'tæktɪk/",
+      "pos": "n.",
+      "meaning": "句法的； 按照句法的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "",
+      "phrase_ipa": "",
+      "phrase_cn": "",
+      "level": "托福",
+      "root_family": "base:syntactic",
+      "exam_tags": [
+        "托福"
       ],
       "content_status": "basic",
       "review_interval": 15

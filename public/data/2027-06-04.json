@@ -1,6 +1,6 @@
 {
   "date": "2027-06-04",
-  "issue": 172,
+  "issue": 173,
   "date_cn": "6月4日",
   "weekday": "周五",
   "site_url": "https://github.com/albertaor/wechat-daily-words/",
@@ -9,36 +9,92 @@
   "review_count": 20,
   "words": [
     {
-      "word": "directly",
-      "ipa": "/dɚˈɛktli/",
+      "word": "chest",
+      "ipa": "/tʃɛst/",
       "pos": "n.",
-      "meaning": "直接地",
+      "meaning": "胸",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "But by utilising the natural curiosity of the general public it is possible to overcome many of these challenges by engaging non-scientists directly in the research process.",
-      "phrase_ipa": "",
-      "phrase_cn": "但通过利用公众与生俱来的好奇心，让非科学家直接参与研究过程，就有可能克服其中的许多挑战。",
+      "phrase": "And stay alert to serious symptoms, such as chest pain or pressure, severe shortness of breath or dizziness, or faintness, and seek medical attention immediately.",
+      "phrase_ipa": "/ənd steɪ əˈlɝt tə ˈsɪriəs ˈsɪmptəmz sʌtʃ əz tʃɛst peɪn ɚ ˈprɛʃɚ səˈvɪr ˈʃɔrtnəs əv brɛθ ɚ ˈdɪzinəs ɚ ˈfeɪntnəs ənd sik ˈmɛdəkəl əˈtɛnʃən ɪˈmidiətli/",
+      "phrase_cn": "并且要对严重症状保持警惕，如胸痛或胸部压迫感、严重气短或头晕，或昏厥，并立即就医。",
       "level": "考研",
-      "root_family": "base:directly",
+      "root_family": "base:chest",
+      "exam_tags": [
+        "考研",
+        "雅思"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "someone",
+      "ipa": "/ˈsʌmwʌn/",
+      "pos": "n.",
+      "meaning": "某人",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Once someone starts to help, perhaps they will take over, or get a credit for your early efforts.",
+      "phrase_ipa": "/wʌns ˈsʌmwʌn stɑrts tə hɛlp pɚˈhæps ðeɪ wɪl teɪk ˈoʊvɚ ɚ ɡɛt ə ˈkrɛdət fɚ jɔr ˈɝli ˈɛfɚts/",
+      "phrase_cn": "一旦有人开始帮忙，也许他们会接手，或者把你早期的努力归功于自己。",
+      "level": "考研",
+      "root_family": "base:someone",
       "exam_tags": [
         "考研"
       ],
       "content_status": "partial"
     },
     {
-      "word": "amplify",
-      "ipa": "/ˈæmpləˌfaɪ/",
+      "word": "rush",
+      "ipa": "/rʌʃ/",
       "pos": "n.",
-      "meaning": "扩大",
+      "meaning": "冲",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "It was not until the mid-1980s, when amplifying age and sex differences became a dominant children’s marketing strategy, that pink fully came into its own, when it began to seem inherently attractive to girls, part of what defined them as female …",
-      "phrase_ipa": "/ɪt wɑz nɑt ənˈtɪl ðə mɪd ɛs wɛn ˈæmpləˌfaɪɪŋ eɪdʒ ənd sɛks ˈdɪfɚənsɪz bɪˈkeɪm ə ˈdɑmənənt ˈtʃɪldrənz ˈmɑrkətɪŋ ˈstrætədʒi ðæt pɪŋk ˈfʊli keɪm ɪnˈtu ɪts oʊn wɛn ɪt bɪˈɡæn tə sim ɪnˈhɪrəntli əˈtræktɪv tə ɡɝlz pɑrt əv wʌt dɪˈfaɪnd ðɛm əz ˈfimeɪl/",
-      "phrase_cn": "直到20世纪80年代中期，放大年龄和性别差异成为儿童营销的主导策略，粉色才真正流行起来，那时它开始显得对女孩有天然的吸引力，成为界定她们女性身份的一部分……",
+      "phrase": "The author thinks the present rush to put computers in the classroom is.",
+      "phrase_ipa": "/ði ˈɔθɚ θɪŋks ðə ˈprɛzənt rʌʃ tə pʊt kəmˈpjutɚz ɪn ðə ˈklæsrum ɪz/",
+      "phrase_cn": "作者认为目前急于将电脑引入课堂的做法是。",
       "level": "考研",
-      "root_family": "base:amplify",
+      "root_family": "base:rush",
+      "exam_tags": [
+        "考研",
+        "托福"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "write",
+      "ipa": "/raɪt/",
+      "pos": "n.",
+      "meaning": "写",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Read the following email from your classmate Paul and write him a reply.",
+      "phrase_ipa": "/rɛd ðə ˈfɑloʊɪŋ iˈmeɪl frəm jɔr ˈklæsmeɪt pɔl ənd raɪt hɪm ə rɪˈplaɪ/",
+      "phrase_cn": "阅读以下来自你同学保罗的电子邮件，并给他写一封回复。",
+      "level": "考研",
+      "root_family": "base:write",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "warrant",
+      "ipa": "/ˈwɔrənt/",
+      "pos": "n.",
+      "meaning": "保证、授权",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "In many cases, it would not be overly burdensome for authorities to obtain a warrant to search through phone contents.",
+      "phrase_ipa": "/ɪn ˈmɛni ˈkeɪsəz ɪt wʊd nɑt bi ˈoʊvɚli ˈbɝdənsəm fɚ əˈθɔrətiz tə əbˈteɪn ə ˈwɔrənt tə sɝtʃ θru foʊn ˈkɑntɛnts/",
+      "phrase_cn": "在许多情况下，当局获得搜查令以查阅手机内容并不会过于繁琐。",
+      "level": "考研",
+      "root_family": "base:warrant",
       "exam_tags": [
         "考研",
         "CET6",
@@ -48,76 +104,261 @@
       "content_status": "partial"
     },
     {
-      "word": "quiz",
-      "ipa": "/kwɪz/",
+      "word": "provide",
+      "ipa": "/prəˈvaɪd/",
       "pos": "n.",
-      "meaning": "小测验",
+      "meaning": "提供",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "The latter group made no effort to recall the information when quizzed on it later, because they knew they could find it on their computers.",
-      "phrase_ipa": "/ðə ˈlætɚ ɡrup meɪd noʊ ˈɛfɚt tə ˈrikɔl ði ˌɪnfɚˈmeɪʃən wɛn kwɪzd ɑn ɪt ˈleɪtɚ bɪˈkɔz ðeɪ nu ðeɪ kʊd faɪnd ɪt ɑn ðɛr kəmˈpjutɚz/",
-      "phrase_cn": "后一组在被问及这些信息时没有努力去回忆，因为他们知道自己可以在电脑上找到。",
+      "phrase": "Provide more support for productive tree planting.",
+      "phrase_ipa": "/prəˈvaɪd mɔr səˈpɔrt fɚ prəˈdʌktɪv tri ˈplæntɪŋ/",
+      "phrase_cn": "为生产性植树提供更多支持。",
       "level": "考研",
-      "root_family": "base:quiz",
+      "root_family": "base:provide",
       "exam_tags": [
-        "考研",
-        "托福"
+        "考研"
       ],
       "content_status": "partial"
     },
     {
-      "word": "ivory",
-      "ipa": "/ˈaɪvɚi/",
+      "word": "feature",
+      "ipa": "/ˈfitʃɚ/",
       "pos": "n.",
-      "meaning": "象牙",
+      "meaning": "特征、容貌、以……为特色",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "The outgoing members, whose four-year terms will expire a week after the April 18 primary election, received carved wooden elephants, complete with ivory tusks, to remember the state committee by.",
-      "phrase_ipa": "/ði ˈaʊtˌɡoʊɪŋ ˈmɛmbɚz huz fɔr-jɪr tɝmz wɪl ɪkˈspaɪr ə wik ˈæftɚ ði ˈeɪprəl ˈpraɪˌmɛri ɪˈlɛkʃən rəˈsivd kɑrvd ˈwʊdən ˈɛləfənts kəmˈplit wɪð ˈaɪvɚi tʌsks tə rɪˈmɛmbɚ ðə steɪt kəˈmɪti baɪ/",
-      "phrase_cn": "即将卸任的成员们收到了雕刻的木象，连象牙都一应俱全，让他们以此纪念州委员会。他们的四年任期将在4月18日初选一周后到期。",
+      "phrase": "According to Paragraph 2, sold media feature ______",
+      "phrase_ipa": "/əˈkɔrdɪŋ tə ˈpærəˌɡræf soʊld ˈmidiə ˈfitʃɚ/",
+      "phrase_cn": "根据第二段，付费媒体以______为特色",
       "level": "考研",
-      "root_family": "base:ivory",
+      "root_family": "base:feature",
       "exam_tags": [
         "考研",
         "CET6",
-        "托福"
+        "雅思"
       ],
       "content_status": "partial"
     },
     {
-      "word": "vaccine",
-      "ipa": "/vækˈsin/",
+      "word": "delicate",
+      "ipa": "/ˈdɛləkət/",
       "pos": "n.",
-      "meaning": "疫苗",
+      "meaning": "易碎的、精致的",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "Federal health officials released Tamiflu for children from the national stockpile and began taking orders from the states for the new swine flu vaccine.",
-      "phrase_ipa": "",
-      "phrase_cn": "联邦卫生官员从国家储备中发放儿童用达菲，并开始接受各州对新型猪流感疫苗的订购。",
+      "phrase": "in its early days the U.S. was confronted with delicate situations.",
+      "phrase_ipa": "/ɪn ɪts ˈɝli deɪz ði ju ɛs wɑz kənˈfrʌntəd wɪð ˈdɛləkət ˌsɪtʃuˈeɪʃənz/",
+      "phrase_cn": "在美国建国初期，它面临着微妙的局势。",
       "level": "考研",
-      "root_family": "base:vaccine",
+      "root_family": "base:delicate",
       "exam_tags": [
         "考研",
-        "托福"
+        "CET6",
+        "托福",
+        "雅思"
       ],
       "content_status": "partial"
     },
     {
-      "word": "scout",
-      "ipa": "/skaʊt/",
+      "word": "pursuit",
+      "ipa": "/pɚˈsut/",
       "pos": "n.",
-      "meaning": "侦察",
+      "meaning": "追求、追赶",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "The firm has applied for a 30-month extension to scout for oil outside its main development area, which includes the Mangala and Aishwariya fields where Cairn has previously announced major discoveries.",
-      "phrase_ipa": "",
-      "phrase_cn": "该公司已申请延长30个月，以在其主要开发区之外勘探石油，该主要开发区包括曼加拉和艾什瓦里亚油田，凯恩此前曾在那里宣布重大发现。",
+      "phrase": "So what’s the appeal of a long, sweaty day in pursuit of an elusive, fast-moving wild animal?",
+      "phrase_ipa": "/soʊ wʌts ði əˈpil əv ə lɔŋ ˈswɛti deɪ ɪn pɚˈsut əv ən ɪˈlusɪv fæst-ˈmuvɪŋ waɪld ˈænəməl/",
+      "phrase_cn": "那么，花上一整天汗流浃背地追逐一只难以捉摸、行动迅捷的野生动物，究竟有什么吸引力呢？",
       "level": "考研",
-      "root_family": "base:scout",
+      "root_family": "base:pursuit",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "托福",
+        "雅思"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "penny",
+      "ipa": "/ˈpɛni/",
+      "pos": "n.",
+      "meaning": "便士",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "The worthy residents of Stratford doubt that the theater adds a penny to their revenue.",
+      "phrase_ipa": "/ðə ˈwɝði ˈrɛzɪdənts əv ˈstrætfɚd daʊt ðæt ðə ˈθiətɚ ædz ə ˈpɛni tə ðɛr ˈrɛvəˌnu/",
+      "phrase_cn": "斯特拉特福德的体面居民们怀疑剧院给他们的收入增添了一分钱。",
+      "level": "考研",
+      "root_family": "base:penny",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "golden",
+      "ipa": "/ˈɡoʊldən/",
+      "pos": "n.",
+      "meaning": "金色的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "And William Sahlman of the Harvard Business School believes that people will look back on this period as “a golden age of business management in the United States.”",
+      "phrase_ipa": "/ənd ˈwɪljəm ˈsɑlmən əv ðə ˈhɑrvɚd ˈbɪznəs skul bɪˈlivz ðæt ˈpipəl wɪl lʊk bæk ɑn ðɪs ˈpɪriəd əz ə ˈɡoʊldən eɪdʒ əv ˈbɪznəs ˈmænədʒmənt ɪn ði juˈnaɪtəd steɪts/",
+      "phrase_cn": "哈佛商学院的威廉·萨尔曼认为，人们回顾这段时期时，会将其视为“美国企业管理的黄金时代”。",
+      "level": "考研",
+      "root_family": "base:golden",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "princess",
+      "ipa": "/ˈprɪnsɛs/",
+      "pos": "n.",
+      "meaning": "公主",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Princes and princesses have day-jobs and ride bicycles, not horses (or helicopters).",
+      "phrase_ipa": "/ˈprɪnsəz ənd ˈprɪnsɛsɪz hæv deɪ-dʒɑbz ənd raɪd ˈbaɪsɪkəlz nɑt ˈhɔrsəz ɚ ˈhɛlɪˌkɑptɚz/",
+      "phrase_cn": "王子和公主都有日常工作，骑自行车，而不是骑马（或乘直升机）。",
+      "level": "考研",
+      "root_family": "base:princess",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "slam",
+      "ipa": "/slæm/",
+      "pos": "n.",
+      "meaning": "满贯",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "In 2009 an old Russian craft slammed into a communications satellite, creating a cloud of hundreds of pieces of debris and putting other hardware at risk.",
+      "phrase_ipa": "/ɪn ən oʊld ˈrʌʃən kræft slæmd ɪnˈtu ə kəˌmjunəˈkeɪʃənz ˈsætəˌlaɪt kriˈeɪtɪŋ ə klaʊd əv ˈhʌndrədz əv ˈpisəz əv dəˈbri ənd ˈpʌtɪŋ ˈʌðɚ ˈhɑrdwɛr ət rɪsk/",
+      "phrase_cn": "2009年，一艘老旧的俄罗斯飞船撞上了一颗通信卫星，产生了一片由数百块碎片组成的碎片云，并使其他硬件面临风险。",
+      "level": "考研",
+      "root_family": "base:slam",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "defend",
+      "ipa": "/dɪˈfɛnd/",
+      "pos": "n.",
+      "meaning": "保卫、防守",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Without the ability to think critically, to defend their ideas and understand the ideas of others, they cannot fully participate in our democracy.",
+      "phrase_ipa": "/wɪˈθaʊt ði əˈbɪləti tə θɪŋk ˈkrɪtɪkəli tə dɪˈfɛnd ðɛr aɪˈdiəz ənd ˌʌndɚˈstænd ði aɪˈdiəz əv ˈʌðɚz ðeɪ ˈkænɑt ˈfʊli pɑrˈtɪsəˌpeɪt ɪn ˈaʊɚ dɪˈmɑkrəsi/",
+      "phrase_cn": "如果没有批判性思考、为自己的观点辩护以及理解他人观点的能力，他们就无法充分参与我们的民主。",
+      "level": "考研",
+      "root_family": "base:defend",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "police",
+      "ipa": "/pəˈlis/",
+      "pos": "n.",
+      "meaning": "警察",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Enough of the implications are discernable, even obvious, so that the justices can and should provide updated guidelines to police, lawyers and defendants.",
+      "phrase_ipa": "",
+      "phrase_cn": "足够的暗示是可辨别的，甚至是明显的，因此法官能够而且应当向警察、律师和被告提供更新的指导方针。",
+      "level": "考研",
+      "root_family": "base:police",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "sorry",
+      "ipa": "/ˈsɑri/",
+      "pos": "n.",
+      "meaning": "抱歉",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "“We’re really sorry he has become paralyzed, but helmets aren’t designed to prevent those kinds of injuries, ” says Nimmons.",
+      "phrase_ipa": "/wir ˈrɪli ˈsɑri hi hæz bɪˈkʌm ˈpɛrəˌlaɪzd bʌt ˈhɛlməts ˈɑrənt dɪˈzaɪnd tə prɪˈvɛnt ðoʊz kaɪndz əv ˈɪndʒɚiz sɛz ˈnɪmənz/",
+      "phrase_cn": "尼蒙斯说：“他瘫痪了我们真的很难过，但头盔并不是用来防止这类伤害的。”",
+      "level": "考研",
+      "root_family": "base:sorry",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "route",
+      "ipa": "/rut/",
+      "pos": "n.",
+      "meaning": "路线",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "The researchers are convinced that the elephants always know precisely where they are in relation to all the resources they need, and can therefore take shortcuts, as well as following familiar routes.",
+      "phrase_ipa": "/ðə ˈrisɚtʃɚz ɑr kənˈvɪnst ðæt ði ˈɛləfənts ˈɔlweɪz noʊ prɪˈsaɪsli wɛr ðeɪ ɑr ɪn riˈleɪʃən tə ɔl ðə ˈrisɔrsɪz ðeɪ nid ənd kən ˈðɛrfɔr teɪk ˈʃɔrtkʌts əz wɛl əz ˈfɑloʊɪŋ fəˈmɪljɚ ruts/",
+      "phrase_cn": "研究人员确信，大象总是准确知道自己相对于所需各种资源的位置，因此能够走捷径，也能沿熟悉的路线行进。",
+      "level": "考研",
+      "root_family": "base:route",
+      "exam_tags": [
+        "考研",
+        "雅思"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "rubber",
+      "ipa": "/ˈrʌbɚ/",
+      "pos": "n.",
+      "meaning": "橡胶",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "The birds can easily eat pieces of plastic or rubber bands and they can die,\" said Flack.",
+      "phrase_ipa": "/ðə bɝdz kən ˈizəli it ˈpisəz əv ˈplæstɪk ɚ ˈrʌbɚ bændz ənd ðeɪ kən daɪ sɛd flæk/",
+      "phrase_cn": "弗拉克说：“鸟类很容易吃到塑料碎片或橡皮筋，然后可能会死。”",
+      "level": "考研",
+      "root_family": "base:rubber",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "infrastructure",
+      "ipa": "/ˌɪnfrəˈstrʌktʃɚ/",
+      "pos": "n.",
+      "meaning": "基础设施",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Poorly maintained infrastructure.",
+      "phrase_ipa": "/ˈpurli meɪnˈteɪnd ˌɪnfrəˈstrʌktʃɚ/",
+      "phrase_cn": "维护不善的基础设施。",
+      "level": "考研",
+      "root_family": "base:infrastructure",
       "exam_tags": [
         "考研",
         "托福",
@@ -126,279 +367,59 @@
       "content_status": "partial"
     },
     {
-      "word": "nose",
-      "ipa": "/noʊz/",
+      "word": "ignore",
+      "ipa": "/ɪɡˈnɔr/",
       "pos": "n.",
-      "meaning": "鼻子",
+      "meaning": "忽视",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "The human nose is an underrated tool.",
-      "phrase_ipa": "/ðə ˈhjumən noʊz ɪz ən əndɚˈreɪtɪd tul/",
-      "phrase_cn": "人类的鼻子是一个被低估的工具。",
-      "level": "考研",
-      "root_family": "base:nose",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "outstanding",
-      "ipa": "/ˌaʊtˈstændɪŋ/",
-      "pos": "n.",
-      "meaning": "杰出的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Carême wanted to show to later generations that French chefs of his time were most outstanding in the world.",
-      "phrase_ipa": "/kɑr mi ˈwɑntəd tə ʃoʊ tə ˈleɪtɚ ˌdʒɛnɚˈeɪʃənz ðæt frɛntʃ ʃɛfs əv hɪz taɪm wɚ moʊst ˌaʊtˈstændɪŋ ɪn ðə wɝld/",
-      "phrase_cn": "卡雷姆想向后世表明，他那个时代的法国厨师是世界上最杰出的。",
-      "level": "考研",
-      "root_family": "base:outstanding",
-      "exam_tags": [
-        "考研",
-        "托福"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "half",
-      "ipa": "/hæf/",
-      "pos": "n.",
-      "meaning": "一半",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Not surprisingly, up to half of all doctoral students in English drop out before getting their degrees.",
-      "phrase_ipa": "/nɑt sɚˈpraɪzɪŋli ʌp tə hæf əv ɔl ˈdɑktɚəl ˈstudənts ɪn ˈɪŋɡlɪʃ drɑp aʊt bɪˈfɔr ˈɡɛtɪŋ ðɛr dɪˈɡriz/",
-      "phrase_cn": "毫不奇怪，多达一半的英语专业博士生在获得学位前退学。",
-      "level": "考研",
-      "root_family": "base:half",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "admission",
-      "ipa": "/ædˈmɪʃən/",
-      "pos": "n.",
-      "meaning": "允许进入、承认",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Even before Alan Greenspan's admission that America's red-hot economy is cooling, lots of working folks had already seen signs of the slowdown themselves.",
-      "phrase_ipa": "/ˈivɪn bɪˈfɔr ˈælən ˈɡrinspænz ædˈmɪʃən ðæt əˈmɛrəkəz rɛd-hɑt ɪˈkɑnəmi ɪz ˈkulɪŋ lɑts əv ˈwɝkɪŋ foʊks hæd ɔlˈrɛdi sin saɪnz əv ðə ˈsloʊdaʊn ðɛmˈsɛlvz/",
-      "phrase_cn": "甚至在艾伦·格林斯潘承认美国过热的经济正在降温之前，许多工薪阶层就已经自己看到了放缓的迹象。",
-      "level": "考研",
-      "root_family": "base:admission",
-      "exam_tags": [
-        "考研",
-        "托福",
-        "雅思"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "well",
-      "ipa": "/wɛl/",
-      "pos": "n.",
-      "meaning": "好、井、涌出",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "As well as thousands of attempts, it takes patience and fieldcraft to anticipate a butterfly’s likely flight-line — and catch it — in focus.",
+      "phrase": "this new generation of logicians and rationalists, more explanations for how the universe functioned were being made at a rate that the people could no longer ignore.",
       "phrase_ipa": "",
-      "phrase_cn": "除了数千次尝试之外，还需要耐心和野外技巧，才能预判蝴蝶可能的飞行路线——并清晰对焦地捕捉到它。",
+      "phrase_cn": "这一代新的逻辑学家和理性主义者，关于宇宙如何运作的解释正以人们无法再忽视的速度不断涌现。",
       "level": "考研",
-      "root_family": "base:well",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "immediate",
-      "ipa": "/ɪˈmidiət/",
-      "pos": "n.",
-      "meaning": "立即的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "The most immediate changes will be observed in skill level, strength and inches lost.",
-      "phrase_ipa": "/ðə moʊst ɪˈmidiət ˈtʃeɪndʒəz wɪl bi əbˈzɝvd ɪn skɪl ˈlɛvəl strɛŋkθ ənd ˈɪntʃəz lɔst/",
-      "phrase_cn": "最直接的变化将体现在技能水平、力量和减掉的英寸上。",
-      "level": "考研",
-      "root_family": "base:immediate",
+      "root_family": "base:ignore",
       "exam_tags": [
         "考研",
-        "托福"
+        "CET6",
+        "托福",
+        "雅思"
       ],
       "content_status": "partial"
     },
     {
-      "word": "tower",
-      "ipa": "/ˈtaʊɚ/",
+      "word": "lack",
+      "ipa": "/læk/",
       "pos": "n.",
-      "meaning": "塔",
+      "meaning": "缺乏",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "A string of accidents, including the partial collapse of a cooling tower in 2007 and the discovery of an underground pipe system leakage, raised serious questions about both Vermont Yankee’s safety and Entergy’s management – especially after the company made misleading statements about the …",
-      "phrase_ipa": "/ə strɪŋ əv ˈæksədənts ɪnˈkludɪŋ ðə ˈpɑrʃəl kəˈlæps əv ə ˈkulɪŋ ˈtaʊɚ ɪn ənd ðə dɪˈskʌvɚi əv ən ˈʌndɚˌɡraʊnd paɪp ˈsɪstəm ˈlikədʒ reɪzd ˈsɪriəs ˈkwɛstʃənz əˈbaʊt boʊθ vɚˈmɑnt ˈjæŋkiz ˈseɪfti ənd ˈɛntɚdʒi ˈmænədʒmənt əˈspɛʃli ˈæftɚ ðə ˈkʌmpəni meɪd mɪˈslidɪŋ ˈsteɪtmənts əˈbaʊt ðə/",
-      "phrase_cn": "一系列事故，包括2007年一座冷却塔的部分坍塌以及地下管道系统泄漏的发现，引发了人们对佛蒙特扬基核电站的安全和安特吉公司管理的严重质疑——尤其是在该公司对……作出误导性陈述之后",
+      "phrase": "lack localized alert-issuing criteria.",
+      "phrase_ipa": "/læk ˈloʊkəˌlaɪzd əˈlɝt-ˈɪʃuɪŋ kraɪˈtɪriə/",
+      "phrase_cn": "缺乏本地化的警报发布标准。",
       "level": "考研",
-      "root_family": "base:tower",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "male",
-      "ipa": "/meɪl/",
-      "pos": "n.",
-      "meaning": "男性、男性的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "In Cambodia, the choice of a spouse is a complex one for the young male.",
-      "phrase_ipa": "/ɪn ˌkæmˈboʊdiə ðə tʃɔɪs əv ə spaʊs ɪz ə ˈkɑmplɛks wʌn fɚ ðə jʌŋ meɪl/",
-      "phrase_cn": "在柬埔寨，择偶对年轻男性来说是一件复杂的事。",
-      "level": "考研",
-      "root_family": "base:male",
+      "root_family": "base:lack",
       "exam_tags": [
         "考研",
-        "托福"
+        "托福",
+        "雅思"
       ],
       "content_status": "partial"
     },
     {
-      "word": "jam",
-      "ipa": "/dʒæm/",
+      "word": "earthquake",
+      "ipa": "/ˈɝθkweɪk/",
       "pos": "n.",
-      "meaning": "拥堵、果酱",
+      "meaning": "地震",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "… too much can also harm our ability to form preferences. College students’ ratings of strawberry jams and college courses aligned better with experts’ opinions when the students weren’t asked to analyze their rationale. And people made car-buying decisions that were …",
-      "phrase_ipa": "/tu mʌtʃ kən ˈɔlsoʊ hɑrm ˈaʊɚ əˈbɪləti tə fɔrm ˈprɛfɚənsɪz ˈkɑlɪdʒ ˈstudənts ˈreɪtɪŋz əv ˈstrɔˌbɛri dʒæmz ənd ˈkɑlɪdʒ ˈkɔrsəz əˈlaɪnd ˈbɛtɚ wɪð ˈɛkspɚts əˈpɪnjənz wɛn ðə ˈstudənts ˈwɝənt æskt tə ˈænəˌlaɪz ðɛr ˌræʃəˈnæl ənd ˈpipəl meɪd kɑr-ˈbaɪɪŋ dɪˈsɪʒənz ðæt wɚ/",
-      "phrase_cn": "……过多也会损害我们形成偏好的能力。当大学生没有被要求分析自己的理由时，他们对草莓酱和大学课程的评分与专家的意见更为一致。而人们做出的购车决定……",
-      "level": "考研",
-      "root_family": "base:jam",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "kettle",
-      "ipa": "/ˈkɛtəl/",
-      "pos": "n.",
-      "meaning": "水壶",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "The kettle whistled on the stove.",
-      "phrase_ipa": "/ðə ˈkɛtəl ˈwɪsəld ɑn ðə stoʊv/",
-      "phrase_cn": "水壶在炉子上鸣响了。",
-      "level": "考研",
-      "root_family": "base:kettle",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "salesman",
-      "ipa": "/ˈseɪlzmən/",
-      "pos": "n.",
-      "meaning": "推销员",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Be a salesman",
-      "phrase_ipa": "/bi ə ˈseɪlzmən/",
-      "phrase_cn": "做一名推销员",
-      "level": "考研",
-      "root_family": "base:salesman",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "plastic",
-      "ipa": "/ˈplæstɪk/",
-      "pos": "n.",
-      "meaning": "塑料、可塑的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "The RHS thinks that plastic grass ______.",
+      "phrase": "Located in the southern Peloponnesian peninsula, Pavlopetri (the modern name of the site) emerged as a Neolithic settlement around 3500 B.C. This area of the Aegean Sea is prone to earthquakes and tsunamis, which caused the city to gradually sink.",
       "phrase_ipa": "",
-      "phrase_cn": "皇家园艺学会认为塑料草 ______。",
+      "phrase_cn": "位于伯罗奔尼撒半岛南部，帕夫洛佩特里（该遗址的现代名称）约在公元前3500年作为新石器时代定居点出现。爱琴海的这一区域易发生地震和海啸，这导致该城市逐渐下沉。",
       "level": "考研",
-      "root_family": "base:plastic",
-      "exam_tags": [
-        "考研",
-        "托福",
-        "雅思"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "noisy",
-      "ipa": "/ˈnɔɪzi/",
-      "pos": "n.",
-      "meaning": "嘈杂的、吵闹的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Shopping for food involved mud, noisy chickens, clouds of flies, nasty smells, bargaining, and getting short- changed.",
-      "phrase_ipa": "/ˈʃɑpɪŋ fɚ fud ɪnˈvɑlvd mʌd ˈnɔɪzi ˈtʃɪkənz klaʊdz əv flaɪz ˈnæsti smɛlz ˈbɑrɡɪnɪŋ ənd ˈɡɛtɪŋ ʃɔrt tʃeɪndʒd/",
-      "phrase_cn": "购买食物要面对泥泞、吵闹的鸡群、成群的苍蝇、难闻的气味、讨价还价，还有可能被少找零钱。",
-      "level": "考研",
-      "root_family": "base:noisy",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "anxious",
-      "ipa": "/ˈæŋkʃəs/",
-      "pos": "n.",
-      "meaning": "焦虑的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Strangers are inherently unfamiliar to us, so we are more likely to feel anxious when communicating with them compared with our friends and acquaintances.",
-      "phrase_ipa": "/ˈstreɪndʒɚz ɑr ɪnˈhɪrəntli ˌʌnfəˈmɪljɚ tə ʌs soʊ wi ɑr mɔr ˈlaɪkli tə fil ˈæŋkʃəs wɛn kəˈmjunəˌkeɪtɪŋ wɪð ðɛm kəmˈpɛrd wɪð ˈaʊɚ frɛndz ənd əˈkweɪntənsɪz/",
-      "phrase_cn": "陌生人对我们来说本质上是不熟悉的，因此与朋友和熟人相比，我们在与他们交流时更可能感到焦虑。",
-      "level": "考研",
-      "root_family": "base:anxious",
-      "exam_tags": [
-        "考研",
-        "托福",
-        "雅思"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "regarding",
-      "ipa": "/rəˈɡɑrdɪŋ/",
-      "pos": "n.",
-      "meaning": "关于",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Regarding Gilbert’s role in revitalizing the Philharmonic, the author feels ______",
-      "phrase_ipa": "/rəˈɡɑrdɪŋ ˈɡɪlbɚts roʊl ɪn riˈvaɪtəˌlaɪzɪŋ ðə ˌfɪlˌhɑrˈmɑnɪk ði ˈɔθɚ filz/",
-      "phrase_cn": "关于吉尔伯特在振兴爱乐乐团中所起的作用，作者认为______",
-      "level": "考研",
-      "root_family": "base:regarding",
+      "root_family": "base:earthquake",
       "exam_tags": [
         "考研",
         "雅思"
@@ -406,147 +427,18 @@
       "content_status": "partial"
     },
     {
-      "word": "lonely",
-      "ipa": "/ˈloʊnli/",
+      "word": "eagle",
+      "ipa": "/ˈiɡəl/",
       "pos": "n.",
-      "meaning": "孤独地",
+      "meaning": "鹰",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "Spending too much time on your own, not seeing others, can make you feel lonely and disconnected.",
-      "phrase_ipa": "/ˈspɛndɪŋ tu mʌtʃ taɪm ɑn jɔr oʊn nɑt ˈsiɪŋ ˈʌðɚz kən meɪk ju fil ˈloʊnli ənd ˌdɪskəˈnɛktɪd/",
-      "phrase_cn": "花太多时间独处、不与他人见面，会让你感到孤独和疏离。",
-      "level": "考研",
-      "root_family": "base:lonely",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "ash",
-      "ipa": "/æʃ/",
-      "pos": "n.",
-      "meaning": "灰",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "This was an attempt to recover the valuable nails, which could be reused after sifting the ashes.",
-      "phrase_ipa": "/ðɪs wɑz ən əˈtɛmpt tə rɪˈkʌvɚ ðə ˈvæljəbəl neɪlz wɪtʃ kʊd bi riˈuzd ˈæftɚ ˈsɪftɪŋ ði ˈæʃəz/",
-      "phrase_cn": "这是一次尝试回收有价值的钉子，这些钉子在筛除灰烬后可以重新使用。",
-      "level": "考研",
-      "root_family": "base:ash",
-      "exam_tags": [
-        "考研",
-        "雅思"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "toil",
-      "ipa": "/tɔɪl/",
-      "pos": "n.",
-      "meaning": "辛苦",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "These men wanted dogs, and the dogs they wanted were heavy dogs, with strong muscles by which to toil, and furry coats to protect them from the frost.",
-      "phrase_ipa": "/ðiz mɛn ˈwɑntəd dɑɡz ənd ðə dɑɡz ðeɪ ˈwɑntəd wɚ ˈhɛvi dɑɡz wɪð strɔŋ ˈmʌsəlz baɪ wɪtʃ tə tɔɪl ənd ˈfɝi koʊts tə prəˈtɛkt ðɛm frəm ðə frɔst/",
-      "phrase_cn": "这些人想要狗，而他们想要的狗是体格沉重的狗，有着强壮的肌肉可供劳作，还有毛茸茸的皮毛保护它们免受霜冻。",
-      "level": "考研",
-      "root_family": "base:toil",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "costly",
-      "ipa": "/ˈkɑstli/",
-      "pos": "n.",
-      "meaning": "昂贵的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Many of them instead become the kind of nuisance-lawsuit filer that makes the tort system a costly nightmare.",
-      "phrase_ipa": "/ˈmɛni əv ðɛm ɪnˈstɛd bɪˈkʌm ðə kaɪnd əv ˈnusəns-ˈlɔsut ˈfaɪlɚ ðæt meɪks ðə tɔrt ˈsɪstəm ə ˈkɑstli ˈnaɪtmɛr/",
-      "phrase_cn": "他们中的许多人反而成了那种提起滋扰性诉讼的人，使侵权制度成为一场代价高昂的噩梦。",
-      "level": "考研",
-      "root_family": "base:costly",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "stuff",
-      "ipa": "/stʌf/",
-      "pos": "n.",
-      "meaning": "东西、材料、填满",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "And supermarkets contain a lot of stuff.",
-      "phrase_ipa": "/ənd ˈsupɚˌmɑrkɪts kənˈteɪn ə lɑt əv stʌf/",
-      "phrase_cn": "而超市里有很多东西。",
-      "level": "考研",
-      "root_family": "base:stuff",
-      "exam_tags": [
-        "考研",
-        "托福",
-        "雅思"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "civilisation",
-      "ipa": "/ˌsɪvəlaɪˈzeɪʃn/",
-      "pos": "n.",
-      "meaning": "文明",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "The Gutenberg printing press transformed civilisation not by changing the nature of writing but by changing its cost—and it would have achieved little without a parallel collapse in the price of surfaces to write on, thanks to an often-overlooked technology …",
+      "phrase": "“I have seen whales, seals, fish, eagles, shorebirds and many other sea creatures in their natural habitat,” one survey participant wrote.",
       "phrase_ipa": "",
-      "phrase_cn": "古腾堡印刷机改变了文明，不是通过改变书写的本质，而是通过改变其成本——而且，要不是一种常被忽视的技术使书写表面的价格也同步暴跌，它本不会取得多大成就……",
+      "phrase_cn": "“我在它们的自然栖息地见过鲸鱼、海豹、鱼、鹰、鸻鹬类水鸟和许多其他海洋生物，”一位调查参与者写道。",
       "level": "考研",
-      "root_family": "base:civilisation",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "director",
-      "ipa": "/dɚˈɛktɚ/",
-      "pos": "n.",
-      "meaning": "指挥者",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "According to the researchers from Ohio University, after an outside director’s surprise departure, the firm is likely to ______.",
-      "phrase_ipa": "/əˈkɔrdɪŋ tə ðə ˈrisɚtʃɚz frəm oʊˈhaɪoʊ ˌjunəˈvɝsəti ˈæftɚ ən ˈaʊtˈsaɪd daɪˈrɛktɚz sɚˈpraɪz dɪˈpɑrtʃɚ ðə fɝm ɪz ˈlaɪkli tə/",
-      "phrase_cn": "根据俄亥俄大学研究人员的说法，在一名外部董事意外离职后，该公司很可能______。",
-      "level": "考研",
-      "root_family": "base:director",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "scramble",
-      "ipa": "/ˈskræmbəl/",
-      "pos": "n.",
-      "meaning": "争夺",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "As there was no road, the travelers scrambled up a rocky slope on their way back.",
-      "phrase_ipa": "/əz ðɛr wɑz noʊ roʊd ðə ˈtrævəlɚz ˈskræmbəld ʌp ə ˈrɑki sloʊp ɑn ðɛr weɪ bæk/",
-      "phrase_cn": "由于没有路，旅行者在返回途中攀爬了一段岩石坡。",
-      "level": "考研",
-      "root_family": "base:scramble",
+      "root_family": "base:eagle",
       "exam_tags": [
         "考研",
         "CET6"
@@ -554,300 +446,176 @@
       "content_status": "partial"
     },
     {
-      "word": "awe",
-      "ipa": "/ɑ/",
+      "word": "denote",
+      "ipa": "/dɪˈnoʊt/",
       "pos": "n.",
-      "meaning": "敬畏",
+      "meaning": "表示",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "These are machines that shock and awe you.”",
-      "phrase_ipa": "/ðiz ɑr məˈʃinz ðæt ʃɑk ənd ɑ ju/",
-      "phrase_cn": "这些是让你感到震惊和敬畏的机器。",
+      "phrase": "a red light denotes no traffic",
+      "phrase_ipa": "/ə rɛd laɪt dɪˈnoʊts noʊ ˈtræfɪk/",
+      "phrase_cn": "红灯表示禁止通行",
       "level": "考研",
-      "root_family": "base:awe",
+      "root_family": "base:denote",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "托福",
+        "雅思"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "irritate",
+      "ipa": "/ˈɪrɪˌteɪt/",
+      "pos": "n.",
+      "meaning": "激怒",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Why does the author say “witnessing companies...feels particularly irritating” (Lines 2-4, Para. 6)?",
+      "phrase_ipa": "/waɪ dʌz ði ˈɔθɚ seɪ ˈwɪtnəsɪŋ ˈkʌmpəniz filz ˌpɑrˈtɪkjəlɚli ˈɪrəˌteɪtɪŋ laɪnz  ˈpɛrə/",
+      "phrase_cn": "作者为什么说“目睹公司……让人感到特别恼火”（第6段第2至4行）？",
+      "level": "考研",
+      "root_family": "base:irritate",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "托福",
+        "雅思"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "wooden",
+      "ipa": "/ˈwʊdən/",
+      "pos": "n.",
+      "meaning": "木制的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Had the bell towers' wooden frames burned down, the heavy bells would have crashed down.",
+      "phrase_ipa": "/hæd ðə bɛl ˈtaʊɚz ˈwʊdən freɪmz bɝnd daʊn ðə ˈhɛvi bɛlz wʊd hæv kræʃt daʊn/",
+      "phrase_cn": "如果钟楼的木制框架被烧毁，那些沉重的钟就会砸落下来。",
+      "level": "考研",
+      "root_family": "base:wooden",
       "exam_tags": [
         "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "ocean",
+      "ipa": "/ˈoʊʃən/",
+      "pos": "n.",
+      "meaning": "海洋",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "the formation of new oceans",
+      "phrase_ipa": "/ðə fɔrˈmeɪʃən əv nu ˈoʊʃənz/",
+      "phrase_cn": "新海洋的形成",
+      "level": "考研",
+      "root_family": "base:ocean",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "scar",
+      "ipa": "/skɑr/",
+      "pos": "n.",
+      "meaning": "疤痕",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Conservative local government spokeswoman Caroline Spelman said: \"There is now growing evidence that John Prescott's buildings programme is environmentally unsustainable, leaving a concrete scar across the face of rural England.\"",
+      "phrase_ipa": "/kənˈsɝvətɪv ˈloʊkəl ˈɡʌvɚmənt ˈspoʊkˌswʊmən ˈkɛrəˌlaɪn ˈspɛlmən sɛd ðɛr ɪz naʊ ˈɡroʊɪŋ ˈɛvədəns ðæt dʒɑn ˈprɛskɑt ˈbɪldɪŋz ˈproʊɡræm ɪz ɪnˌvaɪrənˈmɛntəli ˌʌnsəˈsteɪnəbəl ˈlivɪŋ ə kənˈkrit skɑr əˈkrɔs ðə feɪs əv ˈrʊrəl ˈɪŋɡlənd/",
+      "phrase_cn": "保守的地方政府女发言人卡罗琳·斯佩尔曼说：“现在有越来越多的证据表明，约翰·普雷斯科特的建筑计划在环境上是不可持续的，在英格兰乡村的面貌上留下了一道混凝土的伤疤。”",
+      "level": "考研",
+      "root_family": "base:scar",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "托福"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "super",
+      "ipa": "/ˈsupɚ/",
+      "pos": "n.",
+      "meaning": "极好的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Shop at butchers, delis and fish-sellers regularly, even for small things, and be super friendly.",
+      "phrase_ipa": "",
+      "phrase_cn": "经常光顾肉店、熟食店和鱼贩，哪怕只买点小东西，也要格外友好。",
+      "level": "考研",
+      "root_family": "base:super",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "gang",
+      "ipa": "/ɡæŋ/",
+      "pos": "n.",
+      "meaning": "一伙",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Arriving in their “Mystery Machine”, the gang would have to find a monster who was terrorizing a neighborhood.",
+      "phrase_ipa": "/ɚˈaɪvɪŋ ɪn ðɛr ˈmɪstɚi məˈʃin ðə ɡæŋ wʊd hæv tə faɪnd ə ˈmɑnstɚ hu wɑz ˈtɛrɚˌaɪzɪŋ ə ˈneɪbɚˌhʊd/",
+      "phrase_cn": "一行人乘坐他们的“神秘机器”抵达后，必须找出那个恐吓街区的怪物。",
+      "level": "考研",
+      "root_family": "base:gang",
+      "exam_tags": [
+        "考研",
+        "托福",
+        "雅思"
       ],
       "content_status": "partial"
     }
   ],
   "reviews": [
     {
-      "word": "witch",
-      "ipa": "/wɪtʃ/",
+      "word": "esthetic",
+      "ipa": "/ɛsˈθɛtɪk/",
       "pos": "n.",
-      "meaning": "女巫",
+      "meaning": "美学",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "But they are a constant source of human anxieties—with a cultural association with witches and wickedness dating back to the middle ages.",
-      "phrase_ipa": "/bʌt ðeɪ ɑr ə ˈkɑnstənt sɔrs əv ˈhjumən æŋˈzaɪətiz wɪð ə ˈkʌltʃɚəl əˌsoʊsiˈeɪʃən wɪð ˈwɪtʃəz ənd ˈwɪkədnəs ˈdeɪtɪŋ bæk tə ðə ˈmɪdəl ˈeɪdʒəz/",
-      "phrase_cn": "但它们是人类持续焦虑的一个来源——与女巫和邪恶的文化关联可追溯至中世纪。",
+      "phrase": "Aesthetic effect came from the landscape, new materials and forthright detailing.",
+      "phrase_ipa": "/ɛsˈθɛtɪk ɪˈfɛkt keɪm frəm ðə ˈlændskeɪp nu məˈtɪriəlz ənd ˈfɔrˈθraɪt dɪˈteɪlɪŋ/",
+      "phrase_cn": "美学效果来自景观、新材料和直白的细节设计。",
       "level": "考研",
-      "root_family": "base:witch",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial",
-      "review_interval": 15
-    },
-    {
-      "word": "indulge",
-      "ipa": "/ɪnˈdʌldʒ/",
-      "pos": "n.",
-      "meaning": "迁就、放任",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "But in Osborneland, your first instinct is to fall into dependency – permanent dependency if you can get it – supported by a state only too ready to indulge your falsehood.",
-      "phrase_ipa": "",
-      "phrase_cn": "但在奥斯本的世界里，你的第一本能是陷入依赖——如果可能的话，是永久依赖——由一个太乐于纵容你虚假的政府来支持。",
-      "level": "考研",
-      "root_family": "base:indulge",
+      "root_family": "base:esthetic",
       "exam_tags": [
         "考研",
-        "CET6",
-        "雅思"
+        "CET6"
       ],
       "content_status": "partial",
       "review_interval": 15
     },
     {
-      "word": "green",
-      "ipa": "/ɡrin/",
+      "word": "remainder",
+      "ipa": "/rɪˈmeɪndɚ/",
       "pos": "n.",
-      "meaning": "绿的、未熟的",
+      "meaning": "剩余物、廉价出售",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "But successive governments have presided over selling green spaces, squeezing money from local authorities and declining attention on sport in education.",
-      "phrase_ipa": "/bʌt səkˈsɛsɪv ˈɡʌvɚmənts hæv prɪˈzaɪdɪd ˈoʊvɚ ˈsɛlɪŋ ɡrin ˈspeɪsəz ˈskwizɪŋ ˈmʌni frəm ˈloʊkəl əˈθɔrətiz ənd dɪˈklaɪnɪŋ əˈtɛnʃən ɑn spɔrt ɪn ˌɛdʒəˈkeɪʃən/",
-      "phrase_cn": "但历届政府却主导了出售绿地、从地方当局榨取资金以及减少对教育中体育关注的行为。",
+      "phrase": "However, revenues and earnings should consistently increase throughout the remainder of the year, President Louis Cosentino told analysts.",
+      "phrase_ipa": "/ˌhaʊˈɛvɚ ˈrɛvəˌnuz ənd ˈɝnɪŋz ʃʊd kənˈsɪstəntli ɪnˈkris θruˈaʊt ðə rɪˈmeɪndɚ əv ðə jɪr ˈprɛzəˌdɛnt ˈluɪs ˌkoʊsɛnˈtinoʊ toʊld ˈænələsts/",
+      "phrase_cn": "不过，总裁路易斯·科森蒂诺告诉分析师，收入和盈利在年内剩余时间里应会持续增长。",
       "level": "考研",
-      "root_family": "base:green",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial",
-      "review_interval": 15
-    },
-    {
-      "word": "selfish",
-      "ipa": "/ˈsɛlfɪʃ/",
-      "pos": "n.",
-      "meaning": "自私的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "… start-ups to larger tech companies, though he admits to mixed feelings about the result: “I think these things are good for me, if I put my selfish hat on. But are they good for the American economy?I don’t know.”",
-      "phrase_ipa": "/stɑrt-ʌps tə ˈlɑrdʒɚ tɛk ˈkʌmpəniz ðoʊ hi ədˈmɪts tə mɪkst ˈfilɪŋz əˈbaʊt ðə rɪˈzʌlt aɪ θɪŋk ðiz θɪŋz ɑr ɡʊd fɚ mi ɪf aɪ pʊt maɪ ˈsɛlfɪʃ hæt ɑn bʌt ɑr ðeɪ ɡʊd fɚ ði əˈmɛrəkən ɪˈkɑnəmi aɪ doʊnt noʊ/",
-      "phrase_cn": "……从初创公司到大型科技公司，不过他承认对结果感受复杂：“如果站在自私的立场上，我觉得这些对我有好处。但它们对美国经济有好处吗？我不知道。”",
-      "level": "考研",
-      "root_family": "base:selfish",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial",
-      "review_interval": 15
-    },
-    {
-      "word": "mess",
-      "ipa": "/mɛs/",
-      "pos": "n.",
-      "meaning": "混乱",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "For most of us, memory is a mess of blurred and faded pictures of our lives.",
-      "phrase_ipa": "/fɚ moʊst əv ʌs ˈmɛmɚi ɪz ə mɛs əv blɝd ənd ˈfeɪdəd ˈpɪktʃɚz əv ˈaʊɚ lɪvz/",
-      "phrase_cn": "对我们大多数人来说，记忆是一堆模糊褪色的生活画面。",
-      "level": "考研",
-      "root_family": "base:mess",
-      "exam_tags": [
-        "考研",
-        "托福",
-        "雅思"
-      ],
-      "content_status": "partial",
-      "review_interval": 15
-    },
-    {
-      "word": "suspect",
-      "ipa": "/səˈspɛkt/",
-      "pos": "n.",
-      "meaning": "怀疑",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Eric Schwitzgebel suspects that the students’ change in behavior ______",
-      "phrase_ipa": "",
-      "phrase_cn": "埃里克·施维茨格贝尔怀疑学生们行为上的变化",
-      "level": "考研",
-      "root_family": "base:suspect",
-      "exam_tags": [
-        "考研",
-        "托福",
-        "雅思"
-      ],
-      "content_status": "partial",
-      "review_interval": 15
-    },
-    {
-      "word": "oar",
-      "ipa": "/ɔr/",
-      "pos": "n.",
-      "meaning": "桨",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "I heard their young hearts crying / Loveward above the glancing oar / And heard the prairie grasses sighing: / No more, return no more!",
-      "phrase_ipa": "",
-      "phrase_cn": "我听见他们年轻的心在哭喊／向着爱，在那闪烁的桨声之上／又听见草原上的草在叹息：／不再了，不再回来了！",
-      "level": "考研",
-      "root_family": "base:oar",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial",
-      "review_interval": 15
-    },
-    {
-      "word": "reward",
-      "ipa": "/rɪˈwɔrd/",
-      "pos": "n.",
-      "meaning": "回报、报酬",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "a handsome reward for researchers.",
-      "phrase_ipa": "/ə ˈhænsəm rɪˈwɔrd fɚ ˈrisɚtʃɚz/",
-      "phrase_cn": "给研究人员的丰厚奖励。",
-      "level": "考研",
-      "root_family": "base:reward",
-      "exam_tags": [
-        "考研",
-        "CET6",
-        "托福",
-        "雅思"
-      ],
-      "content_status": "partial",
-      "review_interval": 15
-    },
-    {
-      "word": "mark",
-      "ipa": "/mɑrk/",
-      "pos": "n.",
-      "meaning": "标记",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "One cross-generation mark of a successful life is ______.",
-      "phrase_ipa": "/wʌn krɔs-ˌdʒɛnɚˈeɪʃən mɑrk əv ə səkˈsɛsfəl laɪf ɪz/",
-      "phrase_cn": "成功人生的一个跨代标志是______。",
-      "level": "考研",
-      "root_family": "base:mark",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial",
-      "review_interval": 15
-    },
-    {
-      "word": "ever",
-      "ipa": "/ˈɛvɚ/",
-      "pos": "n.",
-      "meaning": "从来",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "This is partly because universities continue to produce ever more PhDs.",
-      "phrase_ipa": "",
-      "phrase_cn": "这部分是因为大学不断产出越来越多的博士。",
-      "level": "考研",
-      "root_family": "base:ever",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial",
-      "review_interval": 15
-    },
-    {
-      "word": "mixture",
-      "ipa": "/ˈmɪkstʃɚ/",
-      "pos": "n.",
-      "meaning": "混合",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Throughout the trip, Jackson juggled multiple cameras and plate sizes using the collodion process that involved coating the plates with a chemical mixture, exposing them and developing the resulting images with a portable darkroom.",
-      "phrase_ipa": "/θruˈaʊt ðə trɪp ˈdʒæksən ˈdʒʌɡəld ˈmʌltəpəl ˈkæmɚəz ənd pleɪt ˈsaɪzəz ˈjuzɪŋ ðə kəˈloʊdiən ˈprɑsɛs ðæt ɪnˈvɑlvd ˈkoʊtɪŋ ðə pleɪts wɪð ə ˈkɛməkəl ˈmɪkstʃɚ ɪkˈspoʊzɪŋ ðɛm ənd dɪˈvɛləpɪŋ ðə rɪˈzʌltɪŋ ˈɪmədʒəz wɪð ə ˈpɔrtəbəl ˈdɑrkrum/",
-      "phrase_cn": "整个旅程中，杰克逊用火棉胶工艺应付多台相机和多种尺寸的玻璃板，该工艺包括在玻璃板上涂覆化学混合物、曝光，并用便携式暗房冲洗所得图像。",
-      "level": "考研",
-      "root_family": "base:mixture",
-      "exam_tags": [
-        "考研",
-        "雅思"
-      ],
-      "content_status": "partial",
-      "review_interval": 15
-    },
-    {
-      "word": "surgeon",
-      "ipa": "/ˈsɝdʒən/",
-      "pos": "n.",
-      "meaning": "外科医生",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Supreme Court Justice Sandra Day O’Connor is in her 70s, and former surgeon general C. Everett Koop chairs an Internet start-up in his 80s.These leaders are living proof that prevention works and that we can manage the health problems that …",
-      "phrase_ipa": "/səˈprim kɔrt ˈdʒʌstəs ˈsændrə deɪ oʊˈkɑnɚ ɪz ɪn hɚ ɛs ənd ˈfɔrmɚ ˈsɝdʒən ˈdʒɛnɚəl si ˈɛvɚət kup tʃɛrz ən ˈɪntɚˌnɛt stɑrt-ʌp ɪn hɪz ɛs ðiz ˈlidɚz ɑr ˈlɪvɪŋ pruf ðæt priˈvɛnʃən wɝks ənd ðæt wi kən ˈmænədʒ ðə hɛlθ ˈprɑbləmz ðæt/",
-      "phrase_cn": "最高法院大法官桑德拉·戴·奥康纳已年过七旬，前卫生局局长C·埃弗雷特·库普在八十多岁时还主持着一家互联网初创企业。这些领导者是活生生的证明：预防是有效的，我们能够应对……的健康问题。",
-      "level": "考研",
-      "root_family": "base:surgeon",
-      "exam_tags": [
-        "考研",
-        "CET6",
-        "托福",
-        "雅思"
-      ],
-      "content_status": "partial",
-      "review_interval": 15
-    },
-    {
-      "word": "handy",
-      "ipa": "/ˈhændi/",
-      "pos": "n.",
-      "meaning": "方便的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "This is where supermarkets and their anonymity come in handy.",
-      "phrase_ipa": "/ðɪs ɪz wɛr ˈsupɚˌmɑrkɪts ənd ðɛr ˌænəˈnɪmɪti kʌm ɪn ˈhændi/",
-      "phrase_cn": "这正是超市及其匿名性派上用场的地方。",
-      "level": "考研",
-      "root_family": "base:handy",
-      "exam_tags": [
-        "考研",
-        "托福",
-        "雅思"
-      ],
-      "content_status": "partial",
-      "review_interval": 15
-    },
-    {
-      "word": "dual",
-      "ipa": "/ˈduəl/",
-      "pos": "n.",
-      "meaning": "双重的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "The dual aim was mixed up: The stress on success over taking part was intimidating for newcomers.",
-      "phrase_ipa": "/ðə ˈduəl eɪm wɑz mɪkst ʌp ðə strɛs ɑn səkˈsɛs ˈoʊvɚ ˈteɪkɪŋ pɑrt wɑz ɪnˈtɪmɪˌdeɪtɪŋ fɚ ˈnuˌkʌmɚz/",
-      "phrase_cn": "双重目标被混淆了：强调成功胜过参与，这对新手来说令人望而生畏。",
-      "level": "考研",
-      "root_family": "base:dual",
+      "root_family": "base:remainder",
       "exam_tags": [
         "考研",
         "CET6",
@@ -857,98 +625,59 @@
       "review_interval": 15
     },
     {
-      "word": "circulate",
-      "ipa": "/ˈsɝkjəˌleɪt/",
+      "word": "missionary",
+      "ipa": "/ˈmɪʃəˌnɛri/",
       "pos": "n.",
-      "meaning": "循环、流通",
+      "meaning": "传教士",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "There were alternatives to throwing money at the banks and hoping it would circulate through increased lending.",
-      "phrase_ipa": "/ðɛr wɚ ɔlˈtɝnətɪvz tə ˈθroʊɪŋ ˈmʌni ət ðə bæŋks ənd ˈhoʊpɪŋ ɪt wʊd ˈsɝkjəˌleɪt θru ɪnˈkrist ˈlɛndɪŋ/",
-      "phrase_cn": "除了向银行砸钱并希望其通过增加贷款流通起来之外，还有其他选择。",
+      "phrase": "Dr. Albert Schweitzer, world-famous theologian and medical missionary, has endorsed an Easter March for Disarmament which begins tomorrow in Sunnyvale.",
+      "phrase_ipa": "/draɪv ˈælbɚt ˈʃwaɪtsɚ wɝld-ˈfeɪməs ˌθiəˈloʊdʒiən ənd ˈmɛdəkəl ˈmɪʃəˌnɛri hæz ɛnˈdɔrst ən ˈistɚ mɑrtʃ fɚ dɪˈsɑrməmənt wɪtʃ bɪˈɡɪnz təˈmɑˌroʊ ɪn ˈsʌniˌveɪl/",
+      "phrase_cn": "世界著名的神学家和医疗传教士阿尔伯特·施韦策博士支持明天在桑尼维尔开始的复活节裁军游行。",
       "level": "考研",
-      "root_family": "base:circulate",
+      "root_family": "base:missionary",
       "exam_tags": [
         "考研",
-        "托福"
+        "CET6"
       ],
       "content_status": "partial",
       "review_interval": 15
     },
     {
-      "word": "sack",
-      "ipa": "/sæk/",
+      "word": "cell",
+      "ipa": "/sɛl/",
       "pos": "n.",
-      "meaning": "解雇",
+      "meaning": "细胞",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "Plastic boxes changed to lined cloth sacks, and eventually, globalism brought ffin containers from India and bento boxes from Japan.",
+      "phrase": "NBAC plans to call for a continued ban on federal government funding for any attempt to clone body cell nuclei to create a child.",
       "phrase_ipa": "",
-      "phrase_cn": "塑料盒变成了带衬里的布袋，最终，全球化带来了来自印度的饭盒和来自日本的便当盒。",
+      "phrase_cn": "NBAC计划呼吁继续禁止联邦政府资助任何试图克隆体细胞核以创造婴儿的尝试。",
       "level": "考研",
-      "root_family": "base:sack",
+      "root_family": "base:cell",
       "exam_tags": [
         "考研",
+        "托福",
         "雅思"
       ],
       "content_status": "partial",
       "review_interval": 15
     },
     {
-      "word": "thread",
-      "ipa": "/θrɛd/",
+      "word": "injury",
+      "ipa": "/ˈɪndʒɚi/",
       "pos": "n.",
-      "meaning": "线",
+      "meaning": "损伤",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "Parts of the ceremony involve ritual hair cutting, tying cotton threads soaked in holy water around the bride’s and groom’s wrists, and passing a candle around a circle of happily married and respected couples to bless the union.",
-      "phrase_ipa": "/pɑrts əv ðə ˈsɛrəˌmoʊni ɪnˈvɑlv ˈrɪtʃuəl hɛr ˈkʌtɪŋ ˈtaɪɪŋ ˈkɑtən θrɛdz soʊkt ɪn ˈhoʊli ˈwɔtɚ ɚˈaʊnd ðə braɪdz ənd ɡrum rɪsts ənd ˈpæsɪŋ ə ˈkændəl ɚˈaʊnd ə ˈsɝkəl əv ˈhæpəli ˈmɛrid ənd rɪˈspɛktɪd ˈkʌpəlz tə blɛs ði ˈjunjən/",
-      "phrase_cn": "仪式的一部分包括仪式性剪发、在新娘和新郎手腕上系上浸过圣水的棉线，以及在一圈婚姻幸福且受人尊敬的夫妇中传递蜡烛以祝福这桩婚姻。",
+      "phrase": "some injury claims were no longer supported by law",
+      "phrase_ipa": "/sʌm ˈɪndʒɚi kleɪmz wɚ noʊ ˈlɔŋɡɚ səˈpɔrtəd baɪ lɔ/",
+      "phrase_cn": "一些伤害索赔不再受法律支持",
       "level": "考研",
-      "root_family": "base:thread",
-      "exam_tags": [
-        "考研",
-        "托福"
-      ],
-      "content_status": "partial",
-      "review_interval": 15
-    },
-    {
-      "word": "quantity",
-      "ipa": "/ˈkwɑntəti/",
-      "pos": "n.",
-      "meaning": "数量、数额",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Attempts have been made to curb this tendency, for example, by trying to incorporate some measure of quality as well as quantity into the assessment of an applicant’s papers.",
-      "phrase_ipa": "/əˈtɛmpts hæv bɪn meɪd tə kɝb ðɪs ˈtɛndənsi fɚ ɪɡˈzæmpəl baɪ ˈtraɪɪŋ tə ɪnˈkɔrpɚˌeɪt sʌm ˈmɛʒɚ əv ˈkwɑləti əz wɛl əz ˈkwɑntəti ɪnˈtu ði əˈsɛsmənt əv ən ˈæplɪkənts ˈpeɪpɚz/",
-      "phrase_cn": "已经有人尝试遏制这种倾向，例如，试图在评估申请人的论文时，将一定程度的质和量都纳入考量。",
-      "level": "考研",
-      "root_family": "base:quantity",
-      "exam_tags": [
-        "考研",
-        "雅思"
-      ],
-      "content_status": "partial",
-      "review_interval": 15
-    },
-    {
-      "word": "final",
-      "ipa": "/ˈfaɪnəl/",
-      "pos": "n.",
-      "meaning": "最终的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "men have the final say",
-      "phrase_ipa": "/mɛn hæv ðə ˈfaɪnəl seɪ/",
-      "phrase_cn": "男人有最终决定权",
-      "level": "考研",
-      "root_family": "base:final",
+      "root_family": "base:injury",
       "exam_tags": [
         "考研"
       ],
@@ -956,23 +685,296 @@
       "review_interval": 15
     },
     {
-      "word": "offset",
-      "ipa": "/ɔfˈsɛt/",
+      "word": "cushion",
+      "ipa": "/ˈkʊʃən/",
       "pos": "n.",
-      "meaning": "抵消",
+      "meaning": "垫子",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "The latter step would largely offset the financial burden of annually pre-funding retiree health care, thus addressing a long-standing complaint by the USPS and its unions.",
-      "phrase_ipa": "",
-      "phrase_cn": "后一步将在很大程度上抵消每年预先为退休人员医疗保健提供资金所带来的财务负担，从而解决美国邮政署及其工会长期以来的不满。",
+      "phrase": "She uses an ordinary road car by putting extensions on the pedals, a cushion behind her back and raising the seat.",
+      "phrase_ipa": "/ʃi ˈjusəz ən ˈɔrdəˌnɛri roʊd kɑr baɪ ˈpʌtɪŋ ɪkˈstɛnʃənz ɑn ðə ˈpɛdəlz ə ˈkʊʃən bɪˈhaɪnd hɚ bæk ənd ˈreɪzɪŋ ðə sit/",
+      "phrase_cn": "她通过给踏板加装延长件、在背后垫一个靠垫并调高座椅，来使用一辆普通的公路汽车。",
       "level": "考研",
-      "root_family": "base:offset",
+      "root_family": "base:cushion",
+      "exam_tags": [
+        "考研",
+        "托福"
+      ],
+      "content_status": "partial",
+      "review_interval": 15
+    },
+    {
+      "word": "despair",
+      "ipa": "/dɪˈspɛr/",
+      "pos": "n.",
+      "meaning": "绝望",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Consumers say they're not in despair because, despite the dreadful headlines, their own fortunes still feel pretty good.",
+      "phrase_ipa": "/kənˈsumɚz seɪ ðɛr nɑt ɪn dɪˈspɛr bɪˈkɔz dɪˈspaɪt ðə ˈdrɛdfəl ˈhɛdlaɪnz ðɛr oʊn ˈfɔrtʃənz stɪl fil ˈprɪti ɡʊd/",
+      "phrase_cn": "消费者说他们并没有绝望，因为尽管新闻标题很可怕，他们自己的境况仍然感觉相当不错。",
+      "level": "考研",
+      "root_family": "base:despair",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial",
+      "review_interval": 15
+    },
+    {
+      "word": "cigaret",
+      "ipa": "/ˌsɪɡəˈret/",
+      "pos": "n.",
+      "meaning": "香烟",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "It’s a message even more bitter than a clove cigarette, yet, somehow, a breath of fresh air.",
+      "phrase_ipa": "",
+      "phrase_cn": "这是一条比丁香香烟还要苦涩的信息，然而不知怎的，又像是一股清新的空气。",
+      "level": "考研",
+      "root_family": "base:cigaret",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial",
+      "review_interval": 15
+    },
+    {
+      "word": "farther",
+      "ipa": "/ˈfɑrðɚ/",
+      "pos": "n.",
+      "meaning": "更远的、更远地",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "We are even farther removed from the unfocused newspaper reviews published in England between the turn of the 20th century and the eve of World War II, at a time when newsprint was dirt-cheap and stylish arts criticism was considered an …",
+      "phrase_ipa": "",
+      "phrase_cn": "我们距离20世纪初至二战前夕在英国发表的那些缺乏焦点的报纸评论更加遥远，当时新闻纸极其便宜，而有格调的艺术评论被认为是一种……",
+      "level": "考研",
+      "root_family": "base:farther",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial",
+      "review_interval": 15
+    },
+    {
+      "word": "wolf",
+      "ipa": "/wʊlf/",
+      "pos": "n.",
+      "meaning": "狼",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "There is nothing unusual about the super blood wolf moon, which will bear no resemblance to a bloody wolf head.",
+      "phrase_ipa": "/ðɛr ɪz ˈnʌθɪŋ əˈnjuˌʒuəl əˈbaʊt ðə ˈsupɚ blʌd wʊlf mun wɪtʃ wɪl bɛr noʊ rɪˈzɛmbləns tə ə ˈblʌdi wʊlf hɛd/",
+      "phrase_cn": "超级血狼月并没有什么不寻常之处，它与血腥的狼头毫无相似之处。",
+      "level": "考研",
+      "root_family": "base:wolf",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial",
+      "review_interval": 15
+    },
+    {
+      "word": "tone",
+      "ipa": "/toʊn/",
+      "pos": "n.",
+      "meaning": "音调、腔调",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Simply slowing the pace and talking in an even tone helps the other person cool down and does the same for you.",
+      "phrase_ipa": "/ˈsɪmpli ˈsloʊɪŋ ðə peɪs ənd ˈtɔkɪŋ ɪn ən ˈivɪn toʊn hɛlps ði ˈʌðɚ ˈpɝsən kul daʊn ənd dʌz ðə seɪm fɚ ju/",
+      "phrase_cn": "仅仅放慢语速、用平稳的语调说话，就能帮助对方冷静下来，对你自己也有同样的效果。",
+      "level": "考研",
+      "root_family": "base:tone",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial",
+      "review_interval": 15
+    },
+    {
+      "word": "wash",
+      "ipa": "/wɑʃ/",
+      "pos": "n.",
+      "meaning": "洗",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "According to Dr. Curtis, habits like hand washing with soap ______.",
+      "phrase_ipa": "/əˈkɔrdɪŋ tə draɪv ˈkɝtəs ˈhæbəts laɪk hænd ˈwɑʃɪŋ wɪð soʊp/",
+      "phrase_cn": "根据柯蒂斯博士的说法，像用肥皂洗手这样的习惯______。",
+      "level": "考研",
+      "root_family": "base:wash",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial",
+      "review_interval": 15
+    },
+    {
+      "word": "agency",
+      "ipa": "/ˈeɪdʒənsi/",
+      "pos": "n.",
+      "meaning": "机构",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "They wouldn’t like a national agency, but self-interest would lead them to deal with it.",
+      "phrase_ipa": "/ðeɪ ˈwʊdənt laɪk ə ˈnæʃənəl ˈeɪdʒənsi bʌt sɛlf-ˈɪntrəst wʊd lɛd ðɛm tə dil wɪð ɪt/",
+      "phrase_cn": "他们不会喜欢一个全国性的机构，但自身利益会促使他们与之打交道。",
+      "level": "考研",
+      "root_family": "base:agency",
+      "exam_tags": [
+        "考研",
+        "托福",
+        "雅思"
+      ],
+      "content_status": "partial",
+      "review_interval": 15
+    },
+    {
+      "word": "husband",
+      "ipa": "/ˈhʌzbənd/",
+      "pos": "n.",
+      "meaning": "丈夫",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "What is most wives’ main expectation of their husbands?",
+      "phrase_ipa": "/wʌt ɪz moʊst waɪvz meɪn ˌɛkspɛkˈteɪʃən əv ðɛr ˈhʌzbəndz/",
+      "phrase_cn": "妻子对丈夫最主要的期望是什么？",
+      "level": "考研",
+      "root_family": "base:husband",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial",
+      "review_interval": 15
+    },
+    {
+      "word": "interim",
+      "ipa": "/ˈɪntɚəm/",
+      "pos": "n.",
+      "meaning": "临时的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "USFWS also set an interim goal of restoring prairie chicken populations to an annual average of 67,000 birds over the next 10 years.",
+      "phrase_ipa": "",
+      "phrase_cn": "美国鱼类及野生动物管理局还设定了一个中期目标，即在未来10年内将草原松鸡种群恢复到年均67,000只。",
+      "level": "考研",
+      "root_family": "base:interim",
       "exam_tags": [
         "考研",
         "CET6",
-        "托福",
+        "托福"
+      ],
+      "content_status": "partial",
+      "review_interval": 15
+    },
+    {
+      "word": "various",
+      "ipa": "/ˈvɛriəs/",
+      "pos": "n.",
+      "meaning": "各种各样的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "There is no agreement whether methodology refers to the concepts peculiar to historical work in general or to the research techniques appropriate to the various branches of historical inquiry.",
+      "phrase_ipa": "/ðɛr ɪz noʊ əˈɡrimənt ˈwɛðɚ ˌmɛθəˈdɑlədʒi rəˈfɝz tə ðə ˈkɑnsɛpts pəˈkjuljɚ tə hɪˈstɔrɪkəl wɝk ɪn ˈdʒɛnɚəl ɚ tə ðə riˈsɝtʃ tɛkˈniks əˈproʊpriət tə ðə ˈvɛriəs ˈbræntʃəz əv hɪˈstɔrɪkəl ɪnˈkwaɪri/",
+      "phrase_cn": "关于方法论是指一般历史研究中特有的概念，还是指适用于历史探究各个分支的研究技术，尚无一致意见。",
+      "level": "考研",
+      "root_family": "base:various",
+      "exam_tags": [
+        "考研",
+        "CET6",
         "雅思"
+      ],
+      "content_status": "partial",
+      "review_interval": 15
+    },
+    {
+      "word": "choir",
+      "ipa": "/ˈkwaɪɚ/",
+      "pos": "n.",
+      "meaning": "唱诗班",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Plays aiming at literary distinction were written for schools or court, or for the choir boys of St.Paul’s and the royal chapel, who, however, gave plays in public as well as at court.",
+      "phrase_ipa": "/pleɪz ˈeɪmɪŋ ət ˈlɪtɚˌɛri dɪˈstɪŋkʃən wɚ ˈrɪtən fɚ skulz ɚ kɔrt ɚ fɚ ðə ˈkwaɪɚ bɔɪz əv strit pɔlz ənd ðə ˈrɔɪəl ˈtʃæpəl hu ˌhaʊˈɛvɚ ɡeɪv pleɪz ɪn ˈpʌblɪk əz wɛl əz ət kɔrt/",
+      "phrase_cn": "旨在追求文学声誉的戏剧是为学校或宫廷写的，或是为圣保罗大教堂和皇家礼拜堂的唱诗班男孩写的，然而这些男孩不仅在宫廷演出，也在公众场合演出。",
+      "level": "考研",
+      "root_family": "base:choir",
+      "exam_tags": [
+        "考研",
+        "托福"
+      ],
+      "content_status": "partial",
+      "review_interval": 15
+    },
+    {
+      "word": "booth",
+      "ipa": "/buθ/",
+      "pos": "n.",
+      "meaning": "电话亭",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "For example, a grandmotherly woman staffing an animal rights booth at a recent street fair was distributing a brochure that encouraged readers not to use anything that comes from or is tested in animals—no meat, no fur, no medicines.",
+      "phrase_ipa": "/fɚ ɪɡˈzæmpəl ə ˈɡrændˌmʌðɚli ˈwʊmən ˈstæfɪŋ ən ˈænəməl raɪts buθ ət ə ˈrisənt strit fɛr wɑz dɪˈstrɪbjutɪŋ ə broʊˈʃʊr ðæt ɛnˈkɝɪdʒd ˈridɚz nɑt tə jus ˈɛniˌθɪŋ ðæt kʌmz frəm ɚ ɪz ˈtɛstəd ɪn ˈænəməlz noʊ mit noʊ fɝ noʊ ˈmɛdəsənz/",
+      "phrase_cn": "例如，在最近的一次街头集市上，一位在动物权利摊位工作的祖母般的女士正在分发一本小册子，鼓励读者不要使用任何来自动物或在动物身上测试过的东西——不吃肉、不穿毛皮、不用药物。",
+      "level": "考研",
+      "root_family": "base:booth",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "雅思"
+      ],
+      "content_status": "partial",
+      "review_interval": 15
+    },
+    {
+      "word": "angry",
+      "ipa": "/ˈæŋɡri/",
+      "pos": "n.",
+      "meaning": "生气的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "When he’s angry?",
+      "phrase_ipa": "/wɛn hiz ˈæŋɡri/",
+      "phrase_cn": "当他生气的时候？",
+      "level": "考研",
+      "root_family": "base:angry",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial",
+      "review_interval": 15
+    },
+    {
+      "word": "lorry",
+      "ipa": "/ˈlɔri/",
+      "pos": "n.",
+      "meaning": "货车",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "leave the lorry without hoods.",
+      "phrase_ipa": "/liv ðə ˈlɔri wɪˈθaʊt hʊdz/",
+      "phrase_cn": "让卡车不盖引擎盖就离开。",
+      "level": "考研",
+      "root_family": "base:lorry",
+      "exam_tags": [
+        "考研"
       ],
       "content_status": "partial",
       "review_interval": 15

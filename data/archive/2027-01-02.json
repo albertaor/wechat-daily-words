@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "issue": 19,
+  "issue": 20,
   "date_cn": "1月2日",
   "weekday": "周六",
   "site_url": "https://github.com/albertaor/wechat-daily-words/",
@@ -9,57 +9,149 @@
   "review_count": 20,
   "words": [
     {
-      "word": "howl",
-      "ipa": "/haʊl/",
+      "word": "change",
+      "ipa": "/tʃeɪndʒ/",
       "pos": "n.",
-      "meaning": "嚎叫",
+      "meaning": "改变",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "The kid hides and the adult pretends to be a predator, searching for the child while howling like a dangerous beast.",
-      "phrase_ipa": "/ðə kɪd haɪdz ənd ði əˈdʌlt priˈtɛndz tə bi ə ˈprɛdətɚ ˈsɝtʃɪŋ fɚ ðə tʃaɪld waɪl ˈhaʊlɪŋ laɪk ə ˈdeɪndʒɚəs bist/",
-      "phrase_cn": "孩子躲起来，大人假装是捕食者，一边像危险野兽般嚎叫，一边寻找孩子。",
+      "phrase": "the change in instruction enhances learning outcomes.",
+      "phrase_ipa": "/ðə tʃeɪndʒ ɪn ɪnˈstrʌkʃən ɛnˈhænsɪz ˈlɝnɪŋ ˈaʊtkʌmz/",
+      "phrase_cn": "教学方式的改变提升了学习效果。",
       "level": "考研",
-      "root_family": "base:howl",
+      "root_family": "base:change",
       "exam_tags": [
-        "考研",
-        "CET6"
+        "考研"
       ],
       "content_status": "partial"
     },
     {
-      "word": "assumption",
-      "ipa": "/əˈsʌmpʃən/",
+      "word": "qualify",
+      "ipa": "/ˈkwɑləˌfaɪ/",
       "pos": "n.",
-      "meaning": "假定",
+      "meaning": "合格",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "The court’s ruling is based on the assumption that public officials are ______",
-      "phrase_ipa": "/ðə kɔrts ˈrulɪŋ ɪz beɪst ɑn ði əˈsʌmpʃən ðæt ˈpʌblɪk əˈfɪʃəlz ɑr/",
-      "phrase_cn": "法院的裁决基于这样一个假设：公职人员是______",
+      "phrase": "For example, many collegiate and professional football players qualify as obese, though their percentage body fat is low.",
+      "phrase_ipa": "/fɚ ɪɡˈzæmpəl ˈmɛni kəˈlidʒɪt ənd prəˈfɛʃənəl ˈfʊtbɔl ˈpleɪɚz ˈkwɑləˌfaɪ əz oʊˈbis ðoʊ ðɛr pɚˈsɛntədʒ ˈbɑdi fæt ɪz loʊ/",
+      "phrase_cn": "例如，许多大学和职业橄榄球运动员符合肥胖的标准，尽管他们的体脂率很低。",
       "level": "考研",
-      "root_family": "base:assumption",
+      "root_family": "base:qualify",
       "exam_tags": [
         "考研",
-        "CET6",
+        "托福"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "fragrant",
+      "ipa": "/ˈfreɪɡrənt/",
+      "pos": "n.",
+      "meaning": "馥郁的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "The attic was a long, low-ceilinged room, dark and fragrant with the odor of the cedar.",
+      "phrase_ipa": "",
+      "phrase_cn": "阁楼是一个狭长、天花板低矮的房间，昏暗而弥漫着雪松的芬芳。",
+      "level": "考研",
+      "root_family": "base:fragrant",
+      "exam_tags": [
+        "考研",
+        "托福"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "warranty",
+      "ipa": "/ˈwɔrənti/",
+      "pos": "n.",
+      "meaning": "保修期",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Is the store with the supercheap flat screens going to go bust and thus not be there to honour the “free” extended warranty?",
+      "phrase_ipa": "",
+      "phrase_cn": "那家卖超便宜平板电视的商店会破产，从而无法履行“免费”延长保修吗？",
+      "level": "考研",
+      "root_family": "base:warranty",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "many",
+      "ipa": "/ˈmɛni/",
+      "pos": "n.",
+      "meaning": "很多",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "In many cases the experts have a hard time agreeing on what is the real object and what is a forgery.",
+      "phrase_ipa": "/ɪn ˈmɛni ˈkeɪsəz ði ˈɛkspɚts hæv ə hɑrd taɪm əˈɡriɪŋ ɑn wʌt ɪz ðə ril ˈɑbdʒɛkt ənd wʌt ɪz ə ˈfɔrdʒɚi/",
+      "phrase_cn": "在许多情况下，专家们很难就什么是真品、什么是赝品达成一致。",
+      "level": "考研",
+      "root_family": "base:many",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "belt",
+      "ipa": "/bɛlt/",
+      "pos": "n.",
+      "meaning": "皮带、地带",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Not all that shift can be attributed to the movement out of the snow belt, census officials say.",
+      "phrase_ipa": "/nɑt ɔl ðæt ʃɪft kən bi əˈtrɪbjətəd tə ðə ˈmuvmənt aʊt əv ðə snoʊ bɛlt ˈsɛnsəs əˈfɪʃəlz seɪ/",
+      "phrase_cn": "人口普查官员说，并非所有这些变化都能归因于迁出雪带。",
+      "level": "考研",
+      "root_family": "base:belt",
+      "exam_tags": [
+        "考研",
+        "托福",
         "雅思"
       ],
       "content_status": "partial"
     },
     {
-      "word": "discriminate",
-      "ipa": "/dɪˈskrɪməˌneɪt/",
+      "word": "thirsty",
+      "ipa": "/ˈθɝsti/",
       "pos": "n.",
-      "meaning": "区分、辨别",
+      "meaning": "口渴的",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "But it has already sparked significant controversy, with the United States trade representative opening an investigation into whether the tax discriminates against American companies, which in tum could lead to trade sanctions against France.",
-      "phrase_ipa": "",
-      "phrase_cn": "但这已经引发了重大争议，美国贸易代表已启动调查，以确定该税收是否歧视美国公司，这反过来可能导致对法国的贸易制裁。",
+      "phrase": "About a million bottles are bought every minute, not only by thirsty tourists but also by many of the 2.1 billion worldwide who live with unsafe drinking water.",
+      "phrase_ipa": "/əˈbaʊt ə ˈmɪljən ˈbɑtəlz ɑr bɑt ˈɛvɚi ˈmɪnət nɑt ˈoʊnli baɪ ˈθɝsti ˈtʊrəsts bʌt ˈɔlsoʊ baɪ ˈmɛni əv ðə ˈbɪljən ˈwɝlˈdwaɪd hu laɪv wɪð ənˈseɪf ˈdrɪŋkɪŋ ˈwɔtɚ/",
+      "phrase_cn": "每分钟大约会购买一百万瓶瓶装水，购买者不仅有口渴的游客，还有全球21亿生活在饮用水不安全环境中的人中的许多。",
       "level": "考研",
-      "root_family": "base:discriminate",
+      "root_family": "base:thirsty",
+      "exam_tags": [
+        "考研",
+        "雅思"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "imitation",
+      "ipa": "/ˌɪməˈteɪʃən/",
+      "pos": "n.",
+      "meaning": "模仿",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Paragraph 5 shows that our imitation of behaviors ______",
+      "phrase_ipa": "/ˈpærəˌɡræf ʃoʊz ðæt ˈaʊɚ ˌɪməˈteɪʃən əv bɪˈheɪvjɚz/",
+      "phrase_cn": "第5段表明，我们对行为的模仿______",
+      "level": "考研",
+      "root_family": "base:imitation",
       "exam_tags": [
         "考研",
         "CET6",
@@ -69,18 +161,36 @@
       "content_status": "partial"
     },
     {
-      "word": "utter",
-      "ipa": "/ˈʌtɚ/",
+      "word": "lamp",
+      "ipa": "/læmp/",
       "pos": "n.",
-      "meaning": "说",
+      "meaning": "灯",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "When people uttered a falsehood, the scientists noticed a burst of activity in their arnygdala.",
-      "phrase_ipa": "",
-      "phrase_cn": "当人们说谎时，科学家注意到他们的杏仁核出现了一阵活动。",
+      "phrase": "Roman lamps and Roman chariots are very different from LED strips and sports cars, but Roman nails are still clearly nails.",
+      "phrase_ipa": "/ˈroʊmən læmps ənd ˈroʊmən ˈtʃɛriəts ɑr ˈvɛri ˈdɪfɚənt frəm lɛd strɪps ənd spɔrts kɑrz bʌt ˈroʊmən neɪlz ɑr stɪl ˈklɪrli neɪlz/",
+      "phrase_cn": "罗马灯和罗马战车与LED灯带和跑车截然不同，但罗马钉子显然仍是钉子。",
       "level": "考研",
-      "root_family": "base:utter",
+      "root_family": "base:lamp",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "mode",
+      "ipa": "/moʊd/",
+      "pos": "n.",
+      "meaning": "模式、状态",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "A new mode of publication is emerging.",
+      "phrase_ipa": "/ə nu moʊd əv ˌpʌblɪˈkeɪʃən ɪz ɪˈmɝdʒɪŋ/",
+      "phrase_cn": "一种新的出版模式正在出现。",
+      "level": "考研",
+      "root_family": "base:mode",
       "exam_tags": [
         "考研",
         "托福"
@@ -88,18 +198,94 @@
       "content_status": "partial"
     },
     {
-      "word": "venue",
-      "ipa": "/ˈvɛnju/",
+      "word": "review",
+      "ipa": "/riˈvju/",
       "pos": "n.",
-      "meaning": "审判地、犯罪地点",
+      "meaning": "复习、回顾、评论",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "It was a warm summer night, and I was sitting on the grass with a group of young people in Llanelli, an industrial town in the south, outside the rock music venue of the National Eisteddfod, Wales’s annual cultural festival.",
-      "phrase_ipa": "",
-      "phrase_cn": "那是一个温暖的夏夜，我坐在南威尔士工业城镇拉内利的草地上，和一群年轻人一起，在国家诗歌音乐节——威尔士一年一度的文化节——的摇滚音乐演出场地外。",
+      "phrase": "One accounting firm, BY, uses an AI system that helps review contracts during an audit.",
+      "phrase_ipa": "/wʌn əˈkaʊntɪŋ fɝm baɪ ˈjusəz ən aɪ ˈsɪstəm ðæt hɛlps riˈvju ˈkɑntrækts ˈdʊrɪŋ ən ˈɔdɪt/",
+      "phrase_cn": "一家会计师事务所BY使用一套人工智能系统，帮助在审计期间审查合同。",
       "level": "考研",
-      "root_family": "base:venue",
+      "root_family": "base:review",
+      "exam_tags": [
+        "考研",
+        "托福",
+        "雅思"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "guilt",
+      "ipa": "/ɡɪlt/",
+      "pos": "n.",
+      "meaning": "内疚",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Researchers think that guilt can be a good thing because it may help ______.",
+      "phrase_ipa": "/ˈrisɚtʃɚz θɪŋk ðæt ɡɪlt kən bi ə ɡʊd θɪŋ bɪˈkɔz ɪt meɪ hɛlp/",
+      "phrase_cn": "研究人员认为内疚可能是件好事，因为它可能有助于______。",
+      "level": "考研",
+      "root_family": "base:guilt",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "soccer",
+      "ipa": "/ˈsɑkɚ/",
+      "pos": "n.",
+      "meaning": "足球",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "The birthday phenomenon found among soccer players is mentioned to ______",
+      "phrase_ipa": "/ðə ˈbɝθdeɪ fəˈnɑməˌnɑn faʊnd əˈmʌŋ ˈsɑkɚ ˈpleɪɚz ɪz ˈmɛnʃənd tə/",
+      "phrase_cn": "提到在足球运动员中发现的生日现象是为了______",
+      "level": "考研",
+      "root_family": "base:soccer",
+      "exam_tags": [
+        "考研",
+        "托福"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "curl",
+      "ipa": "/kɝl/",
+      "pos": "n.",
+      "meaning": "卷曲",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "It was as though she already knew that we would not intentionally cause her pain, and while she did not understand, she forgave and curled up with her head on my daughter’s lap.",
+      "phrase_ipa": "/ɪt wɑz əz ðoʊ ʃi ɔlˈrɛdi nu ðæt wi wʊd nɑt ɪnˈtɛnʃənəli kɑz hɚ peɪn ənd waɪl ʃi dɪd nɑt ˌʌndɚˈstænd ʃi fɚˈɡeɪv ənd kɝld ʌp wɪð hɚ hɛd ɑn maɪ ˈdɔtɚz læp/",
+      "phrase_cn": "仿佛她早已知道我们不会故意让她痛苦，虽然她不明白，却还是原谅了，蜷缩起来把头枕在我女儿的腿上。",
+      "level": "考研",
+      "root_family": "base:curl",
+      "exam_tags": [
+        "考研",
+        "托福"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "link",
+      "ipa": "/lɪŋk/",
+      "pos": "n.",
+      "meaning": "连接",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Marris distorts our findings which actually prove that zoos serve as an indispensable link between man and nature.",
+      "phrase_ipa": "/ˈmærɪs dɪˈstɔrts ˈaʊɚ ˈfaɪndɪŋz wɪtʃ ˈækˌtʃuəli pruv ðæt zuz sɝv əz ən ˌɪndɪˈspɛnsəbəl lɪŋk bɪˈtwin mæn ənd ˈneɪtʃɚ/",
+      "phrase_cn": "马里斯歪曲了我们的研究结果，这些结果实际上证明动物园是人与自然之间不可或缺的纽带。",
+      "level": "考研",
+      "root_family": "base:link",
       "exam_tags": [
         "考研",
         "雅思"
@@ -107,56 +293,110 @@
       "content_status": "partial"
     },
     {
-      "word": "effect",
-      "ipa": "/ɪˈfɛkt/",
+      "word": "law",
+      "ipa": "/lɔ/",
       "pos": "n.",
-      "meaning": "效果",
+      "meaning": "法律、法则",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "What does the author imply about existing health privacy law?",
+      "phrase_ipa": "/wʌt dʌz ði ˈɔθɚ ɪmˈplaɪ əˈbaʊt ɪɡˈzɪstɪŋ hɛlθ ˈpraɪvəsi lɔ/",
+      "phrase_cn": "作者对现有健康隐私法暗示了什么？",
+      "level": "考研",
+      "root_family": "base:law",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "breakdown",
+      "ipa": "/ˈbreɪkdaʊn/",
+      "pos": "n.",
+      "meaning": "崩溃、故障",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "We fear the breakdown of the electric grid, the end of non-renewable resources, the expansion of deserts, the loss of islands, and the pollution of our air and water.",
+      "phrase_ipa": "/wi fɪr ðə ˈbreɪkdaʊn əv ði ɪˈlɛktrɪk ɡrɪd ði ɛnd əv nɑn-riˈnuəbəl ˈrisɔrsɪz ði ɪkˈspænʃən əv ˈdɛzɚts ðə lɔs əv ˈaɪləndz ənd ðə pəˈluʃən əv ˈaʊɚ ɛr ənd ˈwɔtɚ/",
+      "phrase_cn": "我们担心电网崩溃、不可再生资源枯竭、沙漠扩张、岛屿消失以及空气和水污染。",
+      "level": "考研",
+      "root_family": "base:breakdown",
+      "exam_tags": [
+        "考研",
+        "CET6",
+        "雅思"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "kitchen",
+      "ipa": "/ˈkɪtʃən/",
+      "pos": "n.",
+      "meaning": "厨房",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "And home appliances will also become so smart that controlling and operating them will result in the breakout of a new psychological disorder—kitchen rage.",
+      "phrase_ipa": "/ənd hoʊm əˈplaɪənsəz wɪl ˈɔlsoʊ bɪˈkʌm soʊ smɑrt ðæt kənˈtroʊlɪŋ ənd ˈɑpɚˌeɪtɪŋ ðɛm wɪl rɪˈzʌlt ɪn ðə ˈbreɪkaʊt əv ə nu ˌsaɪkəˈlɑdʒɪkəl dɪˈsɔrdɚ ˈkɪtʃən reɪdʒ/",
+      "phrase_cn": "而家用电器也将变得如此智能，以至于控制和操作它们会引发一种新的心理障碍——厨房暴怒。",
+      "level": "考研",
+      "root_family": "base:kitchen",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "deaf",
+      "ipa": "/dɛf/",
+      "pos": "n.",
+      "meaning": "聋的",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "This sign language has all the essential properties of human language and is learned by many congenitally deaf children as their natural first language.",
+      "phrase_ipa": "",
+      "phrase_cn": "这种手语具备人类语言的所有基本特性，许多先天性失聪儿童将其作为自然的第一语言习得。",
+      "level": "考研",
+      "root_family": "base:deaf",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "stoop",
+      "ipa": "/stup/",
+      "pos": "n.",
+      "meaning": "弯腰",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "If there’s a microphone in front of you,adjust it to the right height rather than forcing yourself to stoop during the speech.",
+      "phrase_ipa": "/ɪf ðɛrz ə ˈmaɪkrəˌfoʊn ɪn frʌnt əv ju əˈdʒʌst ɪt tə ðə raɪt haɪt ˈræðɚ ðən ˈfɔrsɪŋ jɚˈsɛlf tə stup ˈdʊrɪŋ ðə spitʃ/",
+      "phrase_cn": "如果面前有麦克风，把它调到合适的高度，而不是在演讲时强迫自己弯腰。",
+      "level": "考研",
+      "root_family": "base:stoop",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "procedure",
+      "ipa": "/prəˈsidʒɚ/",
+      "pos": "n.",
+      "meaning": "步骤",
       "root": "",
       "root_parts": [],
       "root_note": "",
       "phrase": "What might be an effect of ERA’s unjustified dismissal procedures?",
       "phrase_ipa": "/wʌt maɪt bi ən ɪˈfɛkt əv ˈɛrəz ənˈdʒʌstəˌfaɪd dɪˈsmɪsəl prəˈsidʒɚz/",
-      "phrase_cn": "ERA不合理的解雇程序可能产生什么影响？",
+      "phrase_cn": "ERA不合理的解雇程序可能会产生什么影响？",
       "level": "考研",
-      "root_family": "base:effect",
-      "exam_tags": [
-        "考研",
-        "雅思"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "shabby",
-      "ipa": "/ˈʃæbi/",
-      "pos": "n.",
-      "meaning": "破旧的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "There are people who don't, obviously, and thank god for that: a world without designers and artists would be a very shabby one indeed.",
-      "phrase_ipa": "/ðɛr ɑr ˈpipəl hu doʊnt ˈɑbviəsli ənd θæŋk ɡɑd fɚ ðæt ə wɝld wɪˈθaʊt dɪˈzaɪnɚz ənd ˈɑrtɪsts wʊd bi ə ˈvɛri ˈʃæbi wʌn ɪnˈdid/",
-      "phrase_cn": "显然有些人不会，谢天谢地：一个没有设计师和艺术家的世界确实会是一个非常破败的世界。",
-      "level": "考研",
-      "root_family": "base:shabby",
-      "exam_tags": [
-        "考研",
-        "CET6"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "bulletin",
-      "ipa": "/ˈbʊlɪtən/",
-      "pos": "n.",
-      "meaning": "公报",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "The continued depreciation of the dollar could also help push up the price of tin, the bulletin said.",
-      "phrase_ipa": "/ðə kənˈtɪnjud dɪˌpriʃiˈeɪʃən əv ðə ˈdɑlɚ kʊd ˈɔlsoʊ hɛlp pʊʃ ʌp ðə praɪs əv tɪn ðə ˈbʊlɪtən sɛd/",
-      "phrase_cn": "该简报称，美元持续贬值也可能有助于推高锡价。",
-      "level": "考研",
-      "root_family": "base:bulletin",
+      "root_family": "base:procedure",
       "exam_tags": [
         "考研",
         "CET6",
@@ -166,94 +406,18 @@
       "content_status": "partial"
     },
     {
-      "word": "approval",
-      "ipa": "/əˈpruvəl/",
+      "word": "illusion",
+      "ipa": "/ɪˈluʒən/",
       "pos": "n.",
-      "meaning": "赞成",
+      "meaning": "错觉",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "full approval.",
-      "phrase_ipa": "/fʊl əˈpruvəl/",
-      "phrase_cn": "完全批准。",
+      "phrase": "creates an illusion of happiness rather than happiness itself.",
+      "phrase_ipa": "/kriˈeɪts ən ɪˈluʒən əv ˈhæpinəs ˈræðɚ ðən ˈhæpinəs ɪtˈsɛlf/",
+      "phrase_cn": "创造了一种幸福的幻觉，而非幸福本身。",
       "level": "考研",
-      "root_family": "base:approval",
-      "exam_tags": [
-        "考研",
-        "CET6",
-        "雅思"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "visitor",
-      "ipa": "/ˈvɪzətɚ/",
-      "pos": "n.",
-      "meaning": "访问者",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "spoil visitor experience",
-      "phrase_ipa": "/spɔɪl ˈvɪzətɚ ɪkˈspɪriəns/",
-      "phrase_cn": "破坏游客体验",
-      "level": "考研",
-      "root_family": "base:visitor",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "rock",
-      "ipa": "/rɑk/",
-      "pos": "n.",
-      "meaning": "岩石、震动",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Normally, the monkeys were happy enough to exchange pieces of rock for slices of cucumber.",
-      "phrase_ipa": "/ˈnɔrməli ðə ˈmʌŋkiz wɚ ˈhæpi ɪˈnʌf tə ɪksˈtʃeɪndʒ ˈpisəz əv rɑk fɚ ˈslaɪsəz əv ˈkjukəmbɚ/",
-      "phrase_cn": "通常情况下，猴子们很乐意用石块换取黄瓜片。",
-      "level": "考研",
-      "root_family": "base:rock",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "brass",
-      "ipa": "/bræs/",
-      "pos": "n.",
-      "meaning": "黄铜的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "The columns crawl through a maze of giant corridors down which fierce snow-fed torrents foam under skies of brass.",
-      "phrase_ipa": "/ðə ˈkɑləmz krɔl θru ə meɪz əv ˈdʒaɪənt ˈkɔrɪdɚz daʊn wɪtʃ fɪrs snoʊ-fɛd ˈtɔrənts foʊm ˈʌndɚ skaɪz əv bræs/",
-      "phrase_cn": "这些柱子穿过一个巨大走廊构成的迷宫，在黄铜色天空下，由雪水汇成的湍急洪流翻腾着白沫沿走廊奔流而下。",
-      "level": "考研",
-      "root_family": "base:brass",
-      "exam_tags": [
-        "考研",
-        "托福",
-        "雅思"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "aspect",
-      "ipa": "/ˈæspɛkt/",
-      "pos": "n.",
-      "meaning": "样子、方面",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "reveal some unknown aspect of his life.",
-      "phrase_ipa": "/rɪˈvil sʌm ənˈnoʊn ˈæspɛkt əv hɪz laɪf/",
-      "phrase_cn": "揭示他生活中某些未知的方面。",
-      "level": "考研",
-      "root_family": "base:aspect",
+      "root_family": "base:illusion",
       "exam_tags": [
         "考研",
         "CET6",
@@ -263,150 +427,73 @@
       "content_status": "partial"
     },
     {
-      "word": "anything",
-      "ipa": "/ˈɛniˌθɪŋ/",
+      "word": "feudal",
+      "ipa": "/ˈfjudəl/",
       "pos": "n.",
-      "meaning": "任何事",
+      "meaning": "封建的",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "If you yell, “Yes,” and I yell, “No,” neither of us learns anything.",
-      "phrase_ipa": "/ɪf ju jɛl jɛs ənd aɪ jɛl noʊ ˈniðɚ əv ʌs lɝnz ˈɛniˌθɪŋ/",
-      "phrase_cn": "如果你喊“是”，我喊“不”，那我们俩谁也学不到任何东西。",
-      "level": "考研",
-      "root_family": "base:anything",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "meantime",
-      "ipa": "/ˈmintaɪm/",
-      "pos": "n.",
-      "meaning": "同时",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "In the meantime, PRH authors have been the losers.",
+      "phrase": "Every large house is a real feudal fortress made, it is true, only of sun-baked clay, but with battlements, turrets, loopholes, drawbridges, etc. complete.",
       "phrase_ipa": "",
-      "phrase_cn": "与此同时，PRH的作者们一直是输家。",
+      "phrase_cn": "每座大房子都是一座真正的封建堡垒，诚然只用晒干的黏土建成，却一应俱全地配有城垛、角楼、箭孔、吊桥等。",
       "level": "考研",
-      "root_family": "base:meantime",
+      "root_family": "base:feudal",
       "exam_tags": [
         "考研",
-        "托福",
-        "雅思"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "house",
-      "ipa": "/haʊs/",
-      "pos": "n.",
-      "meaning": "房子",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "… by Supervising Architect of the Treasury, Alfred B. Mullett, it was built from 1871 to 1888 to house the growing staffs of the State, War, and Navy Departments, and is considered one of the best examples of French Second Empire architecture in the country.",
-      "phrase_ipa": "/baɪ ˈsupɚˌvaɪzɪŋ ˈɑrkəˌtɛkt əv ðə ˈtrɛʒɚi ˈælfrəd bi ˈmulɪt ɪt wɑz bɪlt frəm tə tə haʊs ðə ˈɡroʊɪŋ stæfs əv ðə steɪt wɔr ənd ˈneɪvi dɪˈpɑrtmənts ənd ɪz kənˈsɪdɚd wʌn əv ðə bɛst ɪɡˈzæmpəlz əv frɛntʃ ˈsɛkənd ˈɛmpaɪɚ ˈɑrkəˌtɛktʃɚ ɪn ðə ˈkʌntri/",
-      "phrase_cn": "由财政部监督建筑师阿尔弗雷德·B·穆莱特设计，建于1871年至1888年，用于容纳国务院、陆军部和海军部不断扩大的工作人员，被认为是该国法国第二帝国建筑风格的最佳范例之一。",
-      "level": "考研",
-      "root_family": "base:house",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "satisfy",
-      "ipa": "/ˈsætəˌsfaɪ/",
-      "pos": "n.",
-      "meaning": "满意、使确信",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "can hardly satisfy people’s needs.",
-      "phrase_ipa": "/kən ˈhɑrdli ˈsætəˌsfaɪ ˈpipəlz nidz/",
-      "phrase_cn": "几乎无法满足人们的需求。",
-      "level": "考研",
-      "root_family": "base:satisfy",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "smog",
-      "ipa": "/smɑɡ/",
-      "pos": "n.",
-      "meaning": "烟雾",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Often they chose -- and still are choosing -- somewhat colder climates such as Oregon, Idaho and Alaska in order to escape smog, crime and other plagues of urbanization in the Golden State.",
-      "phrase_ipa": "/ˈɔfən ðeɪ tʃoʊz  ənd stɪl ɑr ˈtʃuzɪŋ  ˈsʌmˈwʌt ˈkoʊldɚ ˈklaɪməts sʌtʃ əz ˈɔrəɡən ˈaɪdəˌhoʊ ənd əˈlæskə ɪn ˈɔrdɚ tə ɪˈskeɪp smɑɡ kraɪm ənd ˈʌðɚ pleɪɡz əv ˌɝbənəˈzeɪʃən ɪn ðə ˈɡoʊldən steɪt/",
-      "phrase_cn": "他们常常选择——现在依然选择——稍微寒冷一些的气候，比如俄勒冈州、爱达荷州和阿拉斯加州，以逃避加利福尼亚州的烟雾、犯罪和其他城市化带来的祸患。",
-      "level": "考研",
-      "root_family": "base:smog",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "architect",
-      "ipa": "/ˈɑrkəˌtɛkt/",
-      "pos": "n.",
-      "meaning": "建筑师",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "The phrase “less is more” was actually first popularized by a German, the architect Ludwig Mies van der Rohe, who like other people associated with the Bauhaus, a school of design, emigrated to the United States before World War II and took …",
-      "phrase_ipa": "",
-      "phrase_cn": "“少即是多”这一说法实际上最早是由德国建筑师路德维希·密斯·凡·德·罗推广开来的，他和其他与包豪斯设计学校有关联的人一样，在第二次世界大战前移居美国，并……",
-      "level": "考研",
-      "root_family": "base:architect",
-      "exam_tags": [
-        "考研",
-        "托福",
-        "雅思"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "concise",
-      "ipa": "/kənˈsaɪs/",
-      "pos": "n.",
-      "meaning": "简明的",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "“The key to success during a phone interview is clear and concise answers,” says Dardis.",
-      "phrase_ipa": "/ðə ki tə səkˈsɛs ˈdʊrɪŋ ə foʊn ˈɪntɚˌvju ɪz klɪr ənd kənˈsaɪs ˈænsɚz sɛz ˈdɑrdɪs/",
-      "phrase_cn": "达迪斯说：“电话面试成功的关键是清晰简洁的回答。”",
-      "level": "考研",
-      "root_family": "base:concise",
-      "exam_tags": [
-        "考研",
-        "CET6",
         "托福"
       ],
       "content_status": "partial"
     },
     {
-      "word": "combination",
-      "ipa": "/ˌkɑmbəˈneɪʃən/",
+      "word": "while",
+      "ipa": "/waɪl/",
       "pos": "n.",
-      "meaning": "结合",
+      "meaning": "当…时、而、尽管",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "“ ” The word “caravanserai” is a combination of the Persian words karvan, which means a group of travellers or a caravan, and “sardy”, a palace or enclosed building.",
-      "phrase_ipa": "",
-      "phrase_cn": "“caravanserai”一词由波斯语词karvan（意为旅行者队伍或商队）和“sardy”（宫殿或围合建筑）组合而成。",
+      "phrase": "While veterans of previous expeditions had written at length about stunning sights, these vivid photographs were another thing entirely.",
+      "phrase_ipa": "/waɪl ˈvɛtɚənz əv ˈpriviəs ˌɛkspəˈdɪʃənz hæd ˈrɪtən ət lɛŋkθ əˈbaʊt ˈstʌnɪŋ saɪts ðiz ˈvɪvəd ˈfoʊtəˌɡræfs wɚ əˈnʌðɚ θɪŋ ɪnˈtaɪɚli/",
+      "phrase_cn": "尽管先前探险的老手们已经详细描述过那些令人惊叹的景象，但这些生动的照片完全是另一回事。",
       "level": "考研",
-      "root_family": "base:combination",
+      "root_family": "base:while",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "partly",
+      "ipa": "/ˈpɑrtli/",
+      "pos": "n.",
+      "meaning": "部分地",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Retirement patterns are changing partly due to ______",
+      "phrase_ipa": "/riˈtaɪɚmənt ˈpætɚnz ɑr ˈtʃeɪndʒɪŋ ˈpɑrtli du tə/",
+      "phrase_cn": "退休模式正在发生变化，部分原因是______",
+      "level": "考研",
+      "root_family": "base:partly",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "partial"
+    },
+    {
+      "word": "exhaust",
+      "ipa": "/ɪɡˈzɔst/",
+      "pos": "n.",
+      "meaning": "耗尽",
+      "root": "",
+      "root_parts": [],
+      "root_note": "",
+      "phrase": "Instead, they only considered the exhaust smoke emitted by finished cars, trucks, trains and planes.",
+      "phrase_ipa": "/ɪnˈstɛd ðeɪ ˈoʊnli kənˈsɪdɚd ði ɪɡˈzɔst smoʊk ɪˈmɪtəd baɪ ˈfɪnɪʃt kɑrz trʌks treɪnz ənd pleɪnz/",
+      "phrase_cn": "相反，他们只考虑了成品汽车、卡车、火车和飞机排放的尾气。",
+      "level": "考研",
+      "root_family": "base:exhaust",
       "exam_tags": [
         "考研",
         "CET6",
@@ -416,91 +503,18 @@
       "content_status": "partial"
     },
     {
-      "word": "lucky",
-      "ipa": "/ˈlʌki/",
+      "word": "brand",
+      "ipa": "/brænd/",
       "pos": "n.",
-      "meaning": "幸运的",
+      "meaning": "品牌",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "You are the lucky inheritor of a dream come true.",
-      "phrase_ipa": "/ju ɑr ðə ˈlʌki ɪnˈhɛrətɚ əv ə drim kʌm tru/",
-      "phrase_cn": "你是梦想成真的幸运继承者。",
+      "phrase": "By allowing AI to develop content some brand marketers may find that they are losing control over the brand narrative.",
+      "phrase_ipa": "/baɪ əˈlaʊɪŋ aɪ tə dɪˈvɛləp ˈkɑntɛnt sʌm brænd ˌmɑrkətɚz meɪ faɪnd ðæt ðeɪ ɑr ˈluzɪŋ kənˈtroʊl ˈoʊvɚ ðə brænd ˈnærətɪv/",
+      "phrase_cn": "通过允许AI开发内容，一些品牌营销人员可能会发现他们正在失去对品牌叙事的控制。",
       "level": "考研",
-      "root_family": "base:lucky",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "automation",
-      "ipa": "/ɔtəˈmeɪʃən/",
-      "pos": "n.",
-      "meaning": "自动",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Who will be most threatened by automation?",
-      "phrase_ipa": "/hu wɪl bi moʊst ˈθrɛtənd baɪ ɔtəˈmeɪʃən/",
-      "phrase_cn": "谁将受到自动化的最大威胁？",
-      "level": "考研",
-      "root_family": "base:automation",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "dust",
-      "ipa": "/dʌst/",
-      "pos": "n.",
-      "meaning": "灰尘",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Instead of casting a wistful glance backward at all the species we’ve left in the dust I.Q.-wise, it implicitly asks what the real costs of our own intelligence might be.",
-      "phrase_ipa": "/ɪnˈstɛd əv ˈkæstɪŋ ə ˈwɪstfəl ɡlæns ˈbækwɚd ət ɔl ðə ˈspiʃiz wiv lɛft ɪn ðə dʌst aɪ kju waɪz ɪt ɪmˈplɪsətli æsks wʌt ðə ril kɑsts əv ˈaʊɚ oʊn ɪnˈtɛlədʒəns maɪt bi/",
-      "phrase_cn": "与其怅然回望那些在智商上被我们远远甩在身后的物种，不如说它含蓄地追问：我们自身智力的真正代价可能是什么。",
-      "level": "考研",
-      "root_family": "base:dust",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "empire",
-      "ipa": "/ˈɛmpaɪɚ/",
-      "pos": "n.",
-      "meaning": "帝国",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Sir Richard's show sees a group of young entrepreneurs compete to become the president of his business empire.",
-      "phrase_ipa": "/sɝ ˈrɪtʃɚdz ʃoʊ siz ə ɡrup əv jʌŋ ˌɑntrəprəˈnɝz kəmˈpit tə bɪˈkʌm ðə ˈprɛzəˌdɛnt əv hɪz ˈbɪznəs ˈɛmpaɪɚ/",
-      "phrase_cn": "理查德爵士的节目让一群年轻创业者角逐成为他商业帝国的总裁。",
-      "level": "考研",
-      "root_family": "base:empire",
-      "exam_tags": [
-        "考研",
-        "雅思"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "prey",
-      "ipa": "/preɪ/",
-      "pos": "n.",
-      "meaning": "猎物、捕食",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "Time was when biologists somewhat overworked the evidence that these creatures preserve the health of game by killing the physically weak, or that they prey only on “worthless” species.",
-      "phrase_ipa": "/taɪm wɑz wɛn baɪˈɑlədʒɪsts ˈsʌmˈwʌt ˌoʊvɚˈwɝkt ði ˈɛvədəns ðæt ðiz ˈkritʃɚz prəˈzɝv ðə hɛlθ əv ɡeɪm baɪ ˈkɪlɪŋ ðə ˈfɪzɪkəli wik ɚ ðæt ðeɪ preɪ ˈoʊnli ɑn ˈwɝθləs ˈspiʃiz/",
-      "phrase_cn": "曾几何时，生物学家有点过度使用这样的证据：这些生物通过杀死体弱者来保持猎物的健康，或者说它们只捕食“没有价值”的物种。",
-      "level": "考研",
-      "root_family": "base:prey",
+      "root_family": "base:brand",
       "exam_tags": [
         "考研",
         "CET6",
@@ -510,192 +524,90 @@
       "content_status": "partial"
     },
     {
-      "word": "pub",
-      "ipa": "/pʌb/",
+      "word": "opening",
+      "ipa": "/ˈoʊpənɪŋ/",
       "pos": "n.",
-      "meaning": "酒吧",
+      "meaning": "开幕",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "Support Bill Perry's pub, and any other bar or restaurant that doesn't ask you to do drunken math.",
-      "phrase_ipa": "/səˈpɔrt bɪl ˈpɛriz pʌb ənd ˈɛni ˈʌðɚ bɑr ɚ ˈrɛstɚˌɑnt ðæt ˈdʌzənt æsk ju tə du ˈdrʌŋkən mæθ/",
-      "phrase_cn": "支持比尔·佩里的酒吧，以及任何其他不要求你算醉酒账的酒吧或餐厅。",
+      "phrase": "In the opening paragraph, the author introduces his topic by ______",
+      "phrase_ipa": "/ɪn ði ˈoʊpənɪŋ ˈpærəˌɡræf ði ˈɔθɚ ˌɪntrəˈdusɪz hɪz ˈtɑpɪk baɪ/",
+      "phrase_cn": "在开头段落中，作者通过______引出他的话题",
       "level": "考研",
-      "root_family": "base:pub",
+      "root_family": "base:opening",
       "exam_tags": [
         "考研"
       ],
       "content_status": "partial"
     },
     {
-      "word": "spy",
-      "ipa": "/spaɪ/",
+      "word": "foot",
+      "ipa": "/fʊt/",
       "pos": "n.",
-      "meaning": "监视、间谍",
+      "meaning": "脚、走",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "There may have been many spies and intelligence officers during the Napoleonic Wars, but it is usually extremely difficult to find the material they actually provided or worked on.",
-      "phrase_ipa": "/ðɛr meɪ hæv bɪn ˈmɛni spaɪz ənd ɪnˈtɛlədʒəns ˈɔfəsɚz ˈdʊrɪŋ ðə nəˌpoʊliˈɑnɪk wɔrz bʌt ɪt ɪz ˈjuʒəwəli ɛkˈstrimli ˈdɪfəkəlt tə faɪnd ðə məˈtɪriəl ðeɪ ˈækˌtʃuəli prəˈvaɪdəd ɚ wɝkt ɑn/",
-      "phrase_cn": "拿破仑战争期间可能有很多间谍和情报官员，但通常极难找到他们实际提供或处理的材料。",
+      "phrase": "In one case, many researchers working around the ancient Maya city of Copán, Honduras, have located hundreds of small rural villages and individual dwellings by using aerial photographs and by making surveys on foot.",
+      "phrase_ipa": "/ɪn wʌn keɪs ˈmɛni ˈrisɚtʃɚz ˈwɝkɪŋ ɚˈaʊnd ði ˈeɪntʃənt ˈmaɪə ˈsɪti əv kɑp ɛn hɑnˈdʊrəs hæv ˈloʊˌkeɪtəd ˈhʌndrədz əv smɔl ˈrʊrəl ˈvɪlədʒəz ənd ˌɪndəˈvɪdʒəwəl ˈdwɛlɪŋz baɪ ˈjuzɪŋ ˈɛriəl ˈfoʊtəˌɡræfs ənd baɪ ˈmeɪkɪŋ sɚˈveɪz ɑn fʊt/",
+      "phrase_cn": "在一个案例中，许多在洪都拉斯科潘古玛雅城周围工作的研究人员，通过使用航空照片和进行徒步调查，找到了数百个小乡村和独立住所。",
       "level": "考研",
-      "root_family": "base:spy",
+      "root_family": "base:foot",
       "exam_tags": [
-        "考研",
-        "CET6"
+        "考研"
       ],
       "content_status": "partial"
     },
     {
-      "word": "attempt",
-      "ipa": "/əˈtɛmpt/",
+      "word": "tremendous",
+      "ipa": "/trəˈmɛndəs/",
       "pos": "n.",
-      "meaning": "试图、企图",
+      "meaning": "巨大的",
       "root": "",
       "root_parts": [],
       "root_note": "",
-      "phrase": "According to Paragraph 4, McCreevy objects to the IASB’s attempt to ______",
-      "phrase_ipa": "",
-      "phrase_cn": "根据第4段，McCreevy反对IASB试图______",
+      "phrase": "To make such “tremendous changes,” she adds, you need social buy-in.",
+      "phrase_ipa": "/tə meɪk sʌtʃ trəˈmɛndəs ˈtʃeɪndʒəz ʃi ædz ju nid ˈsoʊʃəl baɪ-ɪn/",
+      "phrase_cn": "她补充说，要做出如此“巨大的改变”，你需要社会认可。",
       "level": "考研",
-      "root_family": "base:attempt",
+      "root_family": "base:tremendous",
       "exam_tags": [
         "考研",
         "CET6",
         "托福",
         "雅思"
-      ],
-      "content_status": "partial"
-    },
-    {
-      "word": "superstition",
-      "ipa": "/ˌsupɚˈstɪʃən/",
-      "pos": "n.",
-      "meaning": "迷信",
-      "root": "",
-      "root_parts": [],
-      "root_note": "",
-      "phrase": "influenced by superstitions.",
-      "phrase_ipa": "/ˈɪnfluənst baɪ ˌsupɚˈstɪʃənz/",
-      "phrase_cn": "受迷信影响。",
-      "level": "考研",
-      "root_family": "base:superstition",
-      "exam_tags": [
-        "考研"
       ],
       "content_status": "partial"
     }
   ],
   "reviews": [
     {
-      "word": "dermatology",
-      "ipa": "/ˌdɝməˈtɑlədʒi/",
-      "pos": "n.",
-      "meaning": "皮肤病学；皮肤科",
-      "root": "derm = 皮肤",
+      "word": "sophisticated",
+      "ipa": "/səˈfɪstəˌkeɪtɪd/",
+      "pos": "adj.",
+      "meaning": "复杂精密的；老练的",
+      "root": "soph = 智慧",
       "root_parts": [
         {
-          "part": "derm-",
-          "meaning": "皮肤"
+          "part": "soph-",
+          "meaning": "智慧"
         },
         {
-          "part": "-logy",
-          "meaning": "学科"
-        }
-      ],
-      "root_note": "derm（皮肤）+ logy（学科）→ 研究皮肤的学科 → 皮肤病学、皮肤科。",
-      "phrase": "She is a doctor of dermatology at the hospital.",
-      "phrase_ipa": "/ʃi ɪz ə ˈdɑktɚ əv ˌdɝməˈtɑlədʒi ət ðə ˈhɑˌspɪtəl/",
-      "phrase_cn": "她是医院里的皮肤科医生。",
-      "level": "雅思",
-      "root_family": "derm",
-      "exam_tags": [
-        "雅思",
-        "托福"
-      ],
-      "content_status": "full",
-      "review_interval": 15
-    },
-    {
-      "word": "artifact",
-      "ipa": "/ˈɑrtəˌfækt/",
-      "pos": "n.",
-      "meaning": "人工制品；文物",
-      "root": "art = 技艺",
-      "root_parts": [
-        {
-          "part": "-art-",
-          "meaning": "技艺"
+          "part": "-ist-",
+          "meaning": "人"
         },
         {
-          "part": "-fact-",
-          "meaning": "做"
+          "part": "-icated",
+          "meaning": "形容词后缀"
         }
       ],
-      "root_note": "art（技艺）+ fact（做）→ 用技艺做成的物件 → 人工制品、文物。",
-      "phrase": "The museum displays a bronze artifact.",
-      "phrase_ipa": "/ðə mjuˈziəm dɪˈspleɪz ə brɑnz ˈɑrtəˌfækt/",
-      "phrase_cn": "博物馆展出一件青铜文物。",
-      "level": "雅思",
-      "root_family": "art",
-      "exam_tags": [
-        "雅思",
-        "托福"
-      ],
-      "content_status": "full",
-      "review_interval": 15
-    },
-    {
-      "word": "acronym",
-      "ipa": "/ˈækrənɪm/",
-      "pos": "n.",
-      "meaning": "首字母缩略词",
-      "root": "acro = 开头；onym = 名字",
-      "root_parts": [
-        {
-          "part": "acr-",
-          "meaning": "开头，顶端"
-        },
-        {
-          "part": "-onym",
-          "meaning": "名字，词"
-        }
-      ],
-      "root_note": "acro（开头）+ onym（名字）→ 由开头字母组成的词 → 缩略词。",
-      "phrase": "The word laser began as an acronym.",
-      "phrase_ipa": "/ðə wɝd ˈleɪzɚ bɪˈɡæn əz ən ˈækrənɪm/",
-      "phrase_cn": "laser 这个词最初是一个首字母缩略词。",
-      "level": "考研",
-      "root_family": "nom/nym",
-      "exam_tags": [
-        "考研",
-        "托福"
-      ],
-      "content_status": "full",
-      "review_interval": 15
-    },
-    {
-      "word": "convert",
-      "ipa": "/ˈkɑnvɚt/",
-      "pos": "v.",
-      "meaning": "转换；改变信仰",
-      "root": "vert = 转",
-      "root_parts": [
-        {
-          "part": "con-",
-          "meaning": "完全"
-        },
-        {
-          "part": "-vert-",
-          "meaning": "转"
-        }
-      ],
-      "root_note": "con（完全）+ vert（转）→ 彻底转过来 → 转换。",
-      "phrase": "They converted the old factory into an art studio.",
-      "phrase_ipa": "/ðeɪ kənˈvɝtɪd ði oʊld ˈfæktɚi ɪnˈtu ən ɑrt ˈstudiˌoʊ/",
-      "phrase_cn": "他们把旧工厂改造成了艺术工作室。",
+      "root_note": "soph（智慧）+ ist（人）+ icated → 像智者一样精于世故 → 老练的、精密的。",
+      "phrase": "She has sophisticated taste in art.",
+      "phrase_ipa": "/ʃi hæz səˈfɪstəˌkeɪtɪd teɪst ɪn ɑrt/",
+      "phrase_cn": "她对艺术有精致的品味。",
       "level": "CET6",
-      "root_family": "vert/vers",
+      "root_family": "soph",
       "exam_tags": [
         "考研",
         "雅思",
@@ -706,197 +618,129 @@
       "review_interval": 15
     },
     {
-      "word": "biography",
-      "ipa": "/baɪˈɑɡrəfi/",
-      "pos": "n.",
-      "meaning": "传记",
-      "root": "bio = 生命；graph = 写",
+      "word": "colloquial",
+      "ipa": "/kəˈloʊkwiəl/",
+      "pos": "adj.",
+      "meaning": "口语的；俗语的",
+      "root": "loqu = 说",
       "root_parts": [
         {
-          "part": "bio-",
-          "meaning": "生命"
+          "part": "col-",
+          "meaning": "一起"
         },
         {
-          "part": "-graph-",
-          "meaning": "写"
+          "part": "-loqu-",
+          "meaning": "说"
         },
         {
-          "part": "-y",
-          "meaning": "名词后缀"
+          "part": "-ial",
+          "meaning": "形容词后缀"
         }
       ],
-      "root_note": "bio（生命）+ graph（写）+ y（名词后缀）→ 把一个人的一生写下来 → 传记。",
-      "phrase": "He is reading a biography of a famous scientist.",
-      "phrase_ipa": "/hi ɪz ˈrɛdɪŋ ə baɪˈɑɡrəfi əv ə ˈfeɪməs ˈsaɪəntɪst/",
-      "phrase_cn": "他正在读一位著名科学家的传记。",
-      "level": "CET6",
-      "root_family": "bio",
-      "exam_tags": [
-        "考研",
-        "雅思",
-        "托福",
-        "CET6"
-      ],
-      "content_status": "full",
-      "review_interval": 15
-    },
-    {
-      "word": "defoliate",
-      "ipa": "/diˈfoʊlieɪt/",
-      "pos": "v.",
-      "meaning": "使落叶；毁掉植被",
-      "root": "foli = 叶",
-      "root_parts": [
-        {
-          "part": "de-",
-          "meaning": "去掉"
-        },
-        {
-          "part": "-foli-",
-          "meaning": "叶"
-        },
-        {
-          "part": "-ate",
-          "meaning": "动词后缀"
-        }
-      ],
-      "root_note": "de（去掉）+ foli（叶）+ ate（动词）→ 把叶子去掉 → 使落叶。",
-      "phrase": "The storm defoliated most trees in the park.",
-      "phrase_ipa": "/ðə stɔrm diˈfoʊlieɪtɪd moʊst triz ɪn ðə pɑrk/",
-      "phrase_cn": "那场暴风雨打落了公园里大部分树的叶子。",
-      "level": "托福",
-      "root_family": "foli",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "full",
-      "review_interval": 15
-    },
-    {
-      "word": "emigrate",
-      "ipa": "/ˈɛməˌɡreɪt/",
-      "pos": "v.",
-      "meaning": "移居国外；迁出",
-      "root": "migr = 移动",
-      "root_parts": [
-        {
-          "part": "e-",
-          "meaning": "向外"
-        },
-        {
-          "part": "-migr-",
-          "meaning": "移动"
-        },
-        {
-          "part": "-ate",
-          "meaning": "动词后缀"
-        }
-      ],
-      "root_note": "e（向外）+ migr（移动）+ ate（动词）→ 移出本国 → 移居国外。",
-      "phrase": "They emigrated from Ireland in 1990.",
-      "phrase_ipa": "/ðeɪ ˈɛməˌɡreɪtɪd frəm ˈaɪɚlənd ɪn/",
-      "phrase_cn": "他们于1990年从爱尔兰移居国外。",
-      "level": "考研",
-      "root_family": "migr",
-      "exam_tags": [
-        "考研",
-        "托福"
-      ],
-      "content_status": "full",
-      "review_interval": 15
-    },
-    {
-      "word": "psychiatry",
-      "ipa": "/saɪˈkaɪətri/",
-      "pos": "n.",
-      "meaning": "精神病学",
-      "root": "psych = 心灵；iatr = 治疗",
-      "root_parts": [
-        {
-          "part": "psych-",
-          "meaning": "心灵"
-        },
-        {
-          "part": "-iatr-",
-          "meaning": "治疗"
-        },
-        {
-          "part": "-y",
-          "meaning": "名词后缀"
-        }
-      ],
-      "root_note": "psych（心灵）+ iatr（治疗）+ y → 治疗心灵疾病的学科，即精神病学。",
-      "phrase": "He works in the psychiatry department.",
-      "phrase_ipa": "/hi wɝks ɪn ðə saɪˈkaɪətri dɪˈpɑrtmənt/",
-      "phrase_cn": "他在精神科工作。",
-      "level": "考研",
-      "root_family": "psych",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "full",
-      "review_interval": 15
-    },
-    {
-      "word": "equilibrium",
-      "ipa": "/ˌikwəˈlɪbriəm/",
-      "pos": "n.",
-      "meaning": "平衡；均衡",
-      "root": "equi = 相等；libr = 天平",
-      "root_parts": [
-        {
-          "part": "equi-",
-          "meaning": "相等"
-        },
-        {
-          "part": "-libr-",
-          "meaning": "天平、秤"
-        },
-        {
-          "part": "-ium",
-          "meaning": "名词后缀"
-        }
-      ],
-      "root_note": "equi（相等）+ libr（天平）+ ium → 天平两端相等 → 平衡。",
-      "phrase": "The market slowly returned to equilibrium.",
-      "phrase_ipa": "/ðə ˈmɑrkət ˈsloʊli rɪˈtɝnd tə ˌikwəˈlɪbriəm/",
-      "phrase_cn": "市场慢慢回到平衡状态。",
-      "level": "考研",
-      "root_family": "equ",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "full",
-      "review_interval": 15
-    },
-    {
-      "word": "evaluate",
-      "ipa": "/ɪˈvæljuˌeɪt/",
-      "pos": "v.",
-      "meaning": "评估；评价",
-      "root": "val = 价值",
-      "root_parts": [
-        {
-          "part": "e-",
-          "meaning": "向外（ex- 的变体）"
-        },
-        {
-          "part": "-val-",
-          "meaning": "价值"
-        },
-        {
-          "part": "-ate",
-          "meaning": "动词后缀"
-        }
-      ],
-      "root_note": "e（向外）+ val（价值）+ ate → 把价值算出来 → 评估。",
-      "phrase": "Teachers evaluate students' progress every term.",
-      "phrase_ipa": "/ˈtitʃɚz ɪˈvæljuˌeɪt ˈstudənts ˈprɑɡrɛs ˈɛvɚi tɝm/",
-      "phrase_cn": "老师每学期评估学生的进步。",
+      "root_note": "col（一起）+ loqu（说）+ ial → 日常一起说话用的 → 口语的。",
+      "phrase": "This word is too colloquial for a formal essay.",
+      "phrase_ipa": "/ðɪs wɝd ɪz tu kəˈloʊkwiəl fɚ ə ˈfɔrməl ɛˈseɪ/",
+      "phrase_cn": "这个词太口语化，不适合正式论文。",
       "level": "雅思",
-      "root_family": "val",
+      "root_family": "loqu/locut",
       "exam_tags": [
         "雅思",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 15
+    },
+    {
+      "word": "semicircle",
+      "ipa": "/ˈsɛmisɝkəl/",
+      "pos": "n.",
+      "meaning": "半圆",
+      "root": "semi = 半；circ = 圆",
+      "root_parts": [
+        {
+          "part": "semi-",
+          "meaning": "一半"
+        },
+        {
+          "part": "-circ-",
+          "meaning": "圆、圈"
+        },
+        {
+          "part": "-le",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "semi（半）+ circ（圆）+ le → 圆的一半 → 半圆。",
+      "phrase": "The chairs were arranged in a semicircle.",
+      "phrase_ipa": "/ðə ˈtʃɛrz wər əˈreɪndʒd ɪn ə ˈsɛmisɝkəl/",
+      "phrase_cn": "椅子被摆成半圆形。",
+      "level": "CET6",
+      "root_family": "semi",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 15
+    },
+    {
+      "word": "supernatural",
+      "ipa": "/ˌsupɚˈnætʃɚəl/",
+      "pos": "adj.",
+      "meaning": "超自然的",
+      "root": "super = 超过；natur = 自然",
+      "root_parts": [
+        {
+          "part": "super-",
+          "meaning": "超过、在上"
+        },
+        {
+          "part": "-natur-",
+          "meaning": "自然、天性"
+        },
+        {
+          "part": "-al",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "root_note": "super（超过）+ natur（自然）+ al → 超出自然界的 → 超自然的。",
+      "phrase": "The story is full of supernatural events.",
+      "phrase_ipa": "/ðə ˈstɔri ɪz fʊl əv ˌsupɚˈnætʃɚəl ɪˈvɛnts/",
+      "phrase_cn": "这个故事充满了超自然事件。",
+      "level": "CET6",
+      "root_family": "super",
+      "exam_tags": [
+        "考研",
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 15
+    },
+    {
+      "word": "paradox",
+      "ipa": "/ˈpɛrəˌdɑks/",
+      "pos": "n.",
+      "meaning": "悖论；自相矛盾的事",
+      "root": "para = 相反；dox = 观点",
+      "root_parts": [
+        {
+          "part": "para-",
+          "meaning": "相反、违背"
+        },
+        {
+          "part": "-dox-",
+          "meaning": "观点、说法"
+        }
+      ],
+      "root_note": "para（违背）+ dox（观点）→ 违背常理却成立的说法 → 悖论。",
+      "phrase": "It is a paradox that the poor give more.",
+      "phrase_ipa": "/ɪt ɪz ə ˈpɛrəˌdɑks ðæt ðə pur ɡɪv mɔr/",
+      "phrase_cn": "穷人反而捐得更多，这是个悖论。",
+      "level": "考研",
+      "root_family": "para",
+      "exam_tags": [
         "考研",
         "CET6",
         "托福"
@@ -905,63 +749,428 @@
       "review_interval": 15
     },
     {
-      "word": "fracture",
-      "ipa": "/ˈfræktʃɚ/",
+      "word": "benefactor",
+      "ipa": "/ˈbɛnəˌfæktɚ/",
       "pos": "n.",
-      "meaning": "骨折；裂缝",
-      "root": "fract = 破碎",
+      "meaning": "捐助者；恩人",
+      "root": "bene = 好；fact = 做",
       "root_parts": [
         {
-          "part": "fract-",
-          "meaning": "破碎"
+          "part": "bene-",
+          "meaning": "好"
         },
         {
-          "part": "-ure",
-          "meaning": "名词后缀，表结果"
+          "part": "-fact-",
+          "meaning": "做"
+        },
+        {
+          "part": "-or",
+          "meaning": "人"
         }
       ],
-      "root_note": "fract（碎）+ ure（结果）→ 骨头碎裂的结果 → 骨折。",
-      "phrase": "He suffered a small fracture in his wrist.",
-      "phrase_ipa": "/hi ˈsʌfɚd ə smɔl ˈfræktʃɚ ɪn hɪz rɪst/",
-      "phrase_cn": "他的手腕有轻微骨折。",
+      "root_note": "bene（好）+ fact（做）+ or（人）→ 做好事的人 → 捐助者。",
+      "phrase": "An anonymous benefactor paid her tuition.",
+      "phrase_ipa": "/ən əˈnɑnəməs ˈbɛnəˌfæktɚ peɪd hɚ tjuˈɪʃən/",
+      "phrase_cn": "一位匿名捐助者替她付了学费。",
       "level": "CET6",
-      "root_family": "fract/frag",
+      "root_family": "bene",
       "exam_tags": [
         "考研",
         "雅思",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 15
+    },
+    {
+      "word": "antebellum",
+      "ipa": "/ˌæntɪˈbɛləm/",
+      "pos": "adj.",
+      "meaning": "战前的",
+      "root": "ante = 之前；bell = 战争",
+      "root_parts": [
+        {
+          "part": "ante-",
+          "meaning": "之前"
+        },
+        {
+          "part": "-bell-",
+          "meaning": "战争"
+        },
+        {
+          "part": "-um",
+          "meaning": "形容词词尾"
+        }
+      ],
+      "root_note": "ante（之前）+ bell（战争）→ 战争之前的那段时期 → 战前的。",
+      "phrase": "The museum preserves antebellum houses in the town.",
+      "phrase_ipa": "/ðə mjuˈziəm prəˈzɝvz ˌæntɪˈbɛləm ˈhaʊsəz ɪn ðə taʊn/",
+      "phrase_cn": "博物馆保存着镇上战前的房屋。",
+      "level": "考研",
+      "root_family": "bell",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "full",
+      "review_interval": 15
+    },
+    {
+      "word": "lunacy",
+      "ipa": "/ˈlunəsi/",
+      "pos": "n.",
+      "meaning": "精神错乱；极端愚蠢的行为",
+      "root": "lun = 月亮",
+      "root_parts": [
+        {
+          "part": "lun-",
+          "meaning": "月亮"
+        },
+        {
+          "part": "-acy",
+          "meaning": "名词后缀，表状态"
+        }
+      ],
+      "root_note": "lun（月亮）+ acy（状态）→ 月圆所致的癫狂 → 疯癫。",
+      "phrase": "It is sheer lunacy to drive in this fog.",
+      "phrase_ipa": "/ɪt ɪz ʃɪr ˈlunəsi tə draɪv ɪn ðɪs fɑɡ/",
+      "phrase_cn": "在这种大雾里开车简直是疯了。",
+      "level": "雅思",
+      "root_family": "lun",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 15
+    },
+    {
+      "word": "macrocosm",
+      "ipa": "/ˈmækrəkɑzəm/",
+      "pos": "n.",
+      "meaning": "宏观世界；宇宙",
+      "root": "macro = 大；cosm = 世界",
+      "root_parts": [
+        {
+          "part": "macro-",
+          "meaning": "大"
+        },
+        {
+          "part": "-cosm-",
+          "meaning": "世界"
+        }
+      ],
+      "root_note": "macro（大）+ cosm（世界）→ 大世界 → 宏观世界、宇宙。",
+      "phrase": "The poet saw the macrocosm in a grain of sand.",
+      "phrase_ipa": "/ðə ˈpoʊət sɔ ðə ˈmækrəkɑzəm ɪn ə ɡreɪn əv sænd/",
+      "phrase_cn": "诗人在一粒沙中看到了大宇宙。",
+      "level": "雅思",
+      "root_family": "macro",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 15
+    },
+    {
+      "word": "fidelity",
+      "ipa": "/fəˈdɛləti/",
+      "pos": "n.",
+      "meaning": "忠诚；保真度",
+      "root": "fid = 信任",
+      "root_parts": [
+        {
+          "part": "-fid-",
+          "meaning": "信任"
+        },
+        {
+          "part": "-elity",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "fid（信任）+ elity → 值得信任 → 忠诚、保真度。",
+      "phrase": "The recording captures the concert with great fidelity.",
+      "phrase_ipa": "/ðə rəˈkɔrdɪŋ ˈkæptʃɚz ðə ˈkɑnsɚt wɪð ɡreɪt fəˈdɛləti/",
+      "phrase_cn": "这段录音以极高的保真度录下了音乐会。",
+      "level": "考研",
+      "root_family": "fid",
+      "exam_tags": [
+        "考研",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 15
+    },
+    {
+      "word": "associate",
+      "ipa": "/əˈsoʊsiət/",
+      "pos": "v.",
+      "meaning": "联想；把…联系起来",
+      "root": "soci = 同伴",
+      "root_parts": [
+        {
+          "part": "as-",
+          "meaning": "=ad-，朝向"
+        },
+        {
+          "part": "-soci-",
+          "meaning": "同伴"
+        },
+        {
+          "part": "-ate",
+          "meaning": "动词后缀"
+        }
+      ],
+      "root_note": "as（朝向）+ soci（同伴）+ ate → 把事物拉在一起当同伴 → 联想。",
+      "phrase": "People associate this smell with childhood.",
+      "phrase_ipa": "/ˈpipəl əˈsoʊsiət ðɪs smɛl wɪð ˈtʃaɪldhʊd/",
+      "phrase_cn": "人们把这种气味和童年联系起来。",
+      "level": "托福",
+      "root_family": "soci",
+      "exam_tags": [
         "托福",
+        "考研",
+        "CET6",
+        "雅思"
+      ],
+      "content_status": "full",
+      "review_interval": 15
+    },
+    {
+      "word": "collaborate",
+      "ipa": "/kəˈlæbɚˌeɪt/",
+      "pos": "v.",
+      "meaning": "合作；协作",
+      "root": "labor = 劳动",
+      "root_parts": [
+        {
+          "part": "col-",
+          "meaning": "一起"
+        },
+        {
+          "part": "-labor-",
+          "meaning": "劳动"
+        },
+        {
+          "part": "-ate",
+          "meaning": "动词后缀"
+        }
+      ],
+      "root_note": "col（一起）+ labor（劳动）+ ate（动词）→ 一起劳动 → 合作。",
+      "phrase": "Two teams collaborate on the new design.",
+      "phrase_ipa": "/tu timz kəˈlæbɚˌeɪt ɑn ðə nu dɪˈzaɪn/",
+      "phrase_cn": "两个团队合作完成新设计。",
+      "level": "雅思",
+      "root_family": "labor",
+      "exam_tags": [
+        "雅思",
+        "考研",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 15
+    },
+    {
+      "word": "emancipate",
+      "ipa": "/ɪˈmænsəˌpeɪt/",
+      "pos": "v.",
+      "meaning": "解放；使不受束缚",
+      "root": "e = 向外；manu = 手；cip = 拿",
+      "root_parts": [
+        {
+          "part": "e-",
+          "meaning": "向外"
+        },
+        {
+          "part": "-manu-",
+          "meaning": "手"
+        },
+        {
+          "part": "-cip-",
+          "meaning": "拿，抓"
+        },
+        {
+          "part": "-ate",
+          "meaning": "动词后缀"
+        }
+      ],
+      "root_note": "e（向外）+ manu（手）+ cip（拿）→ 把人从别人手里放出去 → 解放。",
+      "phrase": "The law emancipated women from old restrictions.",
+      "phrase_ipa": "/ðə lɔ ɪˈmænsəˌpeɪtɪd ˈwɪmən frəm oʊld riˈstrɪkʃənz/",
+      "phrase_cn": "这条法律把女性从旧限制中解放出来。",
+      "level": "考研",
+      "root_family": "manu",
+      "exam_tags": [
+        "考研",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 15
+    },
+    {
+      "word": "perennial",
+      "ipa": "/pɚˈɛniəl/",
+      "pos": "adj.",
+      "meaning": "长期的；多年生的",
+      "root": "per = 贯穿；enn = 年",
+      "root_parts": [
+        {
+          "part": "per-",
+          "meaning": "贯穿、始终"
+        },
+        {
+          "part": "-enn-",
+          "meaning": "年"
+        },
+        {
+          "part": "-ial",
+          "meaning": "形容词后缀，…的"
+        }
+      ],
+      "root_note": "per（贯穿）+ enn（年）+ ial（…的）→ 贯穿多年的 → 长久的。",
+      "phrase": "Traffic jams are a perennial problem here.",
+      "phrase_ipa": "/ˈtræfɪk dʒæmz ɑr ə pɚˈɛniəl ˈprɑbləm hir/",
+      "phrase_cn": "交通拥堵在这里是个长期问题。",
+      "level": "雅思",
+      "root_family": "ann/enn",
+      "exam_tags": [
+        "雅思",
+        "托福"
+      ],
+      "content_status": "full",
+      "review_interval": 15
+    },
+    {
+      "word": "demilitarize",
+      "ipa": "/diˈmɪlətɚˌaɪz/",
+      "pos": "v.",
+      "meaning": "使非军事化",
+      "root": "de = 去除；milit = 士兵",
+      "root_parts": [
+        {
+          "part": "de-",
+          "meaning": "去除，取消"
+        },
+        {
+          "part": "-milit-",
+          "meaning": "士兵，军队"
+        },
+        {
+          "part": "-ar-",
+          "meaning": "形容词成分，…的"
+        },
+        {
+          "part": "-ize",
+          "meaning": "动词后缀，使…"
+        }
+      ],
+      "root_note": "de（去除）+ milit（军队）+ ize（使）→ 使某地不再驻军 → 非军事化。",
+      "phrase": "Both sides agreed to demilitarize the border.",
+      "phrase_ipa": "/boʊθ saɪdz əˈɡrid tə diˈmɪlətɚˌaɪz ðə ˈbɔrdɚ/",
+      "phrase_cn": "双方同意使边境非军事化。",
+      "level": "考研",
+      "root_family": "milit",
+      "exam_tags": [
+        "考研"
+      ],
+      "content_status": "full",
+      "review_interval": 15
+    },
+    {
+      "word": "adjudicate",
+      "ipa": "/əˈdʒudɪˌkeɪt/",
+      "pos": "v.",
+      "meaning": "裁决；判决",
+      "root": "jud = 判断",
+      "root_parts": [
+        {
+          "part": "ad-",
+          "meaning": "向，朝"
+        },
+        {
+          "part": "-jud-",
+          "meaning": "判断"
+        },
+        {
+          "part": "-ic-",
+          "meaning": "词干成分"
+        },
+        {
+          "part": "-ate",
+          "meaning": "动词后缀"
+        }
+      ],
+      "root_note": "ad（向）+ jud（判断）+ ate → 朝案子作出判断 → 裁决。",
+      "phrase": "An expert panel will adjudicate the dispute.",
+      "phrase_ipa": "/ən ˈɛkspɚt ˈpænəl wɪl əˈdʒudɪˌkeɪt ðə dɪˈspjut/",
+      "phrase_cn": "一个专家小组将裁决这场纠纷。",
+      "level": "雅思",
+      "root_family": "jur/jud",
+      "exam_tags": [
+        "雅思"
+      ],
+      "content_status": "full",
+      "review_interval": 15
+    },
+    {
+      "word": "literacy",
+      "ipa": "/ˈlɪtɚəsi/",
+      "pos": "n.",
+      "meaning": "读写能力",
+      "root": "liter = 文字",
+      "root_parts": [
+        {
+          "part": "-liter-",
+          "meaning": "文字"
+        },
+        {
+          "part": "-acy",
+          "meaning": "名词后缀"
+        }
+      ],
+      "root_note": "liter（文字）+ acy（状态）→ 掌握文字的状态 → 读写能力。",
+      "phrase": "The program aims to improve adult literacy.",
+      "phrase_ipa": "/ðə ˈproʊɡræm eɪmz tə ɪmˈpruv əˈdʌlt ˈlɪtɚəsi/",
+      "phrase_cn": "该项目旨在提高成年人的读写能力。",
+      "level": "雅思",
+      "root_family": "liter",
+      "exam_tags": [
+        "雅思",
+        "托福",
+        "考研",
         "CET6"
       ],
       "content_status": "full",
       "review_interval": 15
     },
     {
-      "word": "hyperactive",
-      "ipa": "/ˌhaɪpɚˈæktɪv/",
-      "pos": "adj.",
-      "meaning": "极度活跃的；多动的",
-      "root": "hyper = 过度；act = 行动",
+      "word": "hypocrisy",
+      "ipa": "/hɪˈpɑkrəsi/",
+      "pos": "n.",
+      "meaning": "虚伪；伪善",
+      "root": "hypo = 在下；cris = 判断",
       "root_parts": [
         {
-          "part": "hyper-",
-          "meaning": "过度"
+          "part": "hypo-",
+          "meaning": "在下面"
         },
         {
-          "part": "-act-",
-          "meaning": "行动"
+          "part": "-cris-",
+          "meaning": "判断、分辨"
         },
         {
-          "part": "-ive",
-          "meaning": "形容词后缀"
+          "part": "-y",
+          "meaning": "名词后缀"
         }
       ],
-      "root_note": "hyper（过度）+ act（行动）+ ive → 动得超过正常限度 → 多动的。",
-      "phrase": "The hyperactive child could not sit still.",
-      "phrase_ipa": "/ðə ˌhaɪpɚˈæktɪv tʃaɪld kʊd nɑt sɪt stɪl/",
-      "phrase_cn": "那个多动的孩子坐不住。",
-      "level": "雅思",
-      "root_family": "hyper",
+      "root_note": "hypo（在下）+ crisy（判断）→ 台下另有想法，台上却演另一套 → 虚伪。",
+      "phrase": "He hates the hypocrisy of politicians.",
+      "phrase_ipa": "/hi heɪts ðə hɪˈpɑkrəsi əv ˌpɑləˈtɪʃənz/",
+      "phrase_cn": "他讨厌政客的虚伪。",
+      "level": "CET6",
+      "root_family": "hypo",
       "exam_tags": [
+        "考研",
         "雅思",
         "托福"
       ],
@@ -969,255 +1178,67 @@
       "review_interval": 15
     },
     {
-      "word": "audit",
-      "ipa": "/ˈɔdɪt/",
-      "pos": "v./n.",
-      "meaning": "审计；查账",
-      "root": "aud = 听",
+      "word": "malfunction",
+      "ipa": "/mælˈfʌŋkʃən/",
+      "pos": "n./v.",
+      "meaning": "故障；失灵",
+      "root": "mal = 坏；funct = 功能",
       "root_parts": [
         {
-          "part": "-aud-",
-          "meaning": "听"
+          "part": "mal-",
+          "meaning": "坏"
         },
         {
-          "part": "-it",
-          "meaning": "动词后缀"
+          "part": "-funct-",
+          "meaning": "功能"
+        },
+        {
+          "part": "-ion",
+          "meaning": "名词后缀"
         }
       ],
-      "root_note": "aud（听）+ it → 听人报账并核对 → 审计、查账。",
-      "phrase": "An outside firm will audit our accounts.",
-      "phrase_ipa": "/ən ˈaʊtˈsaɪd fɝm wɪl ˈɔdɪt ˈaʊɚ əˈkaʊnts/",
-      "phrase_cn": "一家外部公司将审计我们的账目。",
-      "level": "考研",
-      "root_family": "aud",
+      "root_note": "mal（坏）+ funct（功能）+ ion → 功能变坏 → 故障、失灵。",
+      "phrase": "The elevator malfunctioned during the power cut.",
+      "phrase_ipa": "/ði ˈɛləˌveɪtɚ mælˈfʌŋkʃənd ˈdʊrɪŋ ðə ˈpaʊɚ kʌt/",
+      "phrase_cn": "停电时电梯发生了故障。",
+      "level": "CET6",
+      "root_family": "mal",
       "exam_tags": [
         "考研",
-        "托福",
-        "雅思"
+        "雅思",
+        "托福"
       ],
       "content_status": "full",
       "review_interval": 15
     },
     {
-      "word": "avian",
-      "ipa": "/ˈeɪviən/",
+      "word": "retroactive",
+      "ipa": "/ˌrɛtroʊˈæktɪv/",
       "pos": "adj.",
-      "meaning": "鸟类的；鸟的",
-      "root": "avi = 鸟",
+      "meaning": "追溯的；有溯及力的",
+      "root": "retro = 后；act = 做",
       "root_parts": [
         {
-          "part": "-avi-",
-          "meaning": "鸟"
+          "part": "retro-",
+          "meaning": "向后"
         },
         {
-          "part": "-an",
-          "meaning": "形容词后缀，……的"
+          "part": "-act-",
+          "meaning": "做、行动"
+        },
+        {
+          "part": "-ive",
+          "meaning": "形容词后缀"
         }
       ],
-      "root_note": "avi（鸟）+ an（……的）→ 属于鸟的 → 鸟类的。",
-      "phrase": "Avian flu spreads quickly among farm birds.",
-      "phrase_ipa": "/ˈeɪviən flu sprɛdz ˈkwɪkli əˈmʌŋ fɑrm bɝdz/",
-      "phrase_cn": "禽流感在养殖禽类中传播很快。",
-      "level": "托福",
-      "root_family": "avi",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "full",
-      "review_interval": 15
-    },
-    {
-      "word": "apathy",
-      "ipa": "/ˈæpəθi/",
-      "pos": "n.",
-      "meaning": "冷漠；无动于衷",
-      "root": "a = 无；path = 感情",
-      "root_parts": [
-        {
-          "part": "a-",
-          "meaning": "无、不"
-        },
-        {
-          "part": "-path-",
-          "meaning": "感情、感受"
-        },
-        {
-          "part": "-y",
-          "meaning": "名词后缀"
-        }
-      ],
-      "root_note": "a（无）+ path（感情）+ y → 对什么都不动心 → 冷漠。",
-      "phrase": "Voters showed apathy toward the election.",
-      "phrase_ipa": "/ˈvoʊtɚz ʃoʊd ˈæpəθi təˈwɔrd ði ɪˈlɛkʃən/",
-      "phrase_cn": "选民对这次选举表现冷漠。",
-      "level": "考研",
-      "root_family": "path",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "full",
-      "review_interval": 15
-    },
-    {
-      "word": "metabolism",
-      "ipa": "/məˈtæbəˌlɪzəm/",
-      "pos": "n.",
-      "meaning": "新陈代谢",
-      "root": "meta = 改变；bol = 抛",
-      "root_parts": [
-        {
-          "part": "meta-",
-          "meaning": "改变"
-        },
-        {
-          "part": "-bol-",
-          "meaning": "抛、投"
-        },
-        {
-          "part": "-ism",
-          "meaning": "名词后缀"
-        }
-      ],
-      "root_note": "meta（改变）+ bol（抛）+ ism → 体内物质不断被抛掉换新 → 新陈代谢。",
-      "phrase": "Exercise speeds up your metabolism.",
-      "phrase_ipa": "/ˈɛksɚˌsaɪz spidz ʌp jɔr məˈtæbəˌlɪzəm/",
-      "phrase_cn": "运动能加快你的新陈代谢。",
-      "level": "考研",
-      "root_family": "meta",
-      "exam_tags": [
-        "考研"
-      ],
-      "content_status": "full",
-      "review_interval": 15
-    },
-    {
-      "word": "antecedent",
-      "ipa": "/ˌænˈtɛsədənt/",
-      "pos": "n.",
-      "meaning": "前事；先行词",
-      "root": "ante = 前；ced = 走",
-      "root_parts": [
-        {
-          "part": "ante-",
-          "meaning": "在前"
-        },
-        {
-          "part": "-ced-",
-          "meaning": "走、行"
-        },
-        {
-          "part": "-ent",
-          "meaning": "名词后缀，表人或事物"
-        }
-      ],
-      "root_note": "ante（在前）+ ced（走）+ ent → 走在前面的事 → 前事、先行词。",
-      "phrase": "Historians study the antecedents of the war.",
-      "phrase_ipa": "/hɪˈstɔriənz ˈstʌdi ði ˌæntɪˈsidənts əv ðə wɔr/",
-      "phrase_cn": "历史学家研究这场战争的前因。",
-      "level": "考研",
-      "root_family": "ante",
-      "exam_tags": [
-        "考研",
-        "托福"
-      ],
-      "content_status": "full",
-      "review_interval": 15
-    },
-    {
-      "word": "polytechnic",
-      "ipa": "/ˌpɑlɪˈtɛknɪk/",
-      "pos": "n./adj.",
-      "meaning": "理工学院；多种工艺的",
-      "root": "techn = 技艺",
-      "root_parts": [
-        {
-          "part": "poly-",
-          "meaning": "多"
-        },
-        {
-          "part": "-techn-",
-          "meaning": "技艺"
-        },
-        {
-          "part": "-ic",
-          "meaning": "名词/形容词后缀"
-        }
-      ],
-      "root_note": "poly（多）+ techn（技艺）+ ic → 教多种技艺的学校 → 理工学院。",
-      "phrase": "He studied design at a polytechnic institute.",
-      "phrase_ipa": "/hi ˈstʌdid dɪˈzaɪn ət ə ˌpɑlɪˈtɛknɪk ˈɪnstəˌtut/",
-      "phrase_cn": "他在一所理工学院学习设计。",
+      "root_note": "retro（向后）+ act（起作用）+ ive → 往回想作用 → 追溯的。",
+      "phrase": "The new rule is not retroactive.",
+      "phrase_ipa": "/ðə nu rul ɪz nɑt ˌrɛtroʊˈæktɪv/",
+      "phrase_cn": "这条新规定不溯及既往。",
       "level": "雅思",
-      "root_family": "techn",
+      "root_family": "retro",
       "exam_tags": [
-        "雅思"
-      ],
-      "content_status": "full",
-      "review_interval": 15
-    },
-    {
-      "word": "carnivore",
-      "ipa": "/ˈkɑrnɪˌvɔr/",
-      "pos": "n.",
-      "meaning": "食肉动物",
-      "root": "carn = 肉；vor = 吃",
-      "root_parts": [
-        {
-          "part": "carn-",
-          "meaning": "肉"
-        },
-        {
-          "part": "-i-",
-          "meaning": "连接元音"
-        },
-        {
-          "part": "-vor-",
-          "meaning": "吃"
-        },
-        {
-          "part": "-e",
-          "meaning": "名词词尾"
-        }
-      ],
-      "root_note": "carn（肉）+ vor（吃）→ 吃肉的动物 → 食肉动物。",
-      "phrase": "A wolf is a skilled carnivore.",
-      "phrase_ipa": "/ə wʊlf ɪz ə skɪld ˈkɑrnɪˌvɔr/",
-      "phrase_cn": "狼是技艺高超的食肉动物。",
-      "level": "托福",
-      "root_family": "vor",
-      "exam_tags": [
-        "托福"
-      ],
-      "content_status": "full",
-      "review_interval": 15
-    },
-    {
-      "word": "insomnia",
-      "ipa": "/ɪnˈsɑmniə/",
-      "pos": "n.",
-      "meaning": "失眠；失眠症",
-      "root": "somn = 睡",
-      "root_parts": [
-        {
-          "part": "in-",
-          "meaning": "不、无"
-        },
-        {
-          "part": "-somn-",
-          "meaning": "睡"
-        },
-        {
-          "part": "-ia",
-          "meaning": "病症名词后缀"
-        }
-      ],
-      "root_note": "in（不）+ somn（睡）+ ia（病症）→ 睡不着的毛病 → 失眠。",
-      "phrase": "Stress often causes insomnia in young workers.",
-      "phrase_ipa": "/strɛs ˈɔfən ˈkɑzəz ɪnˈsɑmniə ɪn jʌŋ ˈwɝkɚz/",
-      "phrase_cn": "压力常使年轻上班族失眠。",
-      "level": "托福",
-      "root_family": "somn",
-      "exam_tags": [
+        "雅思",
         "托福"
       ],
       "content_status": "full",
